@@ -816,6 +816,18 @@
       "source": "リケッチア症診療の手引き",
       "page": "10",
       "url": "https://www.hosp.u-fukui.ac.jp/wp-content/uploads/r-tebiki20190422.pdf"
+    },
+    {
+      "id": "mx1yjf5r-otvvun",
+      "path": "assets/clinical-images/mx1yjf5r-otvvun.jpg",
+      "target": "drug:ビブラマイシン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "8歳未満でも優先して使う",
+      "source": "小児科診療 86巻13号 （2023年4月発行）",
+      "page": "",
+      "url": "https://webview.isho.jp/journal/detail/abs/10.34433/pp.0000000183"
     }
   ]
 }

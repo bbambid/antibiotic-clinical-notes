@@ -828,6 +828,18 @@
       "source": "小児科診療 86巻13号 （2023年4月発行）",
       "page": "",
       "url": "https://webview.isho.jp/journal/detail/abs/10.34433/pp.0000000183"
+    },
+    {
+      "id": "mx1yvoqa-fmet0w",
+      "path": "assets/clinical-images/mx1yvoqa-fmet0w.jpg",
+      "target": "drug:ビブラマイシン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "小児リケッチアでのビブラマイシン用量",
+      "source": "医薬品の適応外使用に係る保険診療上の取り扱いについて",
+      "page": "28",
+      "url": "https://kouseikyoku.mhlw.go.jp/kyushu/000254744.pdf#page=28"
     }
   ]
 }

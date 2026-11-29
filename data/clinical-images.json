@@ -744,6 +744,18 @@
       "source": "医療情報基盤・診療報酬審査支払機構",
       "page": "",
       "url": "https://www.hpdx.or.jp/smph/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei317.html"
+    },
+    {
+      "id": "mx1ht50v-ptvutg",
+      "path": "assets/clinical-images/mx1ht50v-ptvutg.jpg",
+      "target": "drug:ビブラマイシン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "ガイドラインで推奨度A",
+      "source": "尋常性痤瘡・酒皶治療ガイドライン 2023",
+      "page": "421",
+      "url": "https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/zasou2023.pdf#page=15"
     }
   ]
 }

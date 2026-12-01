@@ -912,6 +912,18 @@
       "source": "リケッチア症診療の手引き ～つつが虫病と日本紅斑熱～",
       "page": "11",
       "url": "https://www.hosp.u-fukui.ac.jp/wp-content/uploads/r-tebiki20190422.pdf#page=11"
+    },
+    {
+      "id": "mx43za6l-dbvb7c",
+      "path": "assets/clinical-images/mx43za6l-dbvb7c.jpg",
+      "target": "drug:ミノサイクリン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "市中感染MRSA：ミノサイクリン候補",
+      "source": "MRSA感染症の治療ガイドライン2024",
+      "page": "288",
+      "url": "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38"
     }
   ]
 }

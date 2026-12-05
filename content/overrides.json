@@ -1759,7 +1759,7 @@
       "sub": "エタンブトール：EB｜抗抗酸菌薬",
       "summary": "結核・肺MAC症の併用薬。作用は**静菌的**。視機能監査が重要。",
       "spectrum": "ミコール酸の細胞壁への取込みを阻害する。**結核菌に対して強い抗菌力**を示す。\n**肺結核**及び**その他の結核症**、マイコバクテリウム・アビウムコンプレックス症（**ＭＡＣ症**）を含む非結核性抗酸菌症。 ",
-      "use": "[[yellow:**[[size:18:【肺結核およびその他の結核症】]]**]]\n感受性結核の初期併用。**15mg/kg/日（最大750mg）**、**初期2か月は20mg/kg（最大1000mg）も可**。\n[[image:mx9vnqzh-cfudt7]]\n(https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)\n\n[[yellow:**[[size:18:【肺MAC症】]]**]]\n15mg/kgで投与する。",
+      "use": "[[yellow:**[[size:18:【肺結核およびその他の結核症】]]**]]\n感受性結核の初期併用。**15mg/kg/日（最大750mg）**、**初期2か月は20mg/kg（最大1000mg）も可**。\n[[image:mx9vnqzh-cfudt7]]\n(https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)\n\n[[yellow:**[[size:18:【肺MAC症】]]**]]\nMACに対するEBの[[blue:**MICは高い**]]ものの、臨床的にはEBを含むレジメンで菌陰性化率が高く、マクロライド耐性化も少ない。\nCAM単剤、CAM＋キノロン、CAM＋RFPなど、EBを含まないレジメンは避ける。\n([https://www.kekkaku.gr.jp/](https://www.kekkaku.gr.jp/))\n15mg/kgで投与する。",
       "avoid": "視神経障害、視機能評価困難例。",
       "caution": "腎排泄。腎障害で調整。[[blue:**視力・色覚**]]の変化を確認し異常時は速やかに受診。(https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
       "pediatric": "視機能評価と体重別用量を専門医と確認。",

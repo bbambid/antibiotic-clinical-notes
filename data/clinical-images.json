@@ -1104,6 +1104,18 @@
       "source": "IDSA人工関節感染症ガイドライン2013・Table 3",
       "page": "",
       "url": "https://academic.oup.com/cid/article/56/1/e1/415705"
+    },
+    {
+      "id": "mx9yo8eb-6ycfbs",
+      "path": "assets/clinical-images/mx9yo8eb-6ycfbs.jpg",
+      "target": "drug:ダラシン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "感染性心内膜炎での長期抗菌薬",
+      "source": "2026年改訂版 感染性心内膜炎診療ガイドライン",
+      "page": "42",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Izumi.pdf?utm_source=chatgpt.com#page=42"
     }
   ]
 }

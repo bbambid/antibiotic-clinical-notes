@@ -1368,6 +1368,18 @@
       "source": "成人肺炎診療ガイドライン2024",
       "page": "35",
       "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=60"
+    },
+    {
+      "id": "mxajgo1c-dreeb3",
+      "path": "assets/clinical-images/mxajgo1c-dreeb3.jpg",
+      "target": "drug:アモキシシリン（サワシリン）",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "菌種ごとの選択肢",
+      "source": "成人肺炎診療ガイドライン2024",
+      "page": "37",
+      "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=62"
     }
   ]
 }

@@ -1092,6 +1092,18 @@
       "source": "IDSA人工関節感染症ガイドライン2013・推奨23",
       "page": "",
       "url": "https://academic.oup.com/cid/article/56/1/e1/415705"
+    },
+    {
+      "id": "mx9y5ni2-01nhs5",
+      "path": "assets/clinical-images/mx9y5ni2-01nhs5.jpg",
+      "target": "drug:ミノサイクリン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "人工関節感染でのミノサイクリン",
+      "source": "IDSA人工関節感染症ガイドライン2013・Table 3",
+      "page": "",
+      "url": "https://academic.oup.com/cid/article/56/1/e1/415705"
     }
   ]
 }

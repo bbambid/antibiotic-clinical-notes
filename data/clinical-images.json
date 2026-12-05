@@ -1260,6 +1260,18 @@
       "source": "診療ガイドライン婦人科外来編2023資料",
       "page": "9",
       "url": "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=9"
+    },
+    {
+      "id": "mxa3lv56-2se76k",
+      "path": "assets/clinical-images/mxa3lv56-2se76k.jpg",
+      "target": "drug:ケフレックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "セファレキシンは第2選択",
+      "source": "つだ小児科クリニックHP(ガイドライン原文を転載したもの)",
+      "page": "",
+      "url": "https://tsudashonika.com/disease-cat/respiratory/child-respiratory-infections-guideline/"
     }
   ]
 }

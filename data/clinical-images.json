@@ -1260,6 +1260,18 @@
       "source": "つだ小児科クリニックHP(ガイドライン原文を転載したもの)",
       "page": "",
       "url": "https://tsudashonika.com/disease-cat/respiratory/child-respiratory-infections-guideline/"
+    },
+    {
+      "id": "mxa4w7g6-xbode4",
+      "path": "assets/clinical-images/mxa4w7g6-xbode4.jpg",
+      "target": "drug:ケフラール",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "閉経前の膀胱炎で第2選択",
+      "source": "JAID/JSC感染症治療ガイドライン2015",
+      "page": "5",
+      "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=5"
     }
   ]
 }

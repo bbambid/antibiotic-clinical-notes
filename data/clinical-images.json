@@ -1164,6 +1164,18 @@
       "source": "日本循環器学会 2026年改訂版 感染性心内膜炎診療ガイドライン",
       "page": "42",
       "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Izumi.pdf#page=42"
+    },
+    {
+      "id": "mwuwwjaz-tsv3bt",
+      "path": "assets/clinical-images/mwuwwjaz-tsv3bt.jpg",
+      "target": "drug:ケフレックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "アモキシシリン流通困難の代替薬としてセファレキシン(Access)",
+      "source": "抗微生物薬適正使用の手引き第四版",
+      "page": "26",
+      "url": "https://www.mhlw.go.jp/content/10900000/001630930.pdf?utm_source=chatgpt.com#page=26"
     }
   ]
 }

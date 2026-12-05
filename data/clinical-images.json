@@ -1284,6 +1284,18 @@
       "source": "JAID/JSC感染症治療ガイドライン2015",
       "page": "6",
       "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=6"
+    },
+    {
+      "id": "mxa54dfk-sgou77",
+      "path": "assets/clinical-images/mxa54dfk-sgou77.jpg",
+      "target": "drug:ケフラール",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "閉経後や妊婦で第1選択",
+      "source": "診療ガイドライン婦人科外来編資料",
+      "page": "10",
+      "url": "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=10)"
     }
   ]
 }

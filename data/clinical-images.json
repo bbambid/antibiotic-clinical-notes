@@ -1008,6 +1008,18 @@
       "source": "結核診療ガイドライン2024",
       "page": "44-45",
       "url": "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+    },
+    {
+      "id": "mx9wsdcv-w9dvvc",
+      "path": "assets/clinical-images/mx9wsdcv-w9dvvc.jpg",
+      "target": "drug:ケフレックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "人工関節感染でのセファレキシン",
+      "source": "IDSA人工関節感染症GL2013 Table 3",
+      "page": "",
+      "url": "https://academic.oup.com/cid/article/56/1/e1/415705"
     }
   ]
 }

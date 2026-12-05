@@ -1236,6 +1236,18 @@
       "source": "JAID/JSC 感染症治療ガイドライン 2015",
       "page": "5",
       "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=5"
+    },
+    {
+      "id": "mxa2s0bo-thrqdk",
+      "path": "assets/clinical-images/mxa2s0bo-thrqdk.jpg",
+      "target": "drug:ケフレックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "Enterococcusならβラクタマーゼ阻害薬は不要",
+      "source": "Aminopenicillins | EUCAST revised breakpoints & reporting considerations",
+      "page": "2",
+      "url": "https://storage.googleapis.com/publicfiles.asainc.net.au/AUSCAST%20Pages/04_Aminopenicillins-EUCAST%20revised%20breakpoints%20and%20reporting%20considerations%20%28v1.0%20August%202025%29.pdf#page=2"
     }
   ]
 }

@@ -1332,6 +1332,18 @@
       "source": "つだ小児科クリニック",
       "page": "",
       "url": "https://tsudashonika.com/disease-cat/respiratory/child-respiratory-infections-guideline/"
+    },
+    {
+      "id": "mxaivz7f-4iihj3",
+      "path": "assets/clinical-images/mxaivz7f-4iihj3.jpg",
+      "target": "drug:アモキシシリン（サワシリン）",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "急性副鼻腔炎でアモキシシリン第1選択",
+      "source": "鼻副鼻腔炎診療ガイドラインに基づいた急性副鼻腔炎の治療",
+      "page": "",
+      "url": "https://www.jstage.jst.go.jp/article/jibiinkoka/121/8/121_1121/_pdf?utm_source=chatgpt.com"
     }
   ]
 }

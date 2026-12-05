@@ -859,6 +859,11 @@
           "guideline"
         ],
         [
+          "ダラシン＋バクタ",
+          "[[size:18:[[yellow:**【咬傷：オーグメンチンを使用できない場合】**]]]]\n日本感染症教育研究会（IDATEN）の2023年の供給不足時の提言では、成人・小児のヒト・動物咬傷に対して[[red:**ST合剤＋クリンダマイシン**]]（またはメトロニダゾール）が代替候補。ST合剤でパスツレラやエイケネラ等、クリンダマイシンで嫌気性菌やレンサ球菌のカバーを補う。感受性・患者背景を考慮し、新生児ではST合剤を原則使用しない。\n[IDATEN 2023 p.9 成人](https://www.theidaten.jp/data/AMPC_AMPC-CVA.pdf#page=9)\n[同 p.10 小児・表3-2](https://www.theidaten.jp/data/AMPC_AMPC-CVA.pdf#page=10)",
+          "interpretation"
+        ],
+        [
           "アベロックス",
           "[[size:18:[[yellow:**【咬傷：ペニシリンアレルギー時】**]]]]\n海外のIDSA皮膚軟部組織感染症診療ガイドライン2014（第XII節・Table 5）では、[[red:**モキシフロキサシン単剤**]]が代替候補。嫌気性菌にも活性を有するため単剤で使用できる。国内では咬傷感染に対して適応外。QT延長等の安全性を考慮する。\n[IDSA 2014 第XII節・Table 5](https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/)",
           "guideline"
@@ -877,6 +882,10 @@
         [
           "亀田総合病院 感染症内科",
           "https://www.kameda.com/pr/infectious_disease/post_362.html"
+        ],
+        [
+          "日本感染症教育研究会（IDATEN）AMPC・AMPC/CVA供給不足における対応 2023 p.9–10",
+          "https://www.theidaten.jp/data/AMPC_AMPC-CVA.pdf#page=9"
         ]
       ]
     }

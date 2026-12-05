@@ -842,6 +842,43 @@
           "https://academic.oup.com/cid/article/56/1/e1/415705"
         ]
       ]
+    },
+    "bite": {
+      "title": "噛み傷・咬傷（動物・ヒト）",
+      "scope": "犬・猫・ヒトの咬傷。感染成立後の治療と高リスク創の予防投与を区別する。洗浄・デブリードマン、深部損傷、破傷風・狂犬病リスクも評価する。",
+      "pathogens": "パスツレラ属、カプノサイトファーガ属、MSSA、レンサ球菌、口腔内嫌気性菌、ヒト咬傷ではエイケネラなど。",
+      "points": [
+        [
+          "オーグメンチン",
+          "[[yellow:**[[size:18:【咬傷】]]**]]\n動物咬傷に対して**[[red:好気性菌・嫌気性菌]]**の両方をカバーするために**[[red:AMPC/CVA]]を推奨**。\n[[image:mxaksi5a-ewev6h]]\n例えば**パスツレラ属（Pasteurella spp.）**は犬や猫などのペットや鳥類の口腔内に常在するグラム陰性の[[blue:**通性嫌気性菌**]]。\nそれとMSSAなどもカバーするためにオーグメンチンを選択する。咬傷は腱鞘炎や膿瘍の合併も多い。\n\nパスツレラ属はイヌ咬傷の約15～20%、ネコ咬傷の50%以上で感染を起こす。特に**ネコは歯が細く**、穿刺創になりやすいため感染しやすい。**思ったより深い傷になる**。\n引っかき傷や傷口を舐められることでの感染もある。\n(参照： [亀田総合病院 感染症内科](https://www.kameda.com/pr/infectious_disease/post_362.html))\n\n[形成外科診療ガイドライン2021年版 第3巻 p.60]( https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=76)",
+          "guideline"
+        ],
+        [
+          "ダラシン＋シプロキサン",
+          "[[size:18:[[yellow:**【噛み傷】**]]]]\n基本はオーグメンチンだが、[[red:**クリンダマイシン+シプロフロキサシン**]]も選択肢。ペニシリンアレルギーがあればこちら。\nクリンダマイシン単剤ではパスツレラやエイケネラをカバーできないため、シプロキサンを併用してスペクトルを補う。\n[[image:mxalc49s-az5oz1]]\nまた、\n\n成人の代替療法として検討。小児・妊娠中などでは別途評価する。\n[形成外科診療ガイドライン2021年版 第3巻 p.60](https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=76)",
+          "guideline"
+        ],
+        [
+          "アベロックス",
+          "[[size:18:[[yellow:**【咬傷：ペニシリンアレルギー時】**]]]]\n海外のIDSA皮膚軟部組織感染症診療ガイドライン2014（第XII節・Table 5）では、[[red:**モキシフロキサシン単剤**]]が代替候補。嫌気性菌にも活性を有するため単剤で使用できる。国内では咬傷感染に対して適応外。QT延長等の安全性を考慮する。\n[IDSA 2014 第XII節・Table 5](https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/)",
+          "guideline"
+        ]
+      ],
+      "questions": [],
+      "sources": [
+        [
+          "形成外科診療ガイドライン2021年版（改訂第2版）第3巻 p.60",
+          "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=76"
+        ],
+        [
+          "IDSA皮膚軟部組織感染症診療ガイドライン2014 第XI・XII節／Table 5",
+          "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
+        ],
+        [
+          "亀田総合病院 感染症内科",
+          "https://www.kameda.com/pr/infectious_disease/post_362.html"
+        ]
+      ]
     }
   },
   "drugs": {

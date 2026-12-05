@@ -1308,6 +1308,18 @@
       "source": "Updated recommendations for the treatment of Neisseria gonorrhoeae, Chlamydia trachomatis and Treponema pallidum (syphilis), and new recommendations on syphilis testing and partner services",
       "page": "38",
       "url": "https://iris.who.int/server/api/core/bitstreams/3cb57ec4-fc62-435c-a295-5cbaa5bd0676/content#page=38"
+    },
+    {
+      "id": "mxaffked-gdax50",
+      "path": "assets/clinical-images/mxaffked-gdax50.jpg",
+      "target": "drug:トミロン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "インフルエンザ菌に対するMICの比較",
+      "source": "ガイドライン推奨抗菌薬の肺炎球菌と インフルエンザ菌に対する感受性変化",
+      "page": "5",
+      "url": "https://www.jstage.jst.go.jp/article/shonijibi/34/1/34_34/_pdf/-char/ja#page=5"
     }
   ]
 }

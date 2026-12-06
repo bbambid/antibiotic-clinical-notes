@@ -1620,6 +1620,18 @@
       "source": "予防会HP",
       "page": "",
       "url": "https://yoboukai.co.jp/article/2879/?srsltid=AY6E9613i0uw48WEuwMg4eVYGeA9Uec1WAlXWkXjP6GCL59zMeox-Yxz"
+    },
+    {
+      "id": "mxc14uwo-pot9aj",
+      "path": "assets/clinical-images/mxc14uwo-pot9aj.jpg",
+      "target": "drug:ジスロマック",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "ジェニタリウムではビブラマイシン、アジスロマイシン",
+      "source": "m3記事",
+      "page": "",
+      "url": "https://sp.m3.com/clinical/news/1329012#"
     }
   ]
 }

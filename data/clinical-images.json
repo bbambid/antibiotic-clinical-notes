@@ -1584,6 +1584,18 @@
       "source": "性感染症 診断・治療 ガイドライン ２０１６",
       "page": "61",
       "url": "https://jssti.jp/pdf/guideline-2016.pdf#page=61"
+    },
+    {
+      "id": "mxc06uh7-tdptuh",
+      "path": "assets/clinical-images/mxc06uh7-tdptuh.jpg",
+      "target": "drug:ジスロマック",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "アメリカではドキシサイクリン第1選択",
+      "source": "エイズ治療・研究開発センター",
+      "page": "",
+      "url": "https://www.acc.jihs.go.jp/medics/treatment/handbook/part2/no40.html"
     }
   ]
 }

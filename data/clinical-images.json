@@ -1596,6 +1596,18 @@
       "source": "エイズ治療・研究開発センター",
       "page": "",
       "url": "https://www.acc.jihs.go.jp/medics/treatment/handbook/part2/no40.html"
+    },
+    {
+      "id": "mxc0h5ju-p55cuz",
+      "path": "assets/clinical-images/mxc0h5ju-p55cuz.jpg",
+      "target": "drug:ジスロマック",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "淋菌ではセフトリアキソン",
+      "source": "性感染症 診断・治療 ガイドライン ２０１６",
+      "page": "54",
+      "url": "https://jssti.jp/pdf/guideline-2016.pdf#page=54"
     }
   ]
 }

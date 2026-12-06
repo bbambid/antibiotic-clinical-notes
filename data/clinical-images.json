@@ -1464,6 +1464,18 @@
       "source": "審査事例",
       "page": "",
       "url": "https://www.hpdx.or.jp/shinryohoshu/sinsa_jirei/kikin_shinsa_atukai/shinsa_atukai_i/touyaku_1.files/touyaku_255.pdf"
+    },
+    {
+      "id": "mxb7q93k-xnorck",
+      "path": "assets/clinical-images/mxb7q93k-xnorck.jpg",
+      "target": "drug:エリスロシン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "エリスロマイシン第1選択",
+      "source": "JAID/JSC 感染症治療ガイドライン一呼吸器感染症一",
+      "page": "75",
+      "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=75"
     }
   ]
 }

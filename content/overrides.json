@@ -905,6 +905,18 @@
       "pneumoniaGuideline": "【成人肺炎診療ガイドライン2024：掲載あり（注射剤）】\np.37 表9：インフルエンザ菌性肺炎の入院第三選択。p.38 表12：レジオネラ肺炎の入院第一選択の注射薬として掲載。**緑膿菌肺炎の第一選択**という意味ではない。経口剤と注射剤の位置づけを区別。\n【エビデンス｜p.37 表9】\nhttps://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=37\n【エビデンス｜p.38 表12】\nhttps://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=38",
       "sources": [
         [
+          "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
+          "形成外科診療ガイドライン2021年版（改訂第2版）第3巻",
+          "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=76"
+        ],
+        [
+          "MSDマニュアル",
+          "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/%E5%92%AC%E5%82%B7%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E6%8A%97%E8%8F%8C%E8%96%AC"
+        ],
+        [
           "シプロキサン錠100/200mg 添付文書（JAPIC）",
           "https://pins.japic.or.jp/pdf/newPINS/00049279.pdf"
         ],
@@ -919,14 +931,6 @@
         [
           "成人肺炎診療ガイドライン2024 p.38 表12",
           "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=38"
-        ],
-        [
-          "AMR対策 入院患者における抗微生物薬適正使用編",
-          "https://amr.jihs.go.jp/app/tebiki_hoi.html"
-        ],
-        [
-          "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
-          "https://academic.oup.com/cid/article/56/1/e1/415705"
         ]
       ],
       "pediatric": "",
@@ -942,16 +946,12 @@
       "caution": "腎機能低下、βラクタムアレルギー、抗菌薬関連下痢に注意。",
       "sources": [
         [
-          "PMDA オラセフ錠250mg 添付文書",
-          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6132010F1034_3?user=1"
+          "ATS/IDSA 成人市中肺炎ガイドライン2019",
+          "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults/"
         ],
         [
-          "日本語版サンフォード：セフロキシム アキセチル",
-          "https://lsp-sanford.jp/sguide/body/M005000.php"
-        ],
-        [
-          "成人肺炎診療ガイドライン2024 p.35〜38",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=35"
+          "IDSA ライム病ガイドライン2020",
+          "https://www.idsociety.org/practice-guideline/lyme-disease/"
         ]
       ],
       "clinicalVerdict": [
@@ -971,12 +971,12 @@
       "caution": "ピボキシル基を持つため、カルニチン低下・低血糖に注意。特に小児、長期・反復投与、栄養不良で慎重に評価。\n腎機能、βラクタム過敏症、下痢・CDIに注意。",
       "sources": [
         [
-          "PMDA トミロン錠50・100 添付文書",
-          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6132009F1023_2?user=1"
+          "ガイドライン推奨抗菌薬の肺炎球菌と インフルエンザ菌に対する感受性変化",
+          "https://www.jstage.jst.go.jp/article/shonijibi/34/1/34_34/_pdf/-char/ja#page=5"
         ],
         [
-          "成人肺炎診療ガイドライン2024 p.35〜38",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=35"
+          "急性鼻副鼻腔炎診療ガイドライン2010追補版",
+          "https://www.jstage.jst.go.jp/article/jjrhi/53/2/53_103/_pdf/-char/en#page=33"
         ]
       ],
       "clinicalVerdict": [
@@ -1002,12 +1002,40 @@
       "mrsaEvidence": "【根拠：MRSA感染症の診療ガイドライン2024】経口治療が必要な表在性MRSA皮膚軟部組織感染症にミノサイクリンが候補として記載される。ただし8歳未満の小児には使用しないと明記。膿瘍では切開排膿が基本（IDSA 2014）。",
       "sources": [
         [
-          "日本小児科学会 2025 小児マイコプラズマ肺炎",
-          "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf"
+          "尋常性痤瘡・酒皶治療ガイドライン 2023",
+          "https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/zasou2023.pdf#page=16"
         ],
         [
-          "日本皮膚科学会 尋常性痤瘡・酒皶治療ガイドライン2023",
-          "https://www.dermatol.or.jp/uploads/uploads/files/guideline/zasou2023_230820.pdf"
+          "Sanford Guide to Antimicrobial Therapy 2022, 52nd Edition, p.46, Table 1（42）",
+          "https://studylib.net/doc/27857661/the-sanford-guide-to-antimicrobial-therapy-2022?utm_source=chatgpt.com&p=52"
+        ],
+        [
+          "小児のマイコプラズマ肺炎の診断と治療に関する考え方",
+          "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf#page=4"
+        ],
+        [
+          "学会の活動 ガイドライン・提言・報告等 小児医療 刊行物 スキルアップコンテンツ 各種委員会 体制づくり 開発・相談 その他の取り組み 災害対策関係 マイコプラズマ肺炎流行に対する日本小児科学会からの注意喚起",
+          "https://www.jpeds.or.jp/society-activities/pediatric-medical-care/vaccination/opinion/20619.html"
+        ],
+        [
+          "MRSA感染症の治療ガイドライン2024",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38"
+        ],
+        [
+          "MRSA感染症の治療ガイドライン2024",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=58"
+        ],
+        [
+          "リケッチア症診療の手引き ～つつが虫病と日本紅斑熱～",
+          "https://www.hosp.u-fukui.ac.jp/wp-content/uploads/r-tebiki20190422.pdf#page=11"
+        ],
+        [
+          "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
+          "p.309",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=309"
         ],
         [
           "MRSA感染症の診療ガイドライン2024",
@@ -1018,24 +1046,12 @@
           "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         ],
         [
-          "PMDA ミノマイシン錠50mg",
-          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6152005F1052_3?user=1"
-        ],
-        [
           "WHO M. genitalium 治療推奨（2023）",
           "https://www.ncbi.nlm.nih.gov/books/NBK605755/"
         ],
         [
           "CDC Mycoplasma genitalium STI Treatment Guidelines",
           "https://www.cdc.gov/std/treatment-guidelines/mycoplasmagenitalium.htm"
-        ],
-        [
-          "成人肺炎診療ガイドライン2024：p.38 表11：肺炎マイコプラズマ・外来内服第一選択、入院注射第一選択。成人の記載であり小児には別の指針・安全性を適用。",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=38"
-        ],
-        [
-          "小児のマイコプラズマ肺炎の診断と治療に関する考え方",
-          "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf"
         ]
       ],
       "pediatric": "",
@@ -1056,6 +1072,58 @@
       "clinicalUse": "【MRSAを疑う膿性皮膚感染症】国内MRSA感染症診療ガイドライン2024ではST合剤・ミノサイクリン・クリンダマイシンが明記されるのに対しドキシサイクリンは記載がない。国内での臨床優先度は相対的に低め\n\n【非膿性蜂窩織炎】レンサ球菌カバーが不確実なためドキシサイクリン単剤は原則避ける。",
       "sources": [
         [
+          "医療情報基盤・診療報酬審査支払機構",
+          "https://www.hpdx.or.jp/smph/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei317.html"
+        ],
+        [
+          "尋常性痤瘡・酒皶治療ガイドライン 2023",
+          "https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/zasou2023.pdf#page=15"
+        ],
+        [
+          "Sanford Guide to Antimicrobial Therapy 2022, 52nd Edition, p.46, Table 1（42）",
+          "https://studylib.net/doc/27857661/the-sanford-guide-to-antimicrobial-therapy-2022?utm_source=chatgpt.com&p=52"
+        ],
+        [
+          "プライマリケアのための感染症情報サイト",
+          "https://www.jpca-infection.com/news-detail.php?nid=84"
+        ],
+        [
+          "学会の活動 ガイドライン・提言・報告等 小児医療 刊行物 スキルアップコンテンツ 各種委員会 体制づくり 開発・相談 その他の取り組み 災害対策関係 マイコプラズマ肺炎流行に対する日本小児科学会からの注意喚起",
+          "https://www.jpeds.or.jp/society-activities/pediatric-medical-care/vaccination/opinion/20619.html?utm_source=chatgpt.com"
+        ],
+        [
+          "国立健康危機管理研究機構 国立国際医療センター エイズ治療・研究開発センター",
+          "https://www.acc.jihs.go.jp/medics/treatment/handbook/part2/no40.html"
+        ],
+        [
+          "リケッチア症診療の手引き",
+          "https://www.hosp.u-fukui.ac.jp/wp-content/uploads/r-tebiki20190422.pdf"
+        ],
+        [
+          "小児科診療 86巻13号 （2023年4月発行）",
+          "https://webview.isho.jp/journal/detail/abs/10.34433/pp.0000000183"
+        ],
+        [
+          "医薬品の適応外使用に係る保険診療上の取り扱いについて",
+          "https://kouseikyoku.mhlw.go.jp/kyushu/000254744.pdf#page=28"
+        ],
+        [
+          "日本循環器学会 2026年改訂版 感染性心内膜炎診療ガイドライン",
+          "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Izumi.pdf#page=42"
+        ],
+        [
+          "性感染症診断・治療ガイドライン2026(原文が参照出来ないため引用サイト)",
+          "https://yoboukai.jp/topics/column/1062/"
+        ],
+        [
+          "抗微生物薬適正使用の手引き第3版",
+          "https://www.mhlw.go.jp/content/10900000/001168459.pdf#page=29"
+        ],
+        [
+          "IDSA人工関節感染症GL2013 Table 3・推奨23/25",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
           "IDSA 2014 皮膚軟部組織感染症ガイドライン",
           "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         ],
@@ -1066,6 +1134,10 @@
         [
           "日本小児科学会 マイコプラズマ肺炎の診断と治療（2025年改訂）",
           "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf"
+        ],
+        [
+          "2026年国内報告：M. genitalium感染症の治療成績",
+          "https://sti.b-journal.net/10.24775/jjsti.O-2025-0005/index.html"
         ]
       ],
       "toothStudy": "①Todd SR, et al. J Pediatr. 2015;166:1246–1251. 8歳未満のドキシサイクリン投与児58例と非投与213例を比較。投与群でテトラサイクリン様の永久歯着色は**0/58例**。歯の色調・エナメル質形成不全にも有意差なし。短期投与による歯牙着色リスクが低いことを支持する。\n②追加研究：Pöyhönen H, et al. J Antimicrob Chemother. 2017\n8歳未満の投与児38例で永久歯のテトラサイクリン様着色・エナメル質形成不全を**認めなかった**",
@@ -1090,8 +1162,24 @@
       "formulationSafety": "【ヒヤリハット：有効成分の化学形が異なる】\n・エリスロシン錠100mg/200mg：エリスロマイシンステアリン酸塩。\n・エリスロマイシン錠200mg「サワイ」：エリスロマイシン（日局）。\n・エリスロシンDS・W顆粒：エリスロマイシンエチルコハク酸エステル。\n【実務上の注意】名称が似ていても塩・エステルが異なり、製剤ごとの適応症にも差がある。特にエリスロシン錠とサワイ錠は適応症一覧が一致しない。処方薬の販売名・有効成分・承認適応・変更調剤の可否を確認。力価が同じという理由だけで変更可能とは判断しない。",
       "sources": [
         [
-          "成人肺炎診療ガイドライン2024：p.38 表11：肺炎マイコプラズマ・外来第一選択。",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=38"
+          "抗菌薬エリスロマイシンの新作用",
+          "https://www.jstage.jst.go.jp/article/orltokyo1958/50/3/50_3_195/_pdf#page=3"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン一呼吸器感染症一",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=75"
+        ],
+        [
+          "気管支拡張症に対するマクロライド系抗菌薬の適正使用のお願い",
+          "https://www.jrs.or.jp/information/file/makuroraidokoukinyakunofusoku20250424.pdf#page=2"
+        ],
+        [
+          "咳嗽に関するガイドライン第2版",
+          "https://minds.jcqhc.or.jp/common/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://minds.jcqhc.or.jp/common/summary/pdf/c00177.pdf&dButton=false&pButton=false&oButton=false&sButton=true#zoom=auto&pagemode=none&_wpnonce=3b871a512b#page=50"
+        ],
+        [
+          "小児呼吸器感染症診療ガイドライン2022　百日咳に関する追補版",
+          "https://jspp1969.jp/assets/documents/supplement-on-whooping-cough_ver01.pdf#page=6"
         ]
       ],
       "pediatric": "",
@@ -1111,8 +1199,32 @@
       ],
       "sources": [
         [
-          "RXM 150mg/日×3か月：国内30例の原著論文（1997）",
-          "https://pubmed.ncbi.nlm.nih.gov/9057933/"
+          "尋常性ざ瘡治療ガイドライン2023",
+          "https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/zasou2023.pdf#page=15"
+        ],
+        [
+          "Twitter",
+          "https://x.com/tomatom01987693/status/1418903569068142604?a=FJ61lKkgpMQoIodXppw&s=46"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン―呼吸器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=75"
+        ],
+        [
+          "日本内科学会雑誌 109 巻 10 号",
+          "https://www.jstage.jst.go.jp/article/naika/109/10/109_2132/_pdf#page=4"
+        ],
+        [
+          "咳嗽に関するガイドライン第2版",
+          "https://minds.jcqhc.or.jp/common/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://minds.jcqhc.or.jp/common/summary/pdf/c00177.pdf&dButton=false&pButton=false&oButton=false&sButton=true#zoom=auto&pagemode=none&_wpnonce=3b871a512b#page=40"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン―呼吸器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=66"
+        ],
+        [
+          "非結核性抗酸菌症の診断と治療",
+          "https://www.jstage.jst.go.jp/article/naika/110/9/110_1815/_pdf#page=5"
         ]
       ],
       "pediatric": "",
@@ -1132,28 +1244,88 @@
       "caution": "【国内内服用量】成人通常150mg（力価）を6時間ごと、重症感染症300mgを8時間ごと。小児通常15mg/kg/日、重症20mg/kg/日を3～4回分割（年齢・体重・症状により適宜増減）。【重要】偽膜性大腸炎・CDI（投与中または投与後の下痢・腹痛・発熱に注意）。重篤な皮膚障害、肝障害、血球減少にも注意。エリスロマイシン併用禁忌。食道炎・食道潰瘍を避けるため十分な水で服用し、服用直後の臥床を避ける。国内電子添文2026年6月改訂版を参照。",
       "sources": [
         [
+          "医学界新聞プラス ［第4回］蜂窩織炎の要点と誤診パターン",
+          "https://www.igaku-shoin.co.jp/paperplus/archive/y2026/baikinya04"
+        ],
+        [
+          "亀田グループサイト",
+          "https://medical.kameda.com/general/medical/assets/14.pdf"
+        ],
+        [
+          "抗微生物薬適正使用の手引き",
+          "https://www.mhlw.go.jp/content/10900000/001630903.pdf#page=90"
+        ],
+        [
+          "MRSA感染症の診療ガイドライン2024",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38"
+        ],
+        [
+          "MRSA感染症の診療ガイドライン2024",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=58"
+        ],
+        [
+          "医療情報基盤・診療報酬審査支払い機構",
+          "https://www.hpdx.or.jp/smph/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei405.html"
+        ],
+        [
+          "JAID/JSC感染症治療ガイドライン2016―歯性感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
+        ],
+        [
+          "抗微生物薬剤適正使用の手引き第1四版",
+          "https://www.mhlw.go.jp/content/10900000/001630903.pdf#page=67"
+        ],
+        [
+          "形成外科診療ガイドライン2021年版（改訂第2版）第3巻",
+          "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=76"
+        ],
+        [
+          "MSDマニュアル",
+          "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/%E5%92%AC%E5%82%B7%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E6%8A%97%E8%8F%8C%E8%96%AC"
+        ],
+        [
+          "肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=64"
+        ],
+        [
+          "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
+          "日本循環器学会 2026年改訂版 感染性心内膜炎診療ガイドライン",
+          "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Izumi.pdf?utm_source=chatgpt.com#page=42"
+        ],
+        [
+          "日本小児科学会 小児のマイコプラズマ肺炎の診断と治療に関する考え方（2025）",
+          "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf"
+        ],
+        [
+          "サンフォード",
+          "https://lsp-sanford.jp/sguide/body/T048000.php?utm_source=chatgpt.com"
+        ],
+        [
+          "p.309",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=309"
+        ],
+        [
+          "頻度の高い肺炎球菌、次いでインフルエンザ菌",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=58"
+        ],
+        [
+          "産婦人科診療ガイドライン 婦人科外来編2023",
+          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=9"
+        ],
+        [
+          "JAID/JSC感染症治療ガイドライン2015―尿路感染症・男性性器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf?utm_source=chatgpt.com#page=5"
+        ],
+        [
           "PMDA ダラシンカプセル75mg／150mg（2026年6月改訂電子添文）",
           "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6112001M1031_3?user=1"
         ],
         [
           "審査情報提供事例405：クリンダマイシン塩酸塩（歯科薬物２）",
           "https://www.hpdx.or.jp/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei405.html"
-        ],
-        [
-          "CDC 歯科抗菌薬処方チェックリスト",
-          "https://www.cdc.gov/antibiotic-use/media/pdfs/dental-fact-sheet-508.pdf"
-        ],
-        [
-          "IDSA 2014 皮膚軟部組織感染症ガイドライン",
-          "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
-        ],
-        [
-          "日本小児科学会 マイコプラズマ肺炎の診断と治療（2025年改訂）",
-          "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf"
-        ],
-        [
-          "医療情報基盤・診療報酬審査支払機構",
-          "https://www.hpdx.or.jp/smph/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei405.html"
         ]
       ],
       "pediatric": "",
@@ -1169,32 +1341,76 @@
       "caution": "【相互作用】CAMに比べCYP3A阻害作用が弱い。QT延長薬との併用、抗不整脈薬、ワルファリン、ジゴキシン、シクロスポリンなどは個別に確認。制酸剤（Al/Mg）との同時服用による吸収への影響、肝機能障害、重症筋無力症の増悪、消化器症状に注意。\n【薬物動態】組織移行性・長い消失半減期により短期投与後も作用が持続",
       "sources": [
         [
-          "八尾市2024 歯科フォーミュラリ（JAID/JSC2019参照）",
-          "https://www.ypa21.or.jp/pdf/formularyinfo08_2024.pdf"
+          "小児呼吸器感染症診療ガイドライン 2022百日咳に関する追補版",
+          "https://jspp1969.jp/assets/documents/supplement-on-whooping-cough_ver01.pdf#page=6"
         ],
         [
-          "国内歯性感染症由来菌 感受性調査（2018年採取・2025年報告）",
-          "https://www.sciencedirect.com/science/article/pii/S1341321X2500128X"
+          "抗微生物薬適正使用の手引き第四版",
+          "https://www.mhlw.go.jp/content/10900000/001630903.pdf#page=73"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=63"
+        ],
+        [
+          "性感染症 診断・治療 ガイドライン ２０１６",
+          "https://jssti.jp/pdf/guideline-2016.pdf#page=61"
+        ],
+        [
+          "国立健康危機管理研究機構 国立国際医療センター エイズ治療・研究開発センター",
+          "https://www.acc.jihs.go.jp/medics/treatment/handbook/part2/no40.html"
+        ],
+        [
+          "性感染症 診断・治療 ガイドライン ２０１６",
+          "https://jssti.jp/pdf/guideline-2016.pdf#page=54"
+        ],
+        [
+          "m3記事",
+          "https://sp.m3.com/clinical/news/1329012#"
+        ],
+        [
+          "性感染症診断・治療ガイドライン2026(原文が参照出来ないため引用サイト)",
+          "https://yoboukai.jp/topics/column/1062/"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン―呼吸器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=75"
+        ],
+        [
+          "日本内科学会雑誌 109 巻 10 号",
+          "https://www.jstage.jst.go.jp/article/naika/109/10/109_2132/_pdf#page=4"
+        ],
+        [
+          "咳嗽に関するガイドライン第2版",
+          "https://minds.jcqhc.or.jp/common/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://minds.jcqhc.or.jp/common/summary/pdf/c00177.pdf&dButton=false&pButton=false&oButton=false&sButton=true#zoom=auto&pagemode=none&_wpnonce=3b871a512b#page=40"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン―呼吸器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=66"
+        ],
+        [
+          "非結核性抗酸菌症の診断と治療",
+          "https://www.jstage.jst.go.jp/article/naika/110/9/110_1815/_pdf#page=5"
+        ],
+        [
+          "急性鼻副鼻腔炎診療ガイドライン2010年版（追補版）",
+          "https://www.jstage.jst.go.jp/article/jjrhi/53/2/53_103/_pdf/-char/en#page=39"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン 2016 ―歯性感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
+        ],
+        [
+          "抗微生物薬適正使用の手引き第四版",
+          "https://h-crisis.niph.go.jp/wp-content/uploads/2026/05/001630903.pdf#page=67"
         ],
         [
           "審査情報提供事例374：AZMの百日咳・小児副鼻腔炎",
           "https://www.hpdx.or.jp/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei_374.html"
         ],
         [
-          "厚労省 抗微生物薬適正使用の手引き 第4版 医科・外来編",
-          "https://www.mhlw.go.jp/content/10900000/001630903.pdf"
-        ],
-        [
-          "日本性感染症学会2025 性器クラミジア章",
-          "https://jssti.jp/pdf/2-4_2025.pdf"
-        ],
-        [
-          "日本呼吸器学会 成人肺炎診療ガイドライン2024",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf"
-        ],
-        [
-          "成人肺炎診療ガイドライン2024：p.38 表11：肺炎マイコプラズマ・外来第一選択。入院注射薬でも第一選択。p.38 表12：レジオネラ属・入院注射薬第一選択。",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=38"
+          "2026年国内報告：M. genitalium感染症の治療成績",
+          "https://sti.b-journal.net/10.24775/jjsti.O-2025-0005/index.html"
         ]
       ],
       "clinicalVerdict": [
@@ -1215,16 +1431,64 @@
       "comparison": "ケフラール（セファクロル）\n第2世代セフェム。IDSA 2014は蜂窩織炎の候補としてセファレキシンは上がっているがセファクロルは無い。いずれもMRSAには期待しない。\nセファレキシンに比べて[[blue:**薬疹リスクが高く**]]、**H.influenzae(インフルエンザ菌)やモラクセラカバーを拡充**したものなので、膀胱炎や蜂窩織炎で**あえて使う必要なし**。",
       "sources": [
         [
+          "形成外科診療ガイドライン2021 3 創傷疾患",
+          "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=109"
+        ],
+        [
+          "形成外科診療ガイドライン2021 3 創傷疾患",
+          "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=110"
+        ],
+        [
+          "抗微生物薬適正使用の手引き第四版",
+          "https://www.mhlw.go.jp/content/10900000/001630903.pdf#page=90"
+        ],
+        [
+          "JAID/JSC感染症治療ガイドライン2015―尿路感染症・男性性器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=5"
+        ],
+        [
+          "Aminopenicillins | EUCAST revised breakpoints & reporting considerations",
+          "https://storage.googleapis.com/publicfiles.asainc.net.au/AUSCAST%20Pages/04_Aminopenicillins-EUCAST%20revised%20breakpoints%20and%20reporting%20considerations%20%28v1.0%20August%202025%29.pdf#page=2"
+        ],
+        [
+          "診療ガイドライン婦⼈科外来編2023年第3回コンセンサスミーティング⽤資料",
+          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=9"
+        ],
+        [
+          "つだ小児科クリニックHP(ガイドライン原文を転載したもの)",
+          "https://tsudashonika.com/disease-cat/respiratory/child-respiratory-infections-guideline/"
+        ],
+        [
+          "抗微生物薬適正使用の手引き第四版",
+          "https://www.mhlw.go.jp/content/10900000/001630930.pdf?utm_source=chatgpt.com#page=26"
+        ],
+        [
+          "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
+          "プライマリケア学会",
+          "https://www.jpca-infection.com/news-detail.php?nid=41"
+        ],
+        [
+          "ガイドラインp.6",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf"
+        ],
+        [
+          "note(薬剤師知識bot)",
+          "https://note.com/drug_memo/n/nd1ef88d95387"
+        ],
+        [
+          "治療アルゴリズム",
+          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf?utm_source=chatgpt.com#page=95"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf?utm_source=chatgpt.com#page=62"
+        ],
+        [
           "IDSA SSTI 2014／蜂窩織炎・膿瘍",
           "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
-        ],
-        [
-          "Moran et al. JAMA 2017／セファレキシン±ST合剤 RCT",
-          "https://pubmed.ncbi.nlm.nih.gov/28535235/"
-        ],
-        [
-          "JAID/JSC 感染症治療ガイドライン 2015 ―尿路感染症・男性性器感染症―",
-          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf"
         ]
       ],
       "clinicalVerdict": [
@@ -1243,6 +1507,30 @@
       "avoid": "AMPC単剤で十分な病態に[[blue:**漫然と広域化しない**]]。\nBLNARにはCVA追加だけで解決しない。",
       "caution": "クラブラン酸の影響で**[[blue:下痢が多い]]**ので注意。\n肝障害や、**ワーファリンの作用を増強する**こともある",
       "sources": [
+        [
+          "小児急性中耳炎診療ガイドライン2024",
+          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=65"
+        ],
+        [
+          "形成外科診療ガイドライン2021年版（改訂第2版）第3巻",
+          "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=76"
+        ],
+        [
+          "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf?utm_source=chatgpt.com#page=62"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024 p.39",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf?utm_source=chatgpt.com#page=64"
+        ],
+        [
+          "亀田総合病院 感染症内科",
+          "https://www.kameda.com/pr/infectious_disease/post_362.html"
+        ],
         [
           "成人肺炎診療ガイドライン2024：p.37 表9：インフルエンザ菌性肺炎・外来第一選択（アモキシシリン／クラブラン酸）。薬剤感受性を確認し、高用量を推奨する注記あり",
           "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=37"
@@ -1266,12 +1554,16 @@
       "comparison": "・セファレキシン：第1世代。皮膚膿瘍では**黄色ブドウ球菌(MSSA)**を狙い、非膿性蜂窩織炎では**A群β溶血性レンサ球菌(溶連菌)**を主に狙うときに使う。**e.coli**にも効くので**膀胱炎**でも使える。\n・セファクロル：第2世代。感受性レンサ球菌・MSSAに加え、インフルエンザ菌等にも適応菌種がある。",
       "sources": [
         [
-          "産婦人科診療ガイドライン 婦人科外来編2023",
-          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf"
+          "JAID/JSC 感染症治療ガイドライン 2015―尿路感染症・男性性器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf"
         ],
         [
-          "JAID/JSC感染症治療ガイドライン2015―尿路感染症・男性性器感染症―",
-          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf"
+          "小児急性中耳炎診療ガイドライン2024",
+          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=65"
+        ],
+        [
+          "急性鼻副鼻腔炎診療ガイドライン２０１０年版",
+          "https://www.jstage.jst.go.jp/article/jjrhi/50/1/50_1_61/_pdf/-char/ja"
         ],
         [
           "抗微生物薬適正使用の手引き 第四版",
@@ -1280,6 +1572,22 @@
         [
           "小児急性中耳炎ガイドライン2024",
           "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf"
+        ],
+        [
+          "仙台歯科医師会 推奨抗菌薬リスト（決定版）",
+          "https://s-da.or.jp/sda23/wp-content/uploads/2024/10/20241210-%E6%AD%AF%E7%A7%91%E6%8E%A8%E5%A5%A8%E6%8A%97%E8%8F%8C%E8%96%AC%EF%BC%8820240901-%E6%B1%BA%E5%AE%9A%E4%BF%AE%E6%AD%A3%E7%89%88%EF%BC%89.pdf"
+        ],
+        [
+          "産婦人科診療ガイドライン 婦人科外来編2023",
+          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=8"
+        ],
+        [
+          "JAID/JSC感染症治療ガイドライン2015―尿路感染症・男性性器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf?utm_source=chatgpt.com#page=5"
+        ],
+        [
+          "産婦人科診療ガイドライン 婦人科外来編2023",
+          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf"
         ]
       ],
       "clinicalVerdict": [
@@ -1299,15 +1607,43 @@
       "caution": "[[blue:**ピボキシル基によるカルニチン低下・低血糖**]]に注意（特に小児、反復投与、栄養不良）\nまた、[[blue:**Clostridioides difficile感染症（CDI）**]]に注意。セフェム系を含む抗菌薬はCDIのリスク因子となり得る。\n抗菌薬関連下痢・偽膜性大腸炎に注意する。\n腎機能・βラクタム過敏症・下痢を確認。",
       "sources": [
         [
+          "小児急性中耳炎ガイドライン2024",
+          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=67"
+        ],
+        [
+          "小児急性中耳炎ガイドライン2024",
+          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=95"
+        ],
+        [
+          "急性鼻副鼻腔炎診療ガイドラインの発刊に際して",
+          "https://www.jstage.jst.go.jp/article/jjrhi/53/2/53_103/_pdf/-char/en#page=33"
+        ],
+        [
+          "診療ガイドライン婦⼈科外来編2023年第3回コンセンサスミーティング⽤資料",
+          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=9"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン 2015 ―尿路感染症・男性性器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf?utm_source=chatgpt.com#page=5"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=60"
+        ],
+        [
+          "仙台歯科医師会 推奨抗菌薬リスト（決定版）",
+          "https://s-da.or.jp/sda23/wp-content/uploads/2024/10/20241210-%E6%AD%AF%E7%A7%91%E6%8E%A8%E5%A5%A8%E6%8A%97%E8%8F%8C%E8%96%AC%EF%BC%8820240901-%E6%B1%BA%E5%AE%9A%E4%BF%AE%E6%AD%A3%E7%89%88%EF%BC%89.pdf"
+        ],
+        [
+          "頻度の高い肺炎球菌、次いでインフルエンザ菌",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=58"
+        ],
+        [
           "成人肺炎診療ガイドライン2024 p.35 図4（外来細菌性肺炎・BLNAR考慮時のセフジトレン高用量）",
           "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=35"
         ],
         [
           "日本呼吸器学会『成人肺炎診療ガイドライン2024』p.37 表9（インフルエンザ菌：外来第一選択薬・高用量・感受性確認）",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=37"
-        ],
-        [
-          "成人肺炎診療ガイドライン2024：p.35 図4：外来の細菌性肺炎でBLNARを考慮する場合、セフジトレン高用量。p.37 表9：インフルエンザ菌性肺炎・外来第一選",
           "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=37"
         ]
       ],
@@ -1328,36 +1664,32 @@
       "caution": "【BA】\nセフポドキシム プロキセチル錠の**BAは約50%**で第3世代ではマシな方。食事で吸収が改善し、胃内pH上昇薬で吸収が低下し得る。\n\n【服薬回数】\n通常分2で、分3製剤に比べ負担が少ない\n\n【ピボキシル基なし】\nカルニチン消費を起こさない。\n\n【共通注意】\n腎機能・過敏症・下痢\n[[blue:**Clostridioides difficile感染症**]]に注意。",
       "sources": [
         [
-          "セフポドキシムの薬物動態総説（BA約50%、食事の影響）",
-          "https://pubmed.ncbi.nlm.nih.gov/1726203/"
-        ],
-        [
-          "IDSA 2025 複雑性UTI：経口薬の吸収率・尿中排泄率 表3",
-          "https://doi.org/10.1093/cid/ciaf460"
-        ],
-        [
-          "IDSA/ESCMID 2010 単純性膀胱炎：セフポドキシムの位置づけ",
-          "https://academic.oup.com/cid/article/52/5/e103/388285"
-        ],
-        [
-          "小児急性中耳炎ガイドライン2024",
-          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=66)"
-        ],
-        [
-          "産婦人科診療ガイドライン 婦人科外来編2023",
+          "診療ガイドライン婦⼈科外来編2023年第3回コンセンサスミーティング⽤資料",
           "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=9"
         ],
         [
-          "JAID/JSC感染症治療ガイドライン2015―尿路感染症・男性性器感染症―",
+          "JAID/JSC 感染症治療ガイドライン 2015 ―尿路感染症・男性性器感染症―",
           "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf?utm_source=chatgpt.com#page=5"
         ],
         [
-          "急性鼻副鼻腔炎ガイドライン2010",
-          "https://minds.jcqhc.or.jp/common/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://minds.jcqhc.or.jp/common/summary/pdf/c00181.pdf&dButton=false&pButton=false&oButton=false&sButton=true#zoom=auto&pagemode=none&_wpnonce=3b871a512b"
+          "サンフォード",
+          "https://lsp-sanford.jp/sguide/body/T048000.php?utm_source=chatgpt.com"
         ],
         [
-          "抗微生物薬適正使用の手引き第四版歯科編",
-          "https://www.mhlw.go.jp/content/10900000/001630930.pdf"
+          "急性鼻副鼻腔炎診療ガイドライン2010年版（追補版）",
+          "https://www.jstage.jst.go.jp/article/jjrhi/53/2/53_103/_pdf/-char/en#page=34"
+        ],
+        [
+          "抗微生物薬適正使用の手引き歯科編",
+          "https://www.mhlw.go.jp/content/10900000/001630930.pdf#page=20"
+        ],
+        [
+          "頻度の高い肺炎球菌、次いでインフルエンザ菌",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=58"
+        ],
+        [
+          "ATS/IDSA 成人市中肺炎ガイドライン2019",
+          "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults/"
         ]
       ],
       "clinicalVerdict": [
@@ -1377,40 +1709,60 @@
       "caution": "CYP3A阻害による相互作用、QT延長、肝障害、腎機能低下時の減量・投与間隔、耐性菌選択に注意。\n非定型病原体に有効でもマクロライド耐性マイコプラズマでは無効なことあり。",
       "sources": [
         [
-          "厚労省 手引きダイジェスト：急性鼻副鼻腔炎",
-          "https://amr.jihs.go.jp/app/tebiki_digest.html"
-        ],
-        [
-          "日本呼吸器学会 成人肺炎診療ガイドライン2024",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf"
-        ],
-        [
-          "IDSA 急性細菌性鼻副鼻腔炎ガイドライン",
-          "https://academic.oup.com/cid/article/54/8/e72/367144"
-        ],
-        [
-          "AAO-HNS 成人副鼻腔炎ガイドライン2025",
-          "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1002/ohn.1342"
-        ],
-        [
-          "日本プライマリ・ケア連合学会：百日咳の抗菌薬Q&A（AZMの適応に関する注釈）",
-          "https://www.jpca-infection.com/column-detail.php?nid=95"
-        ],
-        [
-          "JAID/JSC感染症治療ガイドライン2016 歯性感染症（原文）",
-          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf"
-        ],
-        [
-          "厚労省 抗微生物薬適正使用の手引き 第4版 歯科編",
-          "https://www.mhlw.go.jp/content/10906000/001575317.pdf"
-        ],
-        [
-          "成人肺炎診療ガイドライン2024：p.38 表11：肺炎マイコプラズマ・外来第一選択（マクロライド系）。肺炎球菌ではマクロライド耐性に注意。",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=38"
-        ],
-        [
           "副鼻腔気管支症候群に対するクラリスロマイシン【内服薬】の投与量 について",
           "https://www.hpdx.or.jp/shinryohoshu/sinsa_jirei/kikin_shinsa_atukai/shinsa_atukai_i/touyaku_1.files/touyaku_255.pdf"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン―呼吸器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=75"
+        ],
+        [
+          "日本内科学会雑誌 109 巻 10 号",
+          "https://www.jstage.jst.go.jp/article/naika/109/10/109_2132/_pdf#page=4"
+        ],
+        [
+          "咳嗽に関するガイドライン第2版",
+          "https://minds.jcqhc.or.jp/common/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://minds.jcqhc.or.jp/common/summary/pdf/c00177.pdf&dButton=false&pButton=false&oButton=false&sButton=true#zoom=auto&pagemode=none&_wpnonce=3b871a512b#page=40"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン―呼吸器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=66"
+        ],
+        [
+          "非結核性抗酸菌症の診断と治療",
+          "https://www.jstage.jst.go.jp/article/naika/110/9/110_1815/_pdf#page=5"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=63"
+        ],
+        [
+          "『小児呼吸器感染症診療ガイドライン 2022 百日咳に関する追補版』Ver.1",
+          "https://www.jspid.jp/wp-content/uploads/2025/08/guide_bp_20250820.pdf#page=6"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン 2016 ―歯性感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
+        ],
+        [
+          "亀田総合病院感染症内科",
+          "https://www.kameda.com/pr/infectious_disease/post_74.html"
+        ],
+        [
+          "尋常性ざ瘡治療ガイドライン2023",
+          "https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/zasou2023.pdf#page=15"
+        ],
+        [
+          "Twitter",
+          "https://x.com/tomatom01987693/status/1418903569068142604?a=FJ61lKkgpMQoIodXppw&s=46"
+        ],
+        [
+          "鼻副鼻腔炎診療の手引き",
+          "https://www.jstage.jst.go.jp/article/jjrhi/63/1/63_1/_pdf/-char/ja#page=51"
+        ],
+        [
+          "ATS/ERS/ESCMID/IDSA 非結核性抗酸菌症治療ガイドライン2020",
+          "https://www.idsociety.org/practice-guideline/nontuberculous-mycobacterial-ntm-diseases/"
         ]
       ],
       "clinicalVerdict": [
@@ -1430,6 +1782,10 @@
       "caution": "腎機能調整、腱障害、末梢神経障害、中枢神経症状、QT延長、血糖異常などに注意。",
       "pneumoniaGuideline": "【成人肺炎診療ガイドライン2024：掲載あり】\np.37 表8：肺炎球菌・外来第二選択。p.37 表9：インフルエンザ菌・外来第二選択。p.38 表12：レジオネラ属・入院注射第一選択。\n【エビデンス｜該当ページ】\nhttps://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=38",
       "sources": [
+        [
+          "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
         [
           "成人肺炎診療ガイドライン2024：p.37 表8：肺炎球菌・外来第二選択。p.37 表9：インフルエンザ菌・外来第二選択。p.38 表12：レジオネラ属・入院注射第",
           "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=38"
@@ -1452,6 +1808,22 @@
       "caution": "腎機能・過敏症を確認。",
       "sources": [
         [
+          "診療ガイドライン婦⼈科外来編 2023 年",
+          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=8"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン 2015 ―尿路感染症・男性性器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf"
+        ],
+        [
+          "急性鼻副鼻腔炎診療ガイドライン2010年版（追補版）",
+          "https://www.jstage.jst.go.jp/article/jjrhi/53/2/53_103/_pdf/-char/en#page=34"
+        ],
+        [
+          "JAID/JSC感染症治療ガイドライン2015―尿路感染症・男性性器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf?utm_source=chatgpt.com#page=5"
+        ],
+        [
           "2017年版の推奨表（2018年講演資料・該当ページを含むPDF）",
           "https://www.touei.or.jp/pdf/eveningseminar_20181110.pdf"
         ],
@@ -1462,14 +1834,6 @@
         [
           "小児呼吸器感染症診療ガイドライン2022（学会公式案内）",
           "https://www.jspid.jp/guideline/"
-        ],
-        [
-          "厚生労働省 抗微生物薬適正使用の手引き 第四版（GAS咽頭炎）",
-          "https://www.mhlw.go.jp/content/10906000/001506330.pdf"
-        ],
-        [
-          "診療ガイドライン婦⼈科外来編 2023 年",
-          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=8)"
         ]
       ],
       "clinicalVerdict": [
@@ -1488,7 +1852,40 @@
       "avoid": "**MRSA**が疑われる膿性皮膚感染症では効かない。広い菌種を狙う必要がない典型的な非膿性蜂窩織炎は優先しない。\nインフルエンザ菌でも[[blue:**BLNARは無効**]]。**BLNARにも有効な第三世代セフェム****を選択して使う。\nあえてセファレキシンでなくセファクロルを使うシチュエーションあまりない、セファレキシンの流通が悪いから代替としていいかも。\n\n[[yellow:[[size:18:**【急性副鼻腔炎】**]]]]\n**肺炎球菌、インフルエンザ菌**が2大起炎菌。セフェム系ではセフジトレンが推奨。日本では[[blue:**セファクロルに対する耐性率が非常に高いため不適。**]]\n[[image:mwus9s2d-102unj]]\n\n\n[[yellow:[[size:18:**【急性中耳炎】**]]]]\n**肺炎球菌、インフルエンザ菌**が2大起炎菌。\nセフェム系ではセフジトレンが推奨。\nセファレキシンよりインフルエンザ菌やモラクセラに対して活性は向上しているが、使わない。\nガイドラインに記載なし\n\n\n[[yellow:**[[size:18:【溶連菌性咽頭炎】]]**]]\n[[red:**アモキシシリン**]]の10日間投与が第１選択で、第2選択は**セファレキシン**10日間。\nセファクロルは記載なし。\n[[image:mxa3lv56-2se76k]]\n\n\n[[yellow:**[[size:18:【歯性感染症】]]**]]\n歯性では**口腔レンサ球菌が73%**、**偏性嫌気性Prevotella属が48%**など。セファレキシンはアモキシシリンが流通が悪い時のAccessの選択肢として記載されているが、セファクロルはなし。\n[[image:mwuwwjaz-tsv3bt]]\n\n\n[[yellow:**[[size:18:【肺炎】]]**]]\n肺炎球菌性、レンサ球菌性など問わずセファクロルは選択肢にならない。\n([ガイドライン p.37](https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf?utm_source=chatgpt.com#page=62))",
       "caution": "ケフラールカプセル250mg：成人および体重20kg以上の小児は通常750mg/日を3回分割、重症例等では1500mg/日を3回分割。幼小児用細粒やL-ケフラール顆粒は用法・適応が異なる。βラクタム過敏症、腎機能障害、重篤な皮膚障害、血液障害、抗菌薬関連大腸炎等に注意。",
       "comparison": "・**ケフレックス（セファレキシン）**\n第1世代。レンサ球菌・MSSAを狙う典型的な非膿性蜂窩織炎の代表的候補。**ケフラールより腸管吸収が良い**、インフルエンザ菌が無い分狭域、**アナフィラキシー率が低い**。\n・どちらもMRSAには期待しない。",
-      "sources": [],
+      "sources": [
+        [
+          "JAID/JSC感染症治療ガイドライン2015―尿路感染症・男性性器感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=5"
+        ],
+        [
+          "JAID/JSC感染症治療ガイドライン2015",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=6"
+        ],
+        [
+          "診療ガイドライン婦人科外来編資料",
+          "https://www.jaog.or.jp/wp/wp-content/uploads/2022/08/20220816.pdf#page=10"
+        ],
+        [
+          "急性鼻副鼻腔炎診療ガイドライン2010年版（追補版）",
+          "https://www.jstage.jst.go.jp/article/jjrhi/53/2/53_103/_pdf/-char/en#page=34"
+        ],
+        [
+          "つだ小児科クリニックHP(ガイドライン原文を転載したもの)",
+          "https://tsudashonika.com/disease-cat/respiratory/child-respiratory-infections-guideline/"
+        ],
+        [
+          "抗微生物薬適正使用の手引き第四版",
+          "https://www.mhlw.go.jp/content/10900000/001630930.pdf?utm_source=chatgpt.com#page=26"
+        ],
+        [
+          "セファクロルのアレルギーが多い記事",
+          "http://www.theidaten.jp/wp_new/20200504-82/"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf?utm_source=chatgpt.com#page=62"
+        ]
+      ],
       "clinicalVerdict": [
         "第2世代セフェム、セファレキシンより広域だが必要性は要検討 アレルギー注意",
         "インフルエンザ菌がある分セファレキシンより広域。膀胱炎でガイドラインに入る。"
@@ -1506,12 +1903,36 @@
       "caution": "国内添付文書に『他剤が無効又は使用できない場合にのみ投与を考慮』の警告。高K血症（ACE阻害薬・ARB・MRA等との併用）、腎機能低下、骨髄抑制、重篤な薬疹（SJS/TEN・DRESS・AGEP）、薬物相互作用に注意。妊婦・新生児・G6PD欠乏症など禁忌も確認。2026年6月にAGEPが重大な副作用に追記された。",
       "sources": [
         [
-          "PMDA バクタ配合錠 添付文書（2026年6月）",
-          "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/343018_6290100D1088_2_09"
+          "MRSA感染症の診療ガイドライン2024",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38"
         ],
         [
-          "PMDA 2026年6月安全性改訂",
-          "https://www.pmda.go.jp/files/000281101.pdf"
+          "MRSA感染症の診療ガイドライン2024",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=58"
+        ],
+        [
+          "日本循環器学会 2026年改訂版 感染性心内膜炎診療ガイドライン",
+          "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Izumi.pdf#page=42"
+        ],
+        [
+          "形成外科診療ガイドライン2021年版（改訂第2版）第3巻",
+          "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=76"
+        ],
+        [
+          "MSDマニュアル",
+          "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/%E5%92%AC%E5%82%B7%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E6%8A%97%E8%8F%8C%E8%96%AC"
+        ],
+        [
+          "p.309",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=309"
+        ],
+        [
+          "IDSA人工関節感染症GL2013 Table 3・推奨23/25",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
+          "PMDA バクタ配合錠 添付文書（2026年6月）",
+          "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/343018_6290100D1088_2_09"
         ],
         [
           "IDSA SSTI 2014／MRSA・非膿性蜂窩織炎",
@@ -1541,22 +1962,6 @@
         [
           "セファゾリンNa電子添文PDF",
           "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/130107_6132401D3218_2_03"
-        ],
-        [
-          "ASHP/IDSA 周術期抗菌薬予防ガイドライン",
-          "https://www.idsociety.org/globalassets/idsa/practice-guidelines/clinical-practice-guidelines-for-antimicrobial-prophylaxis-in-surgery.pdf"
-        ],
-        [
-          "MSSA中心静脈カテーテル関連血流感染症：セファゾリン推奨",
-          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184468/"
-        ],
-        [
-          "IDSA/ESCMID 2026 S. aureus菌血症コンセンサス",
-          "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
-        ],
-        [
-          "IDSA 2014 皮膚軟部組織感染症ガイドライン",
-          "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         ]
       ],
       "clinicalVerdict": [
@@ -1576,27 +1981,7 @@
       "caution": "経口吸収率は約40～50%（食事によってTmaxが約0.8時間延長）。\n腎機能低下では投与量・間隔の調整が必要。βラクタム過敏症、重篤な下痢・CDI、血球減少、腎障害に注意。",
       "sources": [
         [
-          "PMDA セフスパン 添付文書・インタビューフォーム（2026年）",
-          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6132008C1022_5?user=1"
-        ],
-        [
-          "1993年 薬学雑誌：セフィキシム・セフジニルの開発史",
-          "https://www.jstage.jst.go.jp/article/yakushi1947/113/9/113_9_605/_pdf"
-        ],
-        [
-          "1988年 新薬情報：セフスパンの開発背景",
-          "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1402221768"
-        ],
-        [
-          "FDA/DailyMed セフィキシム：経口吸収率・PK",
-          "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b5a3c547-3bc7-4856-af9c-1bead294f5d9&type=display"
-        ],
-        [
-          "CDC 淋菌感染症治療ガイドライン（2021）",
-          "https://www.cdc.gov/mmwr/volumes/70/rr/rr7004a1.htm"
-        ],
-        [
-          "WHO2024",
+          "Updated recommendations for the treatment of Neisseria gonorrhoeae, Chlamydia trachomatis and Treponema pallidum (syphilis), and new recommendations on syphilis testing and partner services",
           "https://iris.who.int/server/api/core/bitstreams/3cb57ec4-fc62-435c-a295-5cbaa5bd0676/content#page=38"
         ]
       ],
@@ -1617,20 +2002,8 @@
       "caution": "βラクタム系過敏症、ショック・アナフィラキシー、重篤な皮膚障害、下痢・偽膜性大腸炎、腎機能低下時の投与に注意。\nピボキシル基は含まないため低カルニチン血症リスクは少ない。",
       "sources": [
         [
-          "PMDA オラスポア小児用ドライシロップ10%：添付文書・IF",
-          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6132006R1093_1?user=1"
-        ],
-        [
-          "オラスポア インタビューフォーム（2024年12月）",
-          "https://pins.japic.or.jp/pdf/medical_interview/IF00004860.pdf"
-        ],
-        [
-          "オラスポア添付文書（KEGG掲載）",
-          "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054093"
-        ],
-        [
-          "厚労省診療報酬情報：効能効果・用量",
-          "https://shinryohoshu.mhlw.go.jp/shinryohoshu/yakuzaiMenu/doYakuzaiInfoKobetsu&6132006R1093"
+          "X",
+          "https://x.com/okihihuka/status/1669499362148519936?a=JVtqeXQpltYkMRvWnjk&s=46"
         ]
       ],
       "clinicalVerdict": [
@@ -1654,6 +2027,22 @@
         [
           "成人肺炎診療ガイドライン2024：p.37 表8：肺炎球菌・外来第二選択（OPAT）。p.37 表10：クレブシエラ属・入院第一選択。入院CAPの初期治療にも掲載。",
           "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=37"
+        ],
+        [
+          "ATS/IDSA 成人市中肺炎ガイドライン2019",
+          "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults/"
+        ],
+        [
+          "IDSA 耐性グラム陰性菌治療ガイダンス2024",
+          "https://www.idsociety.org/practice-guideline/amr-guidance/"
+        ],
+        [
+          "IDSA 複雑性尿路感染症ガイドライン2025",
+          "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+        ],
+        [
+          "CDC 淋菌感染症治療指針2021",
+          "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
         ]
       ],
       "clinicalUse": "【退院時のお薬手帳で見かける代表的な病態（使用頻度の順位ではない）】\n① 市中肺炎：肺炎球菌・インフルエンザ菌などを狙う入院時の初期注射治療。ATS/IDSA 2019では非重症入院CAPにセフトリアキソン1～2g/日＋マクロライドを推奨。非定型病原体は単剤ではカバーできない。\n② 腎盂腎炎・複雑性尿路感染症：大腸菌などの腸内細菌目を想定。IDSA 2025は第3・4世代セフェムを経験的静注薬の選択肢とし、セフトリアキソンを頻用される候補として明記。ESBL既往、重症度、尿培養・地域耐性率で見直す。\n③ 尿路感染症に伴う菌血症：血液・尿培養で感受性が確認された場合に継続。改善・循環動態安定・経口薬の有効性が確認できれば経口切替を検討（IDSA 2025）。\n④ 胆道感染症（胆嚢炎・胆管炎）：感受性腸内細菌目細菌が主体なら候補。ただし重症度・医療関連感染・腸球菌や緑膿菌リスクで薬剤を選び、胆道ドレナージ等の感染源コントロールが重要。\n⑤ 細菌性髄膜炎：肺炎球菌・髄膜炎菌等を想定する高用量治療の中核薬。成人では一般に2gを12時間ごとに使用する海外レジメンがある。肺炎の1日1回投与とは別物で、初期は耐性肺炎球菌やリステリアのリスクに応じ併用薬が必要。\n⑥ 淋菌感染症：WHO 2024とCDCの中心薬。国内添文の用法と海外筋注レジメンの違いに注意。\n⑦ 腹腔内感染症：感受性腸内細菌目細菌へのカバーとして使用する場合があるが、嫌気性菌対策にメトロニダゾール併用等が必要。感染源コントロールを優先。\n⑧ その他：感受性菌による皮膚軟部組織感染症などで使用される場合もある。ただしMSSA菌血症ではセファゾリンが通常優先。\n【お薬手帳の読み方】セフトリアキソンの記載だけで感染症名は確定できない。入院時病名・培養結果・併用薬（例：アジスロマイシン、メトロニダゾール）・投与日数を併せて確認。",
@@ -1682,12 +2071,16 @@
       "lactation": "国内添付文書の授乳に関する注意を確認。",
       "sources": [
         [
-          "アベロックス錠400mg 添付文書（PMDA、2026年8月改訂）",
-          "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/630004_6241016F1028_1_23"
-        ],
-        [
           "急性胆管炎・胆のう炎診療ガイドライン2018",
           "https://minds.jcqhc.or.jp/common/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://minds.jcqhc.or.jp/common/summary/pdf/c00467.pdf&dButton=false&pButton=false&oButton=false&sButton=true#zoom=auto&pagemode=none&_wpnonce=3b871a512b"
+        ],
+        [
+          "性感染症診断・治療ガイドライン2026(原文が参照出来ないため引用サイト)",
+          "https://yoboukai.jp/topics/column/1062/"
+        ],
+        [
+          "アベロックス錠400mg 添付文書（PMDA、2026年8月改訂）",
+          "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/630004_6241016F1028_1_23"
         ]
       ]
     },
@@ -1707,14 +2100,6 @@
         [
           "日本小児科学会 小児のマイコプラズマ肺炎の診断と治療に関する考え方（2025）",
           "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf"
-        ],
-        [
-          "小児急性中耳炎診療ガイドライン2024",
-          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf"
-        ],
-        [
-          "PMDA 医療用医薬品情報検索（製剤別添付文書）",
-          "https://www.pmda.go.jp/PmdaSearch/iyakuSearch/"
         ],
         [
           "成人肺炎診療ガイドライン2024：p.37 表8：肺炎球菌・外来第二選択（トスフロキサシン）。p.37 表9：インフルエンザ菌・外来第二選択。成人肺炎の記載と小児適",
@@ -1745,16 +2130,16 @@
           "https://pins.japic.or.jp/pdf/medical_interview/IF00006125.pdf"
         ],
         [
-          "EAU 尿路感染症ガイドライン",
-          "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
-        ],
-        [
           "予防会：マイコプラズマ・ウレアプラズマ陽性時の治療の考え方（2026年8月5日）",
           "https://yoboukai.jp/topics/column/1062/?utm_source=chatgpt.com"
         ],
         [
           "成人肺炎診療ガイドライン2024：p.37 表8：肺炎球菌・外来第二選択。p.37 表9：インフルエンザ菌・外来第二選択。",
           "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=37"
+        ],
+        [
+          "CDC Mycoplasma genitalium 治療指針",
+          "https://www.cdc.gov/std/treatment-guidelines/mycoplasmagenitalium.htm"
         ]
       ],
       "genitaliumNote": "マイコプラズマ・ニューモニエとマイコプラズマ・ジェニタリウムは遺伝学的に近い関係。生体内で泌尿生殖器の粘膜上皮に付着して生存し、宿主（ヒト）から供給される栄養素や代謝産物を利用して増殖する。また、ウレアプラズマは尿素（ウレア）を代謝してエネルギーを得る特徴を持つため、尿や胎児尿由来の尿素を含む羊水はウレアプラズマが生存しやすい環境。\n\n男性では排尿時の違和感や痛み、尿道からの透明～白色の分泌物、亀頭部の不快感\n症状が軽いものの何となく違和感が続く。淋菌やクラミジア感染による尿道炎と似た症状のことがあるため、症状で原因を見分けることは困難。\n女性は帯下の増加や性状、においの変化、性交時痛、不正出血、性交後出血排尿時の違和感、頻尿\n外陰部や腟の違和感など。\n\n男性の尿道炎のうち、60~70%が非淋菌性尿道炎で、そのうち15~20％はジェニタリウムが原因。淋菌、クラミジアとの混合感染が多い。\n\nマイコプラズマ・ジェニタリウムの薬剤耐性は世界的な問題となっている。\nこれまで使われていたマクロライド系薬剤（アジスロマイシンなど）やニューキノロン系薬剤（シタフロキサシンやモキシフロキサシンなど）の耐性化が世界的にすすんでおり、日本ではマクロライド耐性は70～90%、ニューキノロン耐性も15~25%とされています。テトラサイクリン系薬剤（ドキシサイクリンなど）の耐性の上昇は確認されていませんが、テトラサイクリン単剤の有効性は35~60%程度とあまり高くない。\n\n米国CDC性感染症ガイドライン2)や日本の性感染症 診断・治療ガイドライン20261)の推奨する治療法は以下のようにテトラサイクリン系薬剤に続けてニューキノロン系薬剤の2種類を使用する「逐次療法；シークエンシャル療法」です。\n\n①ドキシサイクリン（ビブラマイシン®）7日間→モキシフロキサシン（アベロックス®）7日間\n②ミノサイクリン（ミノマイシン®）7日間→シタフロキサシン（グレースビット®）7日間\n有効性は、①の方法で92％、②の方法ではおおむね90%と報告されています1,2)\nただし、モキシフロキサシン（アベロックス®）は日本では尿道炎、膀胱炎、腎盂腎炎などの泌尿器感染症には適用外であり自費診療となります。\n\nマクロライド耐性がない場合は、ドキシサイクリン（ビブラマイシン®）投与後にアジスロマイシン（ジスロマック®）を投与する方法も選択肢になります1, 2)\n\nその他のオプションとして以下の方法があげられていますが、いずれも有効性は90%以下です。\nドキシサイクリン（ビブラマイシン®）単剤 7～14日間\nミノサイクリン（ミノマイシン®）単剤 7～14日間\nシタフロキサシン（グレースビット®）単剤 7～14日間\nモキシフロキサシン（アベロックス®）単剤 7～14日間（日本では保険適応外）\n高用量アジスロマイシン（ジスロマック®）単剤（日本では保険適応外）\nテトラサイクリン系薬剤とニューキノロン系薬剤の同時併用療法\n\n逐次療法は、まずテトラサイクリン系薬剤で菌量を減少させ、その後にニューキノロン系薬剤を投与することで治療成功率の向上を図る治療法。\n\n【文献】\nhttps://yoboukai.jp/topics/column/1062/?utm_source=chatgpt.com",
@@ -1774,16 +2159,8 @@
       "comparison": "【レボフロキサシン（LVFX）】両剤とも呼吸器領域のキノロンだが、ラスビックには尿路感染症の適応がない。レボフロキサシンは腎排泄\n【グレースビット（STFX）】グレースビットには尿路感染症の承認適応があるが、ラスビックにはない。\n【オゼックス（TFLX）】オゼックス小児用製剤には小児肺炎・中耳炎の承認適応がある一方、ラスビックは小児禁忌。\n\n【成人肺炎診療ガイドライン2024 p.33：レスピラトリーキノロンの位置づけ】\nレスピラトリーキノロンは6剤あるが、薬剤耐性対策を考慮すると同等ではない。PK/PD理論に則り、耐性菌対策として開発されたニューキノロン系薬は[[red:**ガレノキサシン（ジェニナック）**]]と[[red:**ラスクフロキサシン（ラスビック）**]]である。\n※これは開発上の特徴についての記載であり、あらゆる感染症で他のキノロンより優先するという意味ではない。\n（[成人肺炎診療ガイドライン2024 p.33](https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=33)）",
       "sources": [
         [
-          "PMDA ラスビック錠75mg 電子添文（2026年4月改訂）",
-          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6241019F1021_2?user=1"
-        ],
-        [
-          "杏林製薬 ラスビック製品情報",
-          "https://www.kyorin-medicalbridge.jp/product/ls/"
-        ],
-        [
-          "杏林製薬 ラスビック インタビューフォーム",
-          "https://www.kyorin-pharm.co.jp/prodinfo/medicine/pdf/i_lasvic.pdf"
+          "成人肺炎診療ガイドライン2024 p.33",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=33"
         ],
         [
           "成人肺炎診療ガイドライン2024：p.37 表8：肺炎球菌・外来第二選択。p.37 表9：インフルエンザ菌・外来第二選択。p.38 表12：レジオネラ属・入院注射第",
@@ -1809,16 +2186,12 @@
       "comparison": "【ラスビック（LSFX）】両者とも成人の気道感染に使う。ジェニナックは大腸菌が適応菌種に含まれるがラスビックには含まれない。ただし両方とも尿路感染症に適応なし\n【クラビット（LVFX）】LVFXは尿路感染症にも国内適応があり、臨床経験も豊富。\n【グレースビット（STFX）】尿路感染症への適応の有無、対象菌種、感受性、安全性で選択を分ける。\n\n【成人肺炎診療ガイドライン2024 p.33：レスピラトリーキノロンの位置づけ】\nレスピラトリーキノロンは6剤あるが、薬剤耐性対策を考慮すると同等ではない。PK/PD理論に則り、耐性菌対策として開発されたニューキノロン系薬は[[red:**ガレノキサシン（ジェニナック）**]]と[[red:**ラスクフロキサシン（ラスビック）**]]である。\n※これは開発上の特徴についての記載であり、あらゆる感染症で他のキノロンより優先するという意味ではない。\n（[成人肺炎診療ガイドライン2024 p.33](https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=33)）",
       "sources": [
         [
-          "PMDA ジェニナック錠200mg 電子添文",
-          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6241017F1022_2?user=1"
+          "成人肺炎診療ガイドライン2024 p.33",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=33"
         ],
         [
           "日本呼吸器学会 成人肺炎診療ガイドライン2024",
           "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf"
-        ],
-        [
-          "厚生労働省 ジェニナック適応菌種・用法用量",
-          "https://shinryohoshu.mhlw.go.jp/shinryohoshu/yakuzaiMenu/doYakuzaiInfoKobetsu&6241017F1022"
         ],
         [
           "成人肺炎診療ガイドライン2024：p.37 表8：肺炎球菌・外来第二選択。p.37 表9：インフルエンザ菌・外来第二選択。",
@@ -1843,8 +2216,48 @@
       "caution": "【PK/PD】\n**時間依存性**でMICを上回る時間が重要。\n【安全性】\n下痢・悪心・薬疹、アナフィラキシー、重症薬疹など注意。腎機能低下時は用量・投与間隔の調整を検討。\n【相互作用】\nワルファリン併用時のINR変動、メトトレキサート排泄への影響などを確認。",
       "sources": [
         [
-          "成人肺炎診療ガイドライン2024：p.37 表8：肺炎球菌性肺炎・外来第一選択（高用量）。原因菌が肺炎球菌の場合の標的治療。",
-          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=37"
+          "2022年版の推奨薬一覧を紹介した解説",
+          "https://tsudashonika.com/disease-cat/respiratory/child-respiratory-infections-guideline/"
+        ],
+        [
+          "鼻副鼻腔炎診療ガイドラインに基づいた急性副鼻腔炎の治療",
+          "https://www.jstage.jst.go.jp/article/jibiinkoka/121/8/121_1121/_pdf?utm_source=chatgpt.com"
+        ],
+        [
+          "小児急性中耳炎診療ガイドライン2024",
+          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=65"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=60"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=62"
+        ],
+        [
+          "成人肺炎診療ガイドライン2024",
+          "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=64"
+        ],
+        [
+          "抗微生物薬適正使用の手引き第四版歯科編",
+          "https://www.mhlw.go.jp/content/10900000/001630930.pdf#page=6"
+        ],
+        [
+          "JAID/JSC 感染症治療ガイドライン 2016―歯性感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
+        ],
+        [
+          "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
+          "日本循環器学会 2026年改訂版 感染性心内膜炎診療ガイドライン",
+          "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Izumi.pdf?utm_source=chatgpt.com#page=42"
+        ],
+        [
+          "参照",
+          "https://kodairaurology.jp/繰り返す膀胱炎（女性編）"
         ]
       ],
       "pediatric": "",
@@ -1864,7 +2277,17 @@
       "caution": "βラクタム系過敏症、消化器症状、抗菌薬関連下痢・C. difficile感染症、腎機能を確認。剤形・適応・用量は最新添付文書を参照する。",
       "pediatric": "小児では小児用製剤の適応・用量を個別に確認する。",
       "pregnancy": "妊娠中は添付文書に基づき必要性を評価する。",
-      "lactation": "授乳中は添付文書と児の状態を確認する。"
+      "lactation": "授乳中は添付文書と児の状態を確認する。",
+      "sources": [
+        [
+          "JAID/JSC 感染症治療ガイドライン 2016 ―歯性感染症―",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
+        ],
+        [
+          "尋常性痤瘡・酒皶治療ガイドライン2023",
+          "https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/zasou2023.pdf"
+        ]
+      ]
     },
     "エタンブトール": {
       "clinicalVerdict": [
@@ -1879,7 +2302,199 @@
       "caution": "腎排泄。腎障害で調整。[[blue:**視力・色覚**]]の変化を確認し異常時は速やかに受診。(https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
       "pediatric": "視機能評価と体重別用量を専門医と確認。",
       "pregnancy": "結核治療の必要性を踏まえ専門医判断。",
-      "lactation": "乳汁移行・児の状態を確認。"
+      "lactation": "乳汁移行・児の状態を確認。",
+      "sources": [
+        [
+          "結核診療ガイドライン2024",
+          "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+        ],
+        [
+          "https://www.kekkaku.gr.jp/",
+          "https://www.kekkaku.gr.jp/"
+        ]
+      ]
+    },
+    "ホスミシン": {
+      "sub": "ホスホマイシンカルシウム（FOM）｜ホスホン酸系抗菌薬・経口製剤",
+      "summary": "細胞壁合成の初期段階を阻害する抗菌薬。尿路感染症などで使われるが、国内のホスホマイシンカルシウム内服製剤と海外のホスホマイシントロメタモール3g単回製剤は、製剤・用法・臨床エビデンスを同一視しない。",
+      "clinicalVerdict": [
+        "**尿路感染症で検討されるが、国内製剤を海外の単回投与レジメンに読み替えない。**",
+        "菌種・感受性、感染部位、腎機能を確認する。腎盂腎炎や菌血症を疑う病態で、経口ホスミシンを安易に単剤選択しない。"
+      ],
+      "spectrum": "【主な標的】感受性のある大腸菌などの尿路由来グラム陰性菌。一部のグラム陽性菌にも活性がある。\n【限界】菌種・耐性機序で活性は変わる。緑膿菌やESBL産生菌を含め、感受性を確認せず一律に有効とは扱わない。",
+      "use": "【単純性膀胱炎】国内での使用実態と海外ガイドラインの単回投与製剤を区別して評価する。\n【耐性菌】ESBL産生大腸菌などへの活性が報告される場合もあるが、菌種・薬剤感受性・製剤差を確認する。\n【重症尿路感染症】腎盂腎炎、発熱、菌血症が疑われる場合は組織移行・全身曝露を考慮し、単純性膀胱炎と同じ扱いにしない。",
+      "avoid": "海外のホスホマイシントロメタモール3g単回投与の推奨を、国内ホスホマイシンカルシウム製剤にそのまま適用しない。",
+      "caution": "消化器症状、過敏症、腎機能などを確認。国内の適応・用法用量は剤形ごとの最新添付文書を確認する。",
+      "pediatric": "小児への適応・用量は製剤別添付文書を確認する。",
+      "pregnancy": "妊娠中の投与は国内添付文書と個別の利益・危険性を確認する。",
+      "lactation": "授乳中の投与は国内添付文書と児の状態を確認する。",
+      "sources": []
+    },
+    "フラジール": {
+      "sub": "メトロニダゾール（MNZ）｜ニトロイミダゾール系・抗嫌気性菌／抗原虫薬",
+      "summary": "嫌気性菌や一部の原虫に活性を持つ薬剤。通常の好気性菌による皮膚感染症・尿路感染症を単剤で広くカバーする薬ではない。",
+      "clinicalVerdict": [
+        "**嫌気性菌・原虫を標的に使う薬。好気性菌のカバーが必要なら別途評価する。**",
+        "腹腔内感染症などの混合感染では、想定する好気性グラム陰性菌へのカバーが別に必要になることがある。感染部位・適応・併用薬を確認する。"
+      ],
+      "spectrum": "【得意】Bacteroides fragilis群などの感受性嫌気性菌、一部の嫌気性グラム陽性菌、Trichomonas vaginalisなどの原虫。\n【不得意】大腸菌、肺炎球菌、黄色ブドウ球菌、緑膿菌などの好気性菌には通常有効でない。",
+      "use": "【嫌気性菌感染症】腹腔内・骨盤内などで嫌気性菌が関与する場合に検討。混合感染では好気性菌のカバーも評価する。\n【原虫感染症】トリコモナス症など、国内承認適応と治療指針を確認する。\n【C. difficile感染症】現在の治療選択は重症度と最新ガイドラインを優先し、メトロニダゾールを一律の第一選択としない。",
+      "avoid": "好気性菌が主因の膀胱炎、典型的な非膿性蜂窩織炎などに単剤で使用しない。",
+      "caution": "末梢神経障害などの神経毒性、肝機能、相互作用（ワルファリン等）、アルコール摂取に関する添付文書上の注意を確認。長期投与では特に有害事象に注意。",
+      "pediatric": "小児は適応・用量・剤形を個別に確認する。",
+      "pregnancy": "妊娠週数・適応により扱いが異なるため、国内添付文書を確認する。",
+      "lactation": "授乳への対応は用量・投与期間と国内添付文書を確認する。",
+      "sources": []
+    },
+    "イソニアジド": {
+      "sub": "INH｜抗結核薬",
+      "summary": "感受性結核の中核薬。",
+      "clinicalVerdict": [
+        "感受性結核の中核薬。",
+        "個別の承認適応・用量は最新添付文書で確認する。"
+      ],
+      "spectrum": "ミコール酸合成阻害。結核菌が主標的。",
+      "use": "活動性結核は併用、潜在性結核では単剤レジメンもある。成人5mg/kg/日、最大300mg。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
+      "avoid": "活動性結核の単剤治療、肺MAC症。",
+      "caution": "肝代謝。肝障害・末梢神経障害、ビタミンB6補充の必要性を確認。",
+      "pediatric": "小児10～20mg/kg/日、最大300mg（ガイドライン値）。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
+      "pregnancy": "肝機能・B6補充を専門医と評価。",
+      "lactation": "児への曝露とB6補充の必要性を確認。",
+      "sources": [
+        [
+          "結核診療ガイドライン2024 表3・4",
+          "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+        ]
+      ]
+    },
+    "ピラジナミド": {
+      "sub": "PZA｜抗結核薬",
+      "summary": "結核初期治療の短期化に寄与。",
+      "clinicalVerdict": [
+        "結核初期治療の短期化に寄与。",
+        "個別の承認適応・用量は最新添付文書で確認する。"
+      ],
+      "spectrum": "酸性環境の結核菌に活性。",
+      "use": "初期併用、25mg/kg/日、最大1500mg。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
+      "avoid": "通常の維持期、肺MAC症、重篤な肝障害。",
+      "caution": "肝代謝・腎排泄。肝障害、高尿酸血症、関節痛。腎障害では調整。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
+      "pediatric": "小児の用量は専門医と確認。",
+      "pregnancy": "国内外の推奨差があり個別判断。",
+      "lactation": "乳汁移行と児の状態を確認。",
+      "sources": [
+        [
+          "結核診療ガイドライン2024 表3・4",
+          "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+        ]
+      ]
+    },
+    "リファブチン": {
+      "sub": "RBT｜リファマイシン系",
+      "summary": "RFPの相互作用が問題になる場合の代替候補。",
+      "clinicalVerdict": [
+        "RFPの相互作用が問題になる場合の代替候補。",
+        "個別の承認適応・用量は最新添付文書で確認する。"
+      ],
+      "spectrum": "抗酸菌のRNAポリメラーゼ阻害。",
+      "use": "結核の併用薬、5mg/kg/日、最大300mg。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
+      "avoid": "相互作用が解消できない場合、活動性結核の単剤治療。",
+      "caution": "CYP3A基質・誘導薬。クラリスロマイシン併用時の曝露増加、ぶどう膜炎、血球減少に注意。",
+      "pediatric": "小児の承認用量・使用経験は未照合。",
+      "pregnancy": "安全性データが限られるため専門医判断。",
+      "lactation": "授乳中のデータは限定的。",
+      "sources": [
+        [
+          "結核診療ガイドライン2024 表3・4",
+          "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+        ]
+      ]
+    },
+    "リファンピシン": {
+      "sub": "RFP｜リファマイシン系",
+      "summary": "結核の中核薬。人工関節感染症では併用が重要。",
+      "clinicalVerdict": [
+        "結核の中核薬。人工関節感染症では併用が重要。",
+        "個別の承認適応・用量は最新添付文書で確認する。"
+      ],
+      "spectrum": "RNAポリメラーゼ阻害。結核菌・感受性ブドウ球菌など。",
+      "use": "結核：成人10mg/kg/日、最大600mg。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59) 人工関節温存例のブドウ球菌感染では感受性のある薬剤と併用。[IDSA人工関節感染症ガイドライン2013](https://www.idsociety.org/practice-guideline/prosthetic-joint-infection/)\n\n[[yellow:[[size:18:**【人工物感染症：長期抗菌薬療法】**]]]]\nブドウ球菌性PJIのDAIR後に感受性のある薬剤と併用。CPFX（A-I）・LVFX（A-II）が経口併用候補。単剤SATは非推奨、併用SATも一般には推奨されない。薬物相互作用に注意。\n海外GLの記載であり国内承認用量とは区別する。原因菌・感受性、腎機能、治療目的を確認。[IDSA人工関節感染症GL2013 Table 3・推奨23/25](https://academic.oup.com/cid/article/56/1/e1/415705)",
+      "avoid": "活動性結核や人工関節感染症の単剤治療。重大な相互作用が回避できない場合。",
+      "caution": "肝排泄。酵素・輸送体誘導によるDOAC、ワルファリン、免疫抑制薬等との相互作用。体液の橙赤色化、肝障害。",
+      "pediatric": "小児10～20mg/kg/日、最大600mg（結核GL）。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
+      "pregnancy": "治療必要性と周産期出血リスクを評価。",
+      "lactation": "乳汁移行・着色、児の状態を確認。",
+      "sources": [
+        [
+          "結核診療ガイドライン2024 表3・4",
+          "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+        ],
+        [
+          "IDSA人工関節感染症ガイドライン2013",
+          "https://www.idsociety.org/practice-guideline/prosthetic-joint-infection/"
+        ],
+        [
+          "IDSA人工関節感染症GL2013 Table 3・推奨23/25",
+          "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ]
+      ]
+    },
+    "リネゾリド": {
+      "sub": "LZD｜オキサゾリジノン系",
+      "summary": "MRSA・VREなどの耐性グラム陽性菌に対する選択肢。",
+      "clinicalVerdict": [
+        "MRSA・VREなどの耐性グラム陽性菌に対する選択肢。",
+        "個別の承認適応・用量は最新添付文書で確認する。"
+      ],
+      "spectrum": "50Sリボソームに作用。グラム陰性菌には期待しない。",
+      "use": "感受性のあるMRSA感染症、VRE感染症。経口と静注の切替を検討できる。",
+      "avoid": "グラム陰性菌感染症、狭域薬で十分な感染症。",
+      "caution": "経口BAほぼ100%。血球減少、長期投与時の視神経・末梢神経障害、セロトニン作動薬との相互作用。血算を定期確認。",
+      "pediatric": "年齢別の投与間隔・体重別用量を添付文書で確認。",
+      "pregnancy": "有益性と危険性を個別評価。",
+      "lactation": "乳汁移行と児の消化器症状等を確認。",
+      "sources": []
+    },
+    "バンコマイシン（経口）": {
+      "sub": "VCM｜グリコペプチド系・経口",
+      "summary": "CDIの腸管内治療薬。",
+      "clinicalVerdict": [
+        "CDIの腸管内治療薬。",
+        "個別の承認適応・用量は最新添付文書で確認する。"
+      ],
+      "spectrum": "C. difficileなど感受性グラム陽性菌。",
+      "use": "CDI：125mgを1日4回10日間が代表的レジメン。[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)",
+      "avoid": "菌血症・肺炎など全身性感染症の経口治療。",
+      "caution": "通常は消化管からの吸収が少ないが、重症腸炎・腎障害では全身曝露に注意。",
+      "pediatric": "体重別用量を個別確認。",
+      "pregnancy": "CDI治療の選択肢。[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)",
+      "lactation": "CDI治療の選択肢。[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)",
+      "sources": [
+        [
+          "CDI診療ガイドライン2022 S50",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50"
+        ]
+      ]
+    },
+    "フィダキソマイシン": {
+      "sub": "FDX｜マクロサイクリック系",
+      "summary": "CDIで再発抑制を重視する場合の選択肢。",
+      "clinicalVerdict": [
+        "CDIで再発抑制を重視する場合の選択肢。",
+        "個別の承認適応・用量は最新添付文書で確認する。"
+      ],
+      "spectrum": "C. difficileのRNA合成を阻害。",
+      "use": "CDI：200mgを1日2回10日間。再発リスク例で検討。[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)",
+      "avoid": "CDI以外の感染症、劇症例ではデータが限定的。",
+      "caution": "全身吸収が少なく腸管内で作用。消化器症状、過敏症に注意。",
+      "pediatric": "国内承認用量と海外小児データは未照合。",
+      "pregnancy": "全身吸収は少ないが妊娠中のデータは限定的。",
+      "lactation": "乳汁移行データは限定的。",
+      "sources": [
+        [
+          "CDI診療ガイドライン2022 S50",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50"
+        ]
+      ]
     }
   }
 }

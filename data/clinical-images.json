@@ -1920,6 +1920,18 @@
       "source": "小児急性中耳炎診療ガイドライン2024",
       "page": "57",
       "url": "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=67"
+    },
+    {
+      "id": "mxdn6ok3-oxonw4",
+      "path": "assets/clinical-images/mxdn6ok3-oxonw4.jpg",
+      "target": "drug:アベロックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "2010ガイドラインでは選択肢",
+      "source": "急性鼻副鼻腔炎診療ガイドライン2010",
+      "page": "59",
+      "url": "https://plaza.umin.ac.jp/jrs/pdf/guideline_demo.pdf#page=59"
     }
   ]
 }

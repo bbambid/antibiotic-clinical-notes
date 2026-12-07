@@ -1632,6 +1632,18 @@
       "source": "m3記事",
       "page": "",
       "url": "https://sp.m3.com/clinical/news/1329012#"
+    },
+    {
+      "id": "mxcljlfb-6ou7b0",
+      "path": "assets/clinical-images/mxcljlfb-6ou7b0.jpg",
+      "target": "drug:ジスロマック",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "シークエンシャル療法",
+      "source": "性感染症診断・治療ガイドライン2026(原文が参照出来ないため引用サイト)",
+      "page": "",
+      "url": "https://yoboukai.jp/topics/column/1062/"
     }
   ]
 }

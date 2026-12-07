@@ -1896,6 +1896,18 @@
       "source": "小児急性中耳炎診療ガイドライン2024",
       "page": "55",
       "url": "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=65"
+    },
+    {
+      "id": "mxdegnty-mpaq14",
+      "path": "assets/clinical-images/mxdegnty-mpaq14.jpg",
+      "target": "drug:セフスパン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "淋菌へのセフィキシム",
+      "source": "性感染症 診断・治療 ガイドライン ２０１６",
+      "page": "54",
+      "url": "https://jssti.jp/pdf/guideline-2016.pdf#page=54"
     }
   ]
 }

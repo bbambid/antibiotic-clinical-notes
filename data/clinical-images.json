@@ -1656,6 +1656,18 @@
       "source": "JAID/JSC 感染症治療ガイドライン―呼吸器感染症―",
       "page": "75",
       "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=75"
+    },
+    {
+      "id": "mxcmby32-u155vy",
+      "path": "assets/clinical-images/mxcmby32-u155vy.jpg",
+      "target": "drug:ジスロマック",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "SBS、びまん性でのアジスロマイシン",
+      "source": "咳嗽に関するガイドライン第2版",
+      "page": "40",
+      "url": "https://minds.jcqhc.or.jp/common/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://minds.jcqhc.or.jp/common/summary/pdf/c00177.pdf&dButton=false&pButton=false&oButton=false&sButton=true#zoom=auto&pagemode=none&_wpnonce=3b871a512b#page=40"
     }
   ]
 }

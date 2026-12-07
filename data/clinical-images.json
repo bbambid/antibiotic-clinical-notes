@@ -1908,6 +1908,18 @@
       "source": "咳嗽に関するガイドライン第2版",
       "page": "40",
       "url": "https://minds.jcqhc.or.jp/common/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://minds.jcqhc.or.jp/common/summary/pdf/c00177.pdf&dButton=false&pButton=false&oButton=false&sButton=true#zoom=auto&pagemode=none&_wpnonce=3b871a512b#page=40"
+    },
+    {
+      "id": "mxdmvx8r-cgnksd",
+      "path": "assets/clinical-images/mxdmvx8r-cgnksd.jpg",
+      "target": "drug:フロモックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "中耳炎ではセフジトレン>セフカペン",
+      "source": "小児急性中耳炎診療ガイドライン2024",
+      "page": "57",
+      "url": "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=67"
     }
   ]
 }

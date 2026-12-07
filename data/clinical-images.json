@@ -1692,6 +1692,18 @@
       "source": "JAID/JSC 感染症治療ガイドライン―呼吸器感染症―",
       "page": "66",
       "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_jaid_jsc.pdf#page=66"
+    },
+    {
+      "id": "mxcn5baj-xdx63x",
+      "path": "assets/clinical-images/mxcn5baj-xdx63x.jpg",
+      "target": "drug:ジスロマック",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "AZMの推奨度",
+      "source": "非結核性抗酸菌症の診断と治療",
+      "page": "1819",
+      "url": "https://www.jstage.jst.go.jp/article/naika/110/9/110_1815/_pdf#page=5"
     }
   ]
 }

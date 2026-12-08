@@ -12,6 +12,18 @@
       "source": "予防会 HP(ガイドライン引用)",
       "page": "",
       "url": "https://yoboukai.jp/topics/column/1062/?utm_source=chatgpt.com"
+    },
+    {
+      "id": "mxe67480-8fbvaz",
+      "path": "assets/clinical-images/mxe67480-8fbvaz.jpg",
+      "target": "drug:アベロックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "肺炎での選択",
+      "source": "成人肺炎診療ガイドライン2024",
+      "page": "37-39",
+      "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=62"
     }
   ]
 }

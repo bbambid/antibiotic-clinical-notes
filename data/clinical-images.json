@@ -2040,6 +2040,18 @@
       "source": "亀田感染症ガイドライン",
       "page": "",
       "url": "https://medical.kameda.com/general/medical/assets/10.pdf"
+    },
+    {
+      "id": "mxfj0m11-rgyn5y",
+      "path": "assets/clinical-images/mxfj0m11-rgyn5y.jpg",
+      "target": "drug:ケフレックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "閉経前女性:セファレキシン第2選択",
+      "source": "亀田感染症ガイドライン",
+      "page": "",
+      "url": "https://medical.kameda.com/general/medical/assets/10.pdf"
     }
   ]
 }

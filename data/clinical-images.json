@@ -2352,6 +2352,18 @@
       "source": "JAID/JSC 感染症治療ガイドライン 2015—尿路感染症・男性性器感染症一",
       "page": "7",
       "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=7"
+    },
+    {
+      "id": "mxfts4js-abb9jw",
+      "path": "assets/clinical-images/mxfts4js-abb9jw.jpg",
+      "target": "drug:シプロキサン",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "肺炎での選択肢は限られる",
+      "source": "成人肺炎診療ガイドライン2024",
+      "page": "37-39",
+      "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=62"
     }
   ]
 }

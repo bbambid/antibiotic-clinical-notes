@@ -2682,13 +2682,34 @@
         "腹腔内感染症などの混合感染では、想定する好気性グラム陰性菌へのカバーが別に必要になることがある。感染部位・適応・併用薬を確認する。"
       ],
       "spectrum": "【得意】Bacteroides fragilis群などの感受性嫌気性菌、一部の嫌気性グラム陽性菌、Trichomonas vaginalisなどの原虫。\n【不得意】大腸菌、肺炎球菌、黄色ブドウ球菌、緑膿菌などの好気性菌には通常有効でない。",
-      "use": "【嫌気性菌感染症】腹腔内・骨盤内などで嫌気性菌が関与する場合に検討。混合感染では好気性菌のカバーも評価する。\n【原虫感染症】トリコモナス症など、国内承認適応と治療指針を確認する。\n【C. difficile感染症】現在の治療選択は重症度と最新ガイドラインを優先し、メトロニダゾールを一律の第一選択としない。",
-      "avoid": "好気性菌が主因の膀胱炎、典型的な非膿性蜂窩織炎などに単剤で使用しない。",
+      "use": "【嫌気性菌感染症】腹腔内・骨盤内などで嫌気性菌が関与する場合に検討。混合感染では好気性菌のカバーも評価する。\n【原虫感染症】トリコモナス症など、国内承認適応と治療指針を確認する。\n【C. difficile感染症】現在の治療選択は重症度と最新ガイドラインを優先し、メトロニダゾールを一律の第一選択としない。\n\n[[yellow:**【嫌気性菌感染症：腹腔内・骨盤内など】**]]\n嫌気性菌が関与する腹膜炎・腹腔内膿瘍、骨盤内炎症性疾患などで選択肢。腸内細菌など好気性菌も想定される混合感染では、本剤単剤で全起炎菌をカバーできるとは限らず、併用薬と感染源コントロールを含めて評価する。日本版敗血症診療ガイドライン2024では、胆道・腹腔内感染症などでセフェピム＋メトロニダゾール等を選択肢として記載。\n[日本版敗血症診療ガイドライン2024 p.35](https://www.jsicm.org/pdf/cq/J-SSCG2024/J-SSCG2024_Main.pdf#page=35)\n\n[[yellow:**【腟トリコモナス症】**]]\n日本産科婦人科学会「産婦人科診療ガイドライン―婦人科外来編2023」は、経口による全身投与を原則とし、メトロニダゾールまたはチニダゾールを用いる（CQ106 Answer 3、推奨A）。パートナーにも同時期の治療を勧める。国内の承認用法・剤形を確認する。\n[婦人科外来編2023 CQ106 p.60](https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf#page=60)\n\n[[yellow:**【ヘリコバクター・ピロリ二次除菌】**]]\n一次除菌不成功後の二次除菌で、PPIまたはP-CAB＋アモキシシリン＋メトロニダゾールを7日間使用する。除菌判定も必要。日本消化器病学会の患者向け資料では、二次除菌は保険診療で実施でき、服用中は飲酒を避けるよう説明されている。\n[消化性潰瘍診療ガイドライン2020（改訂第3版）患者向けQ&A Q7 p.10](https://www.jsge.or.jp/committees/guideline/disease/pdf/kaiyou_2023.pdf#page=10)\n\n[[yellow:**【アメーバ赤痢】**]]\n侵襲性アメーバ症ではメトロニダゾール等のニトロイミダゾール系薬で治療した後、腸管内に残るシストへの治療としてパロモマイシンを続ける方針が国内の専門情報で推奨されている。メトロニダゾール単独で治療を完結させない点に注意。国内承認適応・入手方法を個別確認する。\n[国立健康危機管理研究機構 赤痢アメーバリファレンス](https://ameba.jihs.go.jp/summary/)",
+      "avoid": "好気性菌が主因の膀胱炎、典型的な非膿性蜂窩織炎などに単剤で使用しない。\n\nCDIで重症、再発リスクあり、または劇症化している症例では、メトロニダゾールを一律に第一選択としない。日本感染症学会・日本化学療法学会の2022年ガイドラインでは、初回非重症例と重症例、再発例で推奨が異なる。重症度と再発リスクを確認し、バンコマイシンまたはフィダキソマイシンを含む推奨表に従う。",
       "caution": "末梢神経障害などの神経毒性、肝機能、相互作用（ワルファリン等）、アルコール摂取に関する添付文書上の注意を確認。長期投与では特に有害事象に注意。",
       "pediatric": "小児は適応・用量・剤形を個別に確認する。",
       "pregnancy": "妊娠週数・適応により扱いが異なるため、国内添付文書を確認する。",
       "lactation": "授乳への対応は用量・投与期間と国内添付文書を確認する。",
-      "sources": []
+      "sources": [
+        [
+          "CDI診療ガイドライン2022 S50（重症度別治療）",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50"
+        ],
+        [
+          "日本版敗血症診療ガイドライン2024 p.35（胆道・腹腔内感染症）",
+          "https://www.jsicm.org/pdf/cq/J-SSCG2024/J-SSCG2024_Main.pdf#page=35"
+        ],
+        [
+          "産婦人科診療ガイドライン―婦人科外来編2023 CQ106 p.60",
+          "https://www.jsog.or.jp/activity/pdf/gl_fujinka_2023.pdf#page=60"
+        ],
+        [
+          "消化性潰瘍診療ガイドライン2020（改訂第3版）患者向けQ&A Q7 p.10",
+          "https://www.jsge.or.jp/committees/guideline/disease/pdf/kaiyou_2023.pdf#page=10"
+        ],
+        [
+          "国立健康危機管理研究機構 赤痢アメーバリファレンス",
+          "https://ameba.jihs.go.jp/summary/"
+        ]
+      ]
     },
     "イソニアジド": {
       "sub": "INH｜抗結核薬",
@@ -2790,13 +2811,26 @@
         "個別の承認適応・用量は最新添付文書で確認する。"
       ],
       "spectrum": "50Sリボソームに作用。グラム陰性菌には期待しない。",
-      "use": "感受性のあるMRSA感染症、VRE感染症。経口と静注の切替を検討できる。",
-      "avoid": "グラム陰性菌感染症、狭域薬で十分な感染症。",
+      "use": "感受性のあるMRSA感染症、VRE感染症。経口と静注の切替を検討できる。\n\n[[yellow:**【MRSA肺炎】**]]\nMRSA感染症の診療ガイドライン2024は、MRSA肺炎の第一選択薬としてリネゾリド（A-I）またはバンコマイシン（A-I）を記載。培養・感受性、肺炎の重症度、腎機能、血球数、相互作用などを踏まえて選択する。\n[MRSA感染症の診療ガイドライン2024 p.30](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=30)\n\n[[yellow:**【MRSA菌血症】**]]\n同ガイドラインは、非複雑性の成人MRSA菌血症でリネゾリドを第一選択肢の一つとして提示し、VCMやDAPとの同等の第一選択を弱く推奨（エビデンス確実性C）。血液培養の陰性化、感染源検索・除去を確認し、複雑性や持続菌血症では専門的評価が必要。\n[MRSA感染症の診療ガイドライン2024 p.34](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=34)\n\n[[yellow:**【MRSA骨髄炎・骨関節感染】**]]\nMRSA骨髄炎の点滴治療薬の選択肢に記載。病巣の排膿・デブリードマン、感染源、治療期間を含めて判断する。投与期間は病態・手術・経過で異なるため、長期投与時は血算や末梢神経障害などの有害事象をモニターする。\n[MRSA感染症の診療ガイドライン2024 p.41](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=41)",
+      "avoid": "グラム陰性菌感染症、狭域薬で十分な感染症。\n\nグラム陰性菌感染症の単剤治療には使わない。MRSA菌血症で選択肢になる記載はあるが、全例でVCMと同等とみなさず、エビデンス確実性C、感染源除去、菌血症の複雑性を踏まえる。",
       "caution": "経口BAほぼ100%。血球減少、長期投与時の視神経・末梢神経障害、セロトニン作動薬との相互作用。血算を定期確認。",
       "pediatric": "年齢別の投与間隔・体重別用量を添付文書で確認。",
       "pregnancy": "有益性と危険性を個別評価。",
       "lactation": "乳汁移行と児の消化器症状等を確認。",
-      "sources": []
+      "sources": [
+        [
+          "MRSA感染症の診療ガイドライン2024 p.30（肺炎）",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=30"
+        ],
+        [
+          "MRSA感染症の診療ガイドライン2024 p.34（菌血症・CQ7）",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=34"
+        ],
+        [
+          "MRSA感染症の診療ガイドライン2024 p.41（骨髄炎）",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=41"
+        ]
+      ]
     },
     "バンコマイシン（経口）": {
       "sub": "VCM｜グリコペプチド系・経口",
@@ -2806,7 +2840,7 @@
         "個別の承認適応・用量は最新添付文書で確認する。"
       ],
       "spectrum": "C. difficileなど感受性グラム陽性菌。",
-      "use": "CDI：125mgを1日4回10日間が代表的レジメン。[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)",
+      "use": "CDI：125mgを1日4回10日間が代表的レジメン。[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)\n\n[[yellow:**【CDI：重症度・再発別の位置づけ】**]]\n2022年ガイドラインでは、重症初発例に経口バンコマイシン125 mg 1日4回10日間、再発例にフィダキソマイシンまたは同用量のバンコマイシン10～14日間を提示。ショック、低血圧、中毒性巨大結腸症、麻痺性イレウスでは500 mg 1日4回の経口・経鼻胃管投与等とメトロニダゾール静注併用を考慮し、反復再発ではパルス・漸減療法も選択肢となる。\n[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)",
       "avoid": "菌血症・肺炎など全身性感染症の経口治療。",
       "caution": "通常は消化管からの吸収が少ないが、重症腸炎・腎障害では全身曝露に注意。",
       "pediatric": "体重別用量を個別確認。",
@@ -2815,6 +2849,10 @@
       "sources": [
         [
           "CDI診療ガイドライン2022 S50",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50"
+        ],
+        [
+          "CDI診療ガイドライン2022 S50（初発・重症・再発の推奨表）",
           "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50"
         ]
       ]
@@ -2827,8 +2865,8 @@
         "個別の承認適応・用量は最新添付文書で確認する。"
       ],
       "spectrum": "C. difficileのRNA合成を阻害。",
-      "use": "CDI：200mgを1日2回10日間。再発リスク例で検討。[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)",
-      "avoid": "CDI以外の感染症、劇症例ではデータが限定的。",
+      "use": "CDI：200mgを1日2回10日間。再発リスク例で検討。[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)\n\n[[yellow:**【初発CDI：再発リスクが高い場合】**]]\nCDI診療ガイドライン2022は、再発リスクの高い初発成人CDIに対するフィダキソマイシン200 mg 1日2回10日間を弱く推奨。バンコマイシンと治癒率は非劣性で、再発率が低く治癒維持率が高い傾向を示した。\n[CDI診療ガイドライン2022 S74](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=74)\n\n[[yellow:**【再発CDI】**]]\n再発例の治療選択肢として、同ガイドラインはフィダキソマイシン200 mg 1日2回10日間を提示。バンコマイシンの標準コースや漸減・パルス療法との選択は、再発回数、重症度、既治療を踏まえる。\n[CDI診療ガイドライン2022 S50](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50)",
+      "avoid": "CDI以外の感染症、劇症例ではデータが限定的。\n\nCDI以外には使用しない。ショック、低血圧、中毒性巨大結腸症、麻痺性イレウスを伴う劇症例は、通常の経口単剤レジメンで対応せず、ガイドラインの高用量経腸バンコマイシンとメトロニダゾール併用等を含む緊急治療の対象。",
       "caution": "全身吸収が少なく腸管内で作用。消化器症状、過敏症に注意。",
       "pediatric": "国内承認用量と海外小児データは未照合。",
       "pregnancy": "全身吸収は少ないが妊娠中のデータは限定的。",
@@ -2837,6 +2875,14 @@
         [
           "CDI診療ガイドライン2022 S50",
           "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50"
+        ],
+        [
+          "CDI診療ガイドライン2022 S50（重症度・再発別治療）",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50"
+        ],
+        [
+          "CDI診療ガイドライン2022 S74（初発例・再発リスク）",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=74"
         ]
       ]
     },
@@ -2988,6 +3034,51 @@
         [
           "JAID/JSC尿路感染症GL2015 急性前立腺炎",
           "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=21"
+        ]
+      ]
+    },
+    "バンコマイシン（注射）": {
+      "sub": "VCM｜グリコペプチド系・注射",
+      "summary": "MRSAなど感受性のあるグラム陽性菌による全身性感染症に用いる注射用グリコペプチド。投与量は腎機能と血中濃度に基づいて個別調整する。",
+      "clinicalVerdict": [
+        "MRSA菌血症・肺炎などで重要な選択肢。",
+        "TDMを実施し、AUC24 400～600 μg・h/mLを目標に調整する。経口製剤のCDI治療とは投与経路・目的が異なる。"
+      ],
+      "spectrum": "【主な標的】感受性のあるMRSA、MRCNS、腸球菌などグラム陽性菌。\n【対象外】グラム陰性菌には抗菌活性を期待しない。",
+      "use": "[[yellow:**【MRSA菌血症】**]]\nMRSA感染症の診療ガイドライン2024は、非複雑性の成人MRSA菌血症でバンコマイシンを第一選択薬の一つ（A-II）に位置づける。血液培養の陰性化、感染源の検索・除去、膿瘍のドレナージを併せて行う。感染源を除去できない場合や持続菌血症では、複雑性として治療方針を再評価する。\n[MRSA感染症の診療ガイドライン2024 p.34](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=34)\n\n[[yellow:**【MRSA肺炎】**]]\n同ガイドラインはバンコマイシンまたはリネゾリドを第一選択薬（A-I）として記載。\n[MRSA感染症の診療ガイドライン2024 p.30](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=30)\n\n[[yellow:**【MRSA骨髄炎・骨関節感染】**]]\nMRSA骨髄炎の点滴治療薬の選択肢。膿瘍や腐骨がある場合は抗菌薬単独での治癒が困難で、外科的処置を含めて評価する。治療期間は病態・手術・経過で異なる。\n[MRSA感染症の診療ガイドライン2024 p.41](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=41)\n\n[[yellow:**【CDI：経口製剤との区別】**]]\n注射用VCMはCDIの標準的な腸管内治療として用いる経口VCMとは別。投与経路と治療目的を取り違えない。劇症CDIでいう経腸投与は経口・経鼻胃管・注腸など腸管内投与を指す。",
+      "avoid": "経口VCMと同じくCDIに使うものとして扱わない。注射用製剤は全身感染症用で、CDI治療目的には経口・経腸ルートの推奨を確認する。\nグラム陰性菌感染症には単剤で使用しない。培養・感受性と感染部位を確認し、MRSA感染が疑われない症例への漫然投与を避ける。",
+      "caution": "治療投与ではTDMを実施。抗菌薬TDM臨床実践ガイドライン2022は、母集団平均またはベイズ推定による投与設計を用い、AUC24 400～600 μg・h/mLを目標とする方法を推奨。トラフ15～20 μg/mLを目標とする投与設計は腎障害リスクがあり推奨されない。重症感染、腎機能変動、腎障害リスク等では特に慎重に評価する。\n[抗菌薬TDM臨床実践ガイドライン2022 p.10](https://www.chemotherapy.or.jp/uploads/files/guideline/tdm2022.pdf#page=10)\n[MRSA感染症の診療ガイドライン2024 p.66](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=66)\n腎機能、尿量、併用腎毒性薬、聴覚障害などを確認。投与速度に関する添付文書上の注意も確認。",
+      "pediatric": "小児は年齢・体重・腎機能に応じた投与設計とTDMが必要。成人量を流用しない。",
+      "pregnancy": "妊娠中の投与は感染症の重症度と代替薬を踏まえ、添付文書および専門的評価に基づき判断する。",
+      "lactation": "授乳中の投与は添付文書・個別状況を確認する。",
+      "sources": [
+        [
+          "MRSA感染症の診療ガイドライン2024 p.30（肺炎）",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=30"
+        ],
+        [
+          "MRSA感染症の診療ガイドライン2024 p.34（菌血症）",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=34"
+        ],
+        [
+          "MRSA感染症の診療ガイドライン2024 p.41（骨髄炎）",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=41"
+        ],
+        [
+          "MRSA感染症の診療ガイドライン2024 p.66（TDM）",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=66"
+        ],
+        [
+          "抗菌薬TDM臨床実践ガイドライン2022 p.10",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/tdm2022.pdf#page=10"
+        ],
+        [
+          "CDI診療ガイドライン2022 S50",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=50"
+        ],
+        [
+          "PMDA 医療用医薬品情報検索（製剤別添付文書）",
+          "https://www.pmda.go.jp/PmdaSearch/iyakuSearch/"
         ]
       ]
     }

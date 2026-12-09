@@ -2687,7 +2687,7 @@
         "AMPC単剤で十分な場合は単剤を優先。βラクタマーゼ産生菌を考慮する場合や重症度に応じて選択する。"
       ],
       "spectrum": "感受性のある肺炎球菌、モラクセラ、インフルエンザ菌、MSSA、一部腸内細菌目・嫌気性菌。BLPARにはCVAによる阻害が期待できる。BLNARはPBP変化による耐性でありCVA追加では解決しない。MRSA、緑膿菌、非定型病原体には不向き。",
-      "use": "[[yellow:**[[size:18:【小児急性中耳炎】]]**]]\n2024年版GL CQ3-1（p.55、PDF65ページ）：重症度に応じAMPCまたはCVA/AMPC 1:14製剤を第一選択とする。p.85（PDF95ページ）の軽症アルゴリズムでは3日間の経過観察後、必要時AMPC高用量、不応なら感受性に応じCVA/AMPCまたはCDTR-PI高用量。重症度別の図はp.85–87参照。\n\n\n[[yellow:**[[size:18:【急性副鼻腔炎】]]**]]\n国内適応あり。AMPCを基本とし、βラクタマーゼ産生菌や前治療不応を考慮して選択。2024年版鼻副鼻腔炎診療の手引きp.40–41の治療フロー参照。製剤固有の推奨順位は未照合。\n\n\n[[yellow:**[[size:18:【皮膚感染症】]]**]]\n表在性・深在性皮膚感染症等に適応。咬傷など混合感染を考慮する場合にAMPC/CVAの薬理学的意義がある。非膿性蜂窩織炎は狭域薬を優先し、膿瘍は排膿を検討。\n\n\n[[yellow:**[[size:18:【下部尿路感染症】]]**]]\n膀胱炎・腎盂腎炎に国内適応あり。小児では培養・感受性に基づく選択を基本とする。発熱性尿路感染症では全身状態と静注治療の必要性を評価。\n\n\n[[yellow:**[[size:18:【歯性感染症】]]**]]\n歯周組織炎・歯冠周囲炎・顎炎は承認適応外だが、AMPC/CVA内服薬の審査上の使用容認事例319に本製剤も記載される。歯科的処置とAMPC単剤を優先し、必要時に広域化を検討。",
+      "use": "[[yellow:**[[size:18:【小児急性中耳炎】]]**]]\n2024年版GL CQ3-1（p.55、PDF65ページ）：重症度に応じAMPCまたはCVA/AMPC 1:14製剤を第一選択とする。p.85（PDF95ページ）の軽症アルゴリズムでは3日間の経過観察後、必要時AMPC高用量、不応なら感受性に応じCVA/AMPCまたはCDTR-PI高用量。重症度別の図はp.85–87参照。\n\n\n[[yellow:**[[size:18:【急性副鼻腔炎】]]**]]\n国内適応あり。AMPCを基本とし、βラクタマーゼ産生菌や前治療不応を考慮して選択。2024年版鼻副鼻腔炎診療の手引きp.40–41の治療フロー参照。製剤固有の推奨順位は未照合。\n\n\n[[yellow:**[[size:18:【皮膚感染症】]]**]]\n表在性・深在性皮膚感染症等に適応。咬傷など混合感染を考慮する場合にAMPC/CVAの薬理学的意義がある。非膿性蜂窩織炎は狭域薬を優先し、膿瘍は排膿を検討。\n\n\n[[yellow:**[[size:18:【下部尿路感染症】]]**]]\n膀胱炎・腎盂腎炎に国内適応あり。小児では培養・感受性に基づく選択を基本とする。発熱性尿路感染症では全身状態と静注治療の必要性を評価。\n\n\n[[yellow:**[[size:18:【歯性感染症】]]**]]\n歯周組織炎・歯冠周囲炎・顎炎は承認適応外だが、AMPC/CVA内服薬の審査上の使用容認事例319に本製剤も記載される。歯科的処置とAMPC単剤を優先し、必要時に広域化を検討。\n\n\n[[yellow:**[[size:18:【尿路・歯科ガイドラインの製剤差】]]**]]\nJAID/JSC尿路感染症GL2015 p.4は成人のBLI配合ペニシリン系の選択条件、p.7は成人CVA/AMPC 125/250mgの記載であり、小児14:1製剤の個別推奨ではない。歯性感染症GL2016 p.470（PDF4ページ）のCVA/AMPCは成人用量の記載で、小児製剤への外挿はしない。",
       "avoid": "[[yellow:**[[size:18:【溶連菌性咽頭炎】]]**]]\n通常はAMPC単剤を優先。GASにCVAを追加する意義は乏しい。咽頭・扁桃炎の適応症名はあるが、電子添文の適応菌種にGASは列挙されていない。\n\n\n[[yellow:**[[size:18:【肺炎】]]**]]\n国内承認適応に肺炎はない。海外のAMPC/CVA推奨と国内製剤の承認適応を区別する。\n\n\n[[yellow:**[[size:18:【マイコプラズマ肺炎】]]**]]\n細胞壁を持たないためβラクタム系は無効。",
       "caution": "時間依存性（fT>MIC）。AMPC 90mg/kg/日とCVA 6.4mg/kg/日を分2、12時間ごとに食直前。配合比約14:1。下痢、肝障害、過敏症、腎機能に注意。オーグメンチンとの重量換算による単純置換は不可。",
       "pediatric": "通常1日96.4mg（力価）/kg（AMPC 90、CVA 6.4）を分2食直前。分包製剤は電子添文7.1の体重別目安を確認。",
@@ -2713,6 +2713,59 @@
         [
           "審査上の取扱い事例319 歯科薬物療法",
           "https://www.hpdx.or.jp/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei319.html"
+        ],
+        [
+          "JAID/JSC尿路感染症GL2015 p.4・7",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=4"
+        ],
+        [
+          "JAID/JSC歯性感染症GL2016 p.470",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
+        ]
+      ]
+    },
+    "ユナシン錠": {
+      "sub": "スルタミシリン（SBTPC）｜βラクタマーゼ阻害薬配合ペニシリン系・経口",
+      "summary": "ABPCとSBTを等モル放出する相互プロドラッグ。オーグメンチンと用途は重なるが承認適応・曝露量は異なる。静注SBT/ABPCと同じ用量・推奨として扱わない。",
+      "clinicalVerdict": [
+        "**βラクタマーゼ産生菌を考慮する場合の経口ペニシリン系候補。**",
+        "肺炎・副鼻腔炎にも国内適応があり、複雑性膀胱炎や歯性感染症の旧GLに個別掲載。狭域薬で十分なら優先しない。"
+      ],
+      "spectrum": "感受性のあるレンサ球菌、肺炎球菌、MSSA、腸球菌、大腸菌、P. mirabilis、インフルエンザ菌など。BLPARでは阻害薬の意義があるがBLNARのPBP変化は解決しない。嫌気性菌への活性は菌種・感受性による。MRSA・緑膿菌・非定型病原体には不向き。",
+      "use": "[[yellow:**[[size:18:【急性副鼻腔炎】]]**]]\n国内適応あり。2010年版急性鼻副鼻腔炎GLの公開最終稿PDF59ページの使用抗菌薬一覧に経口ユナシンが掲載。2024年手引きの個別推奨は今回原典取得不能のため未照合。AMPCを基本とする。\n\n\n[[yellow:**[[size:18:【急性中耳炎】]]**]]\n国内適応あり。小児GL2024 p.85のCVA/AMPC 1:14製剤の推奨はSBTPCに外挿しない。個別推奨未照合。\n\n\n[[yellow:**[[size:18:【肺炎】]]**]]\n国内適応あり。成人肺炎GL2024の静注SBT/ABPCの推奨と経口SBTPCを区別。経口薬の個別掲載は原典取得不能のため未照合。\n\n\n[[yellow:**[[size:18:【皮膚感染症】]]**]]\n表在性・深在性皮膚感染症等に国内適応。非膿性蜂窩織炎は狭域薬を優先し、膿瘍は排膿を検討。個別GL順位未照合。\n\n\n[[yellow:**[[size:18:【下部尿路感染症】]]**]]\nJAID/JSC尿路感染症GL2015 p.4：成人単純性膀胱炎でBLI配合ペニシリン系を選択する条件が記載。p.7：カテーテル非留置複雑性膀胱炎の第一選択にSBTPC 375mg 1日3回7～14日間が個別掲載。旧指針のため現在の耐性率・培養・腎機能を考慮。\n\n\n[[yellow:**[[size:18:【歯性感染症】]]**]]\nJAID/JSC歯性感染症GL2016 p.470（PDF4ページ）：3・4群で増悪が予想される場合の第一選択経口薬にSBTPC 375mg 1日2～3回（推奨C、適応外）が掲載。支払基金事例79で手術創等の二次感染、顎炎、顎骨周囲蜂巣炎の使用を原則容認。重症例では入院・排膿・静注治療を検討。",
+      "avoid": "[[yellow:**[[size:18:【溶連菌性咽頭炎】]]**]]\n適応症・菌種に含まれるがAMPC単剤を優先。阻害薬を追加する意義は乏しい。\n\n\n[[yellow:**[[size:18:【マイコプラズマ肺炎】]]**]]\n細胞壁がないため無効。",
+      "caution": "時間依存性。成人通常375mg 1日2～3回。電子添文8.1：βラクタマーゼ産生かつABPC耐性菌を確認し必要最小限の期間に限定。腎機能、過敏症、下痢、肝障害等に注意。",
+      "pediatric": "錠剤の通常用量は成人。小児用製剤の承認・供給状況は別途確認。",
+      "pregnancy": "電子添文に従い有益性と危険性を評価。",
+      "lactation": "電子添文に従い授乳継続と児への影響を評価。",
+      "sources": [
+        [
+          "PMDA ユナシン錠電子添文",
+          "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6131008F1030_3_04#page=1"
+        ],
+        [
+          "急性鼻副鼻腔炎GL2010 公開最終稿 PDF59ページ",
+          "https://plaza.umin.ac.jp/jrs/pdf/guideline_demo.pdf#page=59"
+        ],
+        [
+          "小児急性中耳炎GL2024 p.85",
+          "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=95"
+        ],
+        [
+          "JAID/JSC尿路感染症GL2015 p.4",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=4"
+        ],
+        [
+          "同 p.7",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=7"
+        ],
+        [
+          "JAID/JSC歯性感染症GL2016 p.470",
+          "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
+        ],
+        [
+          "支払基金 審査情報79",
+          "https://www.ssk.or.jp/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei79.html"
         ]
       ]
     }

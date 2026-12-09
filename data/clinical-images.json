@@ -2736,6 +2736,18 @@
       "source": "審査事例",
       "page": "",
       "url": "https://www.hpdx.or.jp/smph/shinryohoshu/sinsa_jirei/teikyojirei/yakuzai/no600/jirei79.html"
+    },
+    {
+      "id": "mxgfkrgx-xxresd",
+      "path": "assets/clinical-images/mxgfkrgx-xxresd.jpg",
+      "target": "drug:ユナシン錠",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "重症例での第1選択",
+      "source": "JAID/JSC 感染症治療ガイドライン 2016一歯性感染症一",
+      "page": "470",
+      "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
     }
   ]
 }

@@ -2592,6 +2592,18 @@
       "source": "腎機能低下時に最も注意の必要な薬剤投与量一覧",
       "page": "42",
       "url": "https://jsnp.org/files/dosage_recommendations_39.pdf#page=42"
+    },
+    {
+      "id": "mxga8pmr-1yesqn",
+      "path": "assets/clinical-images/mxga8pmr-1yesqn.jpg",
+      "target": "drug:バクタ",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "ESBL産生腸内細菌感染症の用法用量例",
+      "source": "抗微生物薬適正使用の手引き 14 第四版（案）薬剤耐性菌感染症の抗菌薬適正使用編",
+      "page": "10",
+      "url": "https://www.mhlw.go.jp/content/10906000/001575316.pdf?utm_source=chatgpt.com#page=10"
     }
   ]
 }

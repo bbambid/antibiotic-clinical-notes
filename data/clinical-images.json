@@ -2532,6 +2532,18 @@
       "source": "小児急性中耳炎診療ガイドライン2024",
       "page": "86",
       "url": "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=96"
+    },
+    {
+      "id": "mxg6t8qx-e9wgmw",
+      "path": "assets/clinical-images/mxg6t8qx-e9wgmw.jpg",
+      "target": "drug:バクタ",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "咬傷にST合剤+クリンダマイシン",
+      "source": "MSDマニュアル",
+      "page": "",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/%E5%92%AC%E5%82%B7%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E6%8A%97%E8%8F%8C%E8%96%AC"
     }
   ]
 }

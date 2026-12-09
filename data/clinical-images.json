@@ -2400,6 +2400,18 @@
       "source": "小児のマイコプラズマ肺炎の診断と治療に関する考え方",
       "page": "3",
       "url": "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf#page=3"
+    },
+    {
+      "id": "mxfuzwra-hvh2pd",
+      "path": "assets/clinical-images/mxfuzwra-hvh2pd.jpg",
+      "target": "drug:オゼックス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "中耳炎でのトスフロキサシン",
+      "source": "小児急性中耳炎診療ガイドライン2024",
+      "page": "56",
+      "url": "https://www.otology.gr.jp/common/pdf/guideline_otitis2024.pdf#page=66"
     }
   ]
 }

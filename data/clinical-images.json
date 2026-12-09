@@ -2700,6 +2700,18 @@
       "source": "成人肺炎診療ガイドライン2024",
       "page": "37",
       "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=62"
+    },
+    {
+      "id": "mxgf4iy5-5door8",
+      "path": "assets/clinical-images/mxgf4iy5-5door8.jpg",
+      "target": "drug:ユナシン錠",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "複雑性膀胱炎での選択肢",
+      "source": "JAID/JSC 感染症治療ガイドライン2015一尿路感染症・男性性器感染症—",
+      "page": "7",
+      "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=7"
     }
   ]
 }

@@ -2688,6 +2688,18 @@
       "source": "JAID/JSC尿路感染症GL2015",
       "page": "5",
       "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf#page=5"
+    },
+    {
+      "id": "mxge5enh-3gviy1",
+      "path": "assets/clinical-images/mxge5enh-3gviy1.jpg",
+      "target": "drug:ユナシン錠",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "肺炎でのユナシン",
+      "source": "成人肺炎診療ガイドライン2024",
+      "page": "37",
+      "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf#page=62"
     }
   ]
 }

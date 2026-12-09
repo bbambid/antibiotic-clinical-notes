@@ -2052,6 +2052,18 @@
       "source": "亀田感染症ガイドライン",
       "page": "",
       "url": "https://medical.kameda.com/general/medical/assets/10.pdf"
+    },
+    {
+      "id": "mxfjelkx-6u0u3b",
+      "path": "assets/clinical-images/mxfjelkx-6u0u3b.jpg",
+      "target": "drug:クラビット",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "急性副鼻腔炎でのキノロン:第2,3選択",
+      "source": "鼻副鼻腔炎診療の手引き2024",
+      "page": "40-41",
+      "url": "https://www.jstage.jst.go.jp/article/jjrhi/63/1/63_1/_pdf/-char/ja?utm_source=chatgpt.com#page=50"
     }
   ]
 }

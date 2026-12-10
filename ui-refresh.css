@@ -71,8 +71,7 @@ button,a,summary,input,select{touch-action:manipulation}
 body{background:var(--ui-surface);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
 main{max-width:820px;padding:18px 16px 36px}
 main>h1{font-size:17px;letter-spacing:0;padding-right:48px}main>p.small{display:none}
-#globalSearchCard{position:static;background:transparent;border:0;padding:0}
-body:has(#drugs:not(.hide)) #globalSearchCard,body:has(#disease:not(.hide)) #globalSearchCard{display:none}
+#globalSearchCard{position:sticky;top:0;z-index:45;background:var(--ui-surface);border:0;border-bottom:1px solid var(--ui-line);padding:8px 0 12px;margin:0 0 14px}
 #drugs>.card{background:transparent;border:0;margin-top:22px}
 #drugs>.card>h2{font-size:34px;letter-spacing:-.035em;margin:0 0 16px}
 #drugs>.card>p.small{display:none}
@@ -112,7 +111,6 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .uiMore summary::-webkit-details-marker{display:none}
 .uiMore>div{position:absolute;right:0;width:210px;background:var(--ui-card);border-radius:13px;box-shadow:0 8px 30px #0002;overflow:hidden}
 .uiMore button{display:block;width:100%;border:0;border-bottom:1px solid var(--ui-line);border-radius:0;background:var(--ui-card);color:var(--ui-ink);text-align:left;min-height:48px}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ui-ink:#f2f2f7;--ui-muted:#aeaeb2;--ui-line:#38383a;--ui-surface:#000;--ui-card:#1c1c1e;--ui-accent:#0a84ff;--ui-accent-soft:#18334d}#drugSearch,.uiDrugTabs{background:#2c2c2e}#uiBottomNav{background:rgba(28,28,30,.94)}.card,input,textarea,select,.uiPaneActions button,.sourceLink,#diseaseArticle,.uiSpecMissing{background:var(--ui-card);color:var(--ui-ink);border-color:var(--ui-line)}.drugTopic,.drugSources{background:var(--ui-card);color:var(--ui-ink)}.uiSpecTableWrap{color:#20282c}.uiSpecLegend span{color:#20282c}.clinicalTop{color:#173e55}.warn,.note{color:#243447}}
 
 /* Reference-matched iPhone antibiotic picker and grouped formulary. */
 :root{--ui-accent:#3989e7;--ui-accent-soft:#eaf3ff}
@@ -163,11 +161,10 @@ body.uiDetailMode #uiDrugBrowse{display:none!important}
 #uiBottomNav .uiNavInner{max-width:590px}
 #uiBottomNav button{min-height:54px;gap:3px}
 #uiBottomNav .uiNavIcon svg{width:23px;height:23px}
-@media(prefers-color-scheme:dark){
- :root{--ui-accent:#3989e7;--ui-accent-soft:#18334d}
- .uiSearchBox{background:#2c2c2e}
- .uiSearchBox>button{background:#48484a;color:#e5e5ea}
- .uiGroupedList,.uiRecentCard{background:#1c1c1e}
- .uiSystemRow,.uiDrugRow{background:transparent}
-}
 @media(min-width:900px){#uiDrugBrowse,#uiSavedScreen{max-width:780px;margin:0 auto}.uiRecentCard{flex-basis:190px}.uiSystemRow{min-height:78px}.uiDrugRow{min-height:76px}}
+
+/* Always use the light palette, independent of the device appearance setting. */
+:root{color-scheme:light!important;--ui-ink:#1c1c1e;--ui-muted:#636366;--ui-line:#dedee3;--ui-surface:#f2f2f7;--ui-accent:#3989e7;--ui-accent-soft:#eaf3ff;--ui-card:#fff}
+#globalSearchCard label{font-size:12px;color:var(--ui-muted);margin:0 0 5px}
+#globalSearchCard input{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--ui-line);background:#fff;color:var(--ui-ink);padding:10px 13px}
+.uiSystemCount{margin-left:auto;color:var(--ui-muted);font-size:13px;white-space:nowrap}

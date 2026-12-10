@@ -113,3 +113,61 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .uiMore>div{position:absolute;right:0;width:210px;background:var(--ui-card);border-radius:13px;box-shadow:0 8px 30px #0002;overflow:hidden}
 .uiMore button{display:block;width:100%;border:0;border-bottom:1px solid var(--ui-line);border-radius:0;background:var(--ui-card);color:var(--ui-ink);text-align:left;min-height:48px}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--ui-ink:#f2f2f7;--ui-muted:#aeaeb2;--ui-line:#38383a;--ui-surface:#000;--ui-card:#1c1c1e;--ui-accent:#0a84ff;--ui-accent-soft:#18334d}#drugSearch,.uiDrugTabs{background:#2c2c2e}#uiBottomNav{background:rgba(28,28,30,.94)}.card,input,textarea,select,.uiPaneActions button,.sourceLink,#diseaseArticle,.uiSpecMissing{background:var(--ui-card);color:var(--ui-ink);border-color:var(--ui-line)}.drugTopic,.drugSources{background:var(--ui-card);color:var(--ui-ink)}.uiSpecTableWrap{color:#20282c}.uiSpecLegend span{color:#20282c}.clinicalTop{color:#173e55}.warn,.note{color:#243447}}
+
+/* Reference-matched iPhone antibiotic picker and grouped formulary. */
+:root{--ui-accent:#3989e7;--ui-accent-soft:#eaf3ff}
+#uiDrugBrowse{padding:2px 0 28px}
+#drugs>.card>h2{display:none}
+.uiGroupMode .uiBrowseHeader,.uiGroupMode .uiSearchBox,.uiGroupMode .uiRecentSection,.uiGroupMode #uiSystemHome{display:none!important}
+.uiBrowseHeader{margin:24px 0 18px}
+.uiBrowseHeader h1{font-size:clamp(30px,8vw,38px);line-height:1.14;letter-spacing:-.035em;margin:0 0 6px;font-weight:760}
+.uiBrowseHeader p{font-size:14px;color:var(--ui-muted);margin:0}
+.uiSearchBox{height:48px;border:0;border-radius:13px;background:#e5e5ea;display:flex;align-items:center;gap:10px;padding:0 12px;margin:18px 0 25px}
+.uiSearchBox svg{width:21px;height:21px;flex:none;fill:none;stroke:#73777c;stroke-width:1.8}
+.uiSearchBox input{border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;min-height:44px;padding:8px 0!important;font-size:16px!important;color:var(--ui-ink)!important}
+.uiSearchBox input::-webkit-search-cancel-button{display:none}
+.uiSearchBox>button{display:grid;place-items:center;width:28px;height:28px;min-width:28px;padding:0;border:0;border-radius:50%;background:#d1d1d6;color:#55565a;font-size:20px;line-height:1}
+.uiRecentSection{margin:0 0 26px}
+.uiRecentSection h2,.uiBrowseSectionTitle{font-size:17px;font-weight:700;letter-spacing:-.015em;margin:0 0 12px}
+.uiRecentRail{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x proximity;padding:1px 0 6px;scrollbar-width:none}
+.uiRecentRail::-webkit-scrollbar{display:none}
+.uiRecentCard{display:flex;flex:0 0 min(48%,215px);min-width:145px;min-height:102px;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;text-align:left;padding:12px 14px;border:1px solid var(--ui-line);border-radius:17px;background:var(--ui-card);color:var(--ui-ink);scroll-snap-align:start}
+.uiRecentIcon{display:flex;width:23px;height:23px;color:var(--system-color)}.uiRecentIcon svg{width:100%;height:100%}
+.uiRecentCard strong{font-size:15px;line-height:1.25}.uiRecentCard small{font-size:13px;color:var(--ui-muted)}
+.uiEmptyHint{margin:0;padding:13px 2px;color:var(--ui-muted);font-size:14px}
+.uiBrowseSectionTitle{margin-top:0}
+.uiGroupedList{border:1px solid var(--ui-line);border-radius:17px;background:var(--ui-card);overflow:hidden}
+.uiSystemRow{display:flex;width:100%;min-height:74px;align-items:center;gap:13px;padding:11px 14px;text-align:left;border:0;border-bottom:1px solid var(--ui-line);border-radius:0;background:transparent;color:var(--ui-ink)}
+.uiSystemRow:last-child,.uiDrugRow:last-child{border-bottom:0}
+.uiSystemIcon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:12px;background:var(--system-color);color:white}
+.uiSystemIcon svg{width:24px;height:24px}
+.uiSystemLabel{display:flex;min-width:0;flex:1;flex-direction:column;gap:3px}
+.uiSystemLabel strong{font-size:16px;line-height:1.2;font-weight:690}
+.uiSystemLabel small{font-size:13px;color:var(--ui-muted)}
+.uiChevron{font-size:24px;line-height:1;font-weight:300;color:#8e8e93;padding-left:7px}
+.uiSystemHeader{margin:15px 0 23px}
+.uiSystemHeader h2{font-size:34px;line-height:1.15;letter-spacing:-.035em;margin:0 0 7px;font-weight:760}
+.uiSystemHeader p{font-size:14px;color:var(--ui-muted);margin:0}
+.uiBack{display:inline-flex;align-items:center;margin:0 0 7px;padding:7px 2px!important;font-size:15px!important}
+.uiGenerationTitle{font-size:14px;font-weight:600;color:var(--ui-muted);margin:22px 0 9px}
+.uiDrugRow{display:flex;width:100%;min-height:72px;align-items:center;gap:8px;padding:12px 14px;text-align:left;border:0;border-bottom:1px solid var(--ui-line);border-radius:0;background:transparent;color:var(--ui-ink)}
+.uiDrugRowText{display:flex;min-width:0;flex:1;flex-direction:column;gap:4px}
+.uiDrugRowText strong{font-size:16px;line-height:1.25;font-weight:690}
+.uiDrugRowText small{font-size:13px;line-height:1.35;color:var(--ui-muted);font-weight:400}
+.uiDrugAbbr{font-size:14px;color:var(--ui-muted);white-space:nowrap}
+#uiSystemResults[hidden],#uiSystemHome[hidden],#uiSavedScreen[hidden]{display:none!important}
+#uiSavedScreen{padding-bottom:32px}
+body.uiDetailMode #uiDrugBrowse{display:none!important}
+#drugIndex>label,#drugIndex>#drugSearch,#drugIndex>#drugList{display:none!important}
+#uiBottomNav{padding-bottom:calc(7px + env(safe-area-inset-bottom))}
+#uiBottomNav .uiNavInner{max-width:590px}
+#uiBottomNav button{min-height:54px;gap:3px}
+#uiBottomNav .uiNavIcon svg{width:23px;height:23px}
+@media(prefers-color-scheme:dark){
+ :root{--ui-accent:#3989e7;--ui-accent-soft:#18334d}
+ .uiSearchBox{background:#2c2c2e}
+ .uiSearchBox>button{background:#48484a;color:#e5e5ea}
+ .uiGroupedList,.uiRecentCard{background:#1c1c1e}
+ .uiSystemRow,.uiDrugRow{background:transparent}
+}
+@media(min-width:900px){#uiDrugBrowse,#uiSavedScreen{max-width:780px;margin:0 auto}.uiRecentCard{flex-basis:190px}.uiSystemRow{min-height:78px}.uiDrugRow{min-height:76px}}

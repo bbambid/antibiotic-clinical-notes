@@ -2748,6 +2748,71 @@
       "source": "JAID/JSC 感染症治療ガイドライン 2016一歯性感染症一",
       "page": "470",
       "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2016_tooth-infection.pdf#page=4"
+    },
+    {
+      "id": "adec",
+      "filename": "IMG_8878.jpeg",
+      "caption": "豪州ADEC 妊娠カテゴリーの定義（ユーザー提供画像）",
+      "source": "豪州ADEC 基準表（ユーザー提供画像）",
+      "path": "assets/clinical-images/adec.jpg",
+      "target": "drug:共通",
+      "anchor": "",
+      "mode": "inline",
+      "size": "full",
+      "page": "",
+      "url": ""
+    },
+    {
+      "id": "br-compat",
+      "filename": "IMG_8879.jpeg",
+      "caption": "Briggs 妊娠中の適合カテゴリーの定義（ユーザー提供画像）",
+      "source": "Briggs Drugs in Pregnancy & Lactation 基準表（ユーザー提供画像）",
+      "path": "assets/clinical-images/br-compat.jpg",
+      "target": "drug:共通",
+      "anchor": "",
+      "mode": "inline",
+      "size": "full",
+      "page": "",
+      "url": ""
+    },
+    {
+      "id": "br-risk",
+      "filename": "IMG_8880.jpeg",
+      "caption": "Briggs 妊娠中のリスクカテゴリーの定義（ユーザー提供画像）",
+      "source": "Briggs Drugs in Pregnancy & Lactation 基準表（ユーザー提供画像）",
+      "path": "assets/clinical-images/br-risk.jpg",
+      "target": "drug:共通",
+      "anchor": "",
+      "mode": "inline",
+      "size": "full",
+      "page": "",
+      "url": ""
+    },
+    {
+      "id": "br-contra",
+      "filename": "IMG_8881.jpeg",
+      "caption": "Briggs 妊娠中の禁忌カテゴリーの定義（ユーザー提供画像）",
+      "source": "Briggs Drugs in Pregnancy & Lactation 基準表（ユーザー提供画像）",
+      "path": "assets/clinical-images/br-contra.jpg",
+      "target": "drug:共通",
+      "anchor": "",
+      "mode": "inline",
+      "size": "full",
+      "page": "",
+      "url": ""
+    },
+    {
+      "id": "br-nd",
+      "filename": "IMG_8882.jpeg",
+      "caption": "Briggs 妊娠中のNDカテゴリーの定義（ユーザー提供画像）",
+      "source": "Briggs Drugs in Pregnancy & Lactation 基準表（ユーザー提供画像）",
+      "path": "assets/clinical-images/br-nd.jpg",
+      "target": "drug:共通",
+      "anchor": "",
+      "mode": "inline",
+      "size": "full",
+      "page": "",
+      "url": ""
     }
   ]
 }

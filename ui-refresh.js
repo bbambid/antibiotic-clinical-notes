@@ -90,7 +90,7 @@
         overview.forEach(s=>panes[0].append(s));use.forEach(s=>panes[1].append(s));
         const verdict=card.querySelector('.clinicalTop');if(verdict)panes[0].prepend(verdict);
         if(originalSections)originalSections.remove();
-        panes[2].insertAdjacentHTML('afterbegin',specHTML(name));
+        panes[2].insertAdjacentHTML('beforeend',specHTML(name));
         const expand=document.createElement('div');expand.className='uiPaneActions';expand.innerHTML='<button type="button" data-expand="open">すべて展開</button><button type="button" data-expand="close">すべて閉じる</button>';
         expand.onclick=e=>{const b=e.target.closest('[data-expand]');if(!b)return;panes[1].querySelectorAll('details').forEach(d=>d.open=b.dataset.expand==='open')};panes[1].prepend(expand);
         panes[2].querySelector('.uiSpecMissing')||null;
@@ -103,13 +103,13 @@
         const strip=card.querySelector('.uiDrugTabs');
         const names=strip?[...strip.children]:[];
         const panes=[...card.querySelectorAll('.uiDrugPane')];
-        if(strip&&panes.length){strip.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{strip.querySelectorAll('button').forEach((x,j)=>x.setAttribute('aria-selected',String(j===i)));panes.forEach((x,j)=>x.hidden=j!==i)});const ref=panes[2];if(ref){const old=ref.querySelector('.uiSpecTableWrap');if(!old)ref.insertAdjacentHTML('afterbegin',specHTML(name))}}
+        if(strip&&panes.length){strip.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{strip.querySelectorAll('button').forEach((x,j)=>x.setAttribute('aria-selected',String(j===i)));panes.forEach((x,j)=>x.hidden=j!==i)});const ref=panes[2];if(ref){const old=ref.querySelector('.uiSpecTableWrap');if(!old){const prose=[...ref.querySelectorAll('.drugSection')].find(s=>s.querySelector('h3')?.textContent.trim()==='スペクトル・想定菌');if(prose)prose.insertAdjacentHTML('afterend',specHTML(name));else ref.insertAdjacentHTML('beforeend',specHTML(name))}}}
         recent=[name,...recent.filter(x=>x!==name)].slice(0,8);write(keys.recent,recent);renderHome();
       }
     }
   }
 
-  document.addEventListener('ui-spectrum-ready',()=>{const name=$('#drugDetail h2')?.textContent;if(name){const key=Object.keys(displayNames()).find(k=>displayNames()[k]===name)||name;const pane=$('#drugDetail .uiDrugPane[data-pane="2"]');if(pane&&!pane.querySelector('.uiSpecTableWrap'))pane.insertAdjacentHTML('afterbegin',specHTML(key))}});
+  document.addEventListener('ui-spectrum-ready',()=>{const name=$('#drugDetail h2')?.textContent;if(name){const key=Object.keys(displayNames()).find(k=>displayNames()[k]===name)||name;const pane=$('#drugDetail .uiDrugPane[data-pane="2"]');if(pane&&!pane.querySelector('.uiSpecTableWrap')){const prose=[...pane.querySelectorAll('.drugSection')].find(s=>s.querySelector('h3')?.textContent.trim()==='スペクトル・想定菌');if(prose)prose.insertAdjacentHTML('afterend',specHTML(key));else pane.insertAdjacentHTML('beforeend',specHTML(key))}}});
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.href&&a.href.startsWith(location.origin))return;});
   if($('#drugDetail')&&window.drugProfiles){const first=Object.keys(profiles())[0];if(first)window.renderDrugDetail(first)}
   showTab('home');

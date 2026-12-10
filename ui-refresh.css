@@ -1,0 +1,67 @@
+:root{--ui-ink:#20282c;--ui-muted:#687579;--ui-line:#dce3e2;--ui-surface:#f5f7f6;--ui-accent:#17685f;--ui-accent-soft:#e7f1ef}
+body{background:#f5f7f6;color:var(--ui-ink);padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+main{max-width:1080px;padding:18px 18px 36px}
+main>h1{font-size:clamp(26px,4vw,34px);letter-spacing:-.03em}
+main>p.small,main>div.small{color:var(--ui-muted)}
+main>.card{border:0;border-radius:0;background:transparent;padding:0;margin:14px 0}
+main>.card:has(>.tabs){display:none}
+#globalSearchCard{position:sticky;top:0;z-index:20;background:#f5f7f6;padding:8px 0 12px;border-bottom:1px solid var(--ui-line)}
+#globalSearchCard label{font-size:12px;color:var(--ui-muted);margin:0 0 5px}
+#globalSearchCard input{min-height:48px;border-radius:12px;border:1px solid #cfd9d7;background:white}
+#globalSearchCard>p.small{display:none}
+#globalSearchResults:empty{display:none}
+#globalSearchResults button{border-radius:10px!important;background:white!important;color:var(--ui-ink)!important;border:1px solid var(--ui-line)!important;min-height:44px}
+#uiHome{padding:12px 0 24px}
+.uiHomeTitle{font-size:15px;font-weight:650;color:var(--ui-muted);margin:10px 0}
+.uiHomeLinks{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ui-line)}
+.uiHomeLinks button{border:0;border-bottom:1px solid var(--ui-line);border-radius:0;text-align:left;padding:14px 10px;background:transparent;min-height:54px;color:var(--ui-ink)}
+.uiSectionTitle{font-size:20px;margin:24px 0 8px;letter-spacing:-.02em}
+.uiList{border-top:1px solid var(--ui-line)}
+.uiList button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--ui-line);border-radius:0;background:transparent;min-height:50px;padding:12px 8px;color:var(--ui-ink)}
+#drugs>.card{padding:0}
+#drugIndex>.card,#drugIndex .card{background:white;border:0;border-bottom:1px solid var(--ui-line);border-radius:0;padding:12px;margin:0}
+#drugDetail>.card{padding:0;margin:0;background:transparent;border:0;border-radius:0}
+#drugDetail>.card>h2{font-size:clamp(29px,6vw,42px);line-height:1.2;margin:8px 0 5px;letter-spacing:-.035em}
+#drugDetail>.card>.small{font-size:14px;color:var(--ui-muted)}
+#drugDetail .clinicalTop{border:0!important;border-left:3px solid var(--ui-accent)!important;border-radius:0!important;background:#eaf2f1!important;padding:14px!important;margin:14px 0!important}
+.uiDrugTabs{display:flex;position:sticky;top:68px;z-index:15;overflow:auto;gap:4px;background:rgba(245,247,246,.97);border-bottom:1px solid var(--ui-line);margin:8px -2px 0;padding:4px 0;scrollbar-width:none}
+.uiDrugTabs button{flex:1;min-width:max-content;min-height:46px;padding:8px 12px;border:0;border-radius:8px;background:transparent;color:var(--ui-muted);font-weight:650}
+.uiDrugTabs button[aria-selected=true]{color:var(--ui-accent);background:var(--ui-accent-soft)}
+.uiDrugPane[hidden]{display:none!important}
+.uiDrugPane{padding:10px 0 18px;animation:uiFade .15s ease-out}
+@keyframes uiFade{from{opacity:.65}to{opacity:1}}
+.uiDrugPane>.drugSections{background:white;border-top:1px solid var(--ui-line)}
+.uiDrugPane .drugSection{background:white!important;border-bottom:1px solid var(--ui-line)!important;padding:16px 10px!important}
+.uiDrugPane .drugSection h3{font-size:16px!important;line-height:1.45}
+.uiDrugPane .drugSection p{font-size:15px;line-height:1.8}
+.uiDrugPane details.drugSection>summary{min-height:48px!important}
+.uiPaneActions{display:flex;gap:8px;flex-wrap:wrap;padding:8px 0}
+.uiPaneActions button{min-height:44px;border-color:var(--ui-line);border-radius:9px;background:white;color:var(--ui-accent)}
+.uiSpecLegend{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;color:var(--ui-muted);font-size:13px}
+.uiSpecLegend span{border:1px solid var(--ui-line);padding:4px 8px;border-radius:6px;background:white}
+.uiSpecTableWrap{overflow:auto;border:1px solid var(--ui-line);background:white;max-height:68vh;overscroll-behavior:contain}
+.uiSpecTable{border-collapse:collapse;min-width:780px;width:100%;font-size:13px}
+.uiSpecTable th,.uiSpecTable td{border:1px solid #e1e7e6;padding:7px;text-align:center}
+.uiSpecTable thead th{position:sticky;top:0;background:#f0f4f3;z-index:1}
+.uiSpecTable th:first-child,.uiSpecTable td:first-child{position:sticky;left:0;background:#f8faf9;text-align:left;z-index:2;min-width:210px}
+.uiSpecTable .uiGroup th{position:static;text-align:left;color:var(--ui-accent);background:#eaf2f1}
+.uiSpecCell[data-v="++"]{background:#b6ddd3;font-weight:750}.uiSpecCell[data-v="+"]{background:#d6ece6}.uiSpecCell[data-v="±"]{background:#fff0c9}.uiSpecCell[data-v="0"]{color:#687579;background:#f4f5f5}
+.uiSpecMissing{padding:18px;border-left:3px solid #a7b5b1;background:white;line-height:1.7}
+.uiRefList{border-top:1px solid var(--ui-line)}
+.uiRefList p{padding:12px 8px;margin:0;border-bottom:1px solid var(--ui-line);line-height:1.6}
+#disease>.card{padding:0}
+#disease>.card>h2{font-size:22px}
+#diseaseSelect{min-height:48px}
+#diseaseArticle{background:white;padding:14px 12px;border-top:1px solid var(--ui-line)}
+#diseaseArticle h2{font-size:24px;margin:8px 0 14px}
+#diseaseArticle .item{border-color:var(--ui-line)}
+#diseaseArticle details{border-bottom:1px solid var(--ui-line);padding:10px 0}
+#uiBottomNav{position:fixed;z-index:50;bottom:0;left:0;right:0;display:flex;justify-content:center;padding:6px 10px calc(6px + env(safe-area-inset-bottom));background:rgba(250,251,250,.94);border-top:1px solid var(--ui-line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+#uiBottomNav .uiNavInner{width:min(100%,680px);display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+#uiBottomNav button{border:0;background:transparent;border-radius:9px;min-height:52px;padding:5px 2px;color:#687579;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px}
+#uiBottomNav button[aria-current=page]{color:var(--ui-accent);background:var(--ui-accent-soft);font-weight:700}
+#uiBottomNav .uiNavIcon{font-size:18px;line-height:1}
+#edit,#memo,#backup,#learn{scroll-margin-top:72px}
+button,a,summary,input,select{touch-action:manipulation}
+@media(min-width:900px){body{padding-bottom:24px}#uiBottomNav{top:0;bottom:auto;left:auto;right:calc((100vw - min(100vw,1080px))/2);width:260px;border:0;background:transparent;backdrop-filter:none}#uiBottomNav .uiNavInner{width:100%}#uiBottomNav button{flex-direction:row;font-size:13px}#globalSearchCard{top:54px}#drugDetail{display:grid;grid-template-columns:minmax(0,1fr)}.uiDrugTabs{top:106px}#diseaseArticle{padding:22px}main{padding-top:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

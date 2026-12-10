@@ -8,7 +8,7 @@
   let favorites=read(keys.favorites), recent=read(keys.recent), spectrum=null;
   const profiles=()=>typeof drugProfiles!=='undefined'?drugProfiles:{};
   const displayNames=()=>typeof drugDisplayNames!=='undefined'?drugDisplayNames:{};
-  const tabNames=['概要','使い分け','スペクトル','文献'];
+  const tabNames=['臨床','薬剤情報','スペクトル','文献'];
 
   const style=document.createElement('link'); style.rel='stylesheet'; style.href='./ui-refresh.css'; document.head.append(style);
   const search=$('#globalSearch');
@@ -87,12 +87,12 @@
         const titleOf=e=>e.querySelector('h3,summary')?.textContent?.replace('（タップして展開）','').trim()||'';
         const overview=[],use=[],refsPane=[];
         sections.forEach(s=>{const h=titleOf(s);if(h==='スペクトル・想定菌'){panes[2].append(s)}else if(['使いどころ','選びにくい場面','臨床での使いどころ：病態別一覧'].includes(h)||/病態別|皮膚|副鼻腔|呼吸器|肺炎|ジェニタリウム|中耳炎|歯科で|比較/.test(h)){use.push(s)}else overview.push(s)});
-        overview.forEach(s=>panes[0].append(s));use.forEach(s=>panes[1].append(s));
+        overview.forEach(s=>panes[/^(PK\/PD|小児|妊婦|授乳|ヒヤリハット)/.test(titleOf(s))?1:0].append(s));use.forEach(s=>panes[0].append(s));
         const verdict=card.querySelector('.clinicalTop');if(verdict)panes[0].prepend(verdict);
         if(originalSections)originalSections.remove();
         panes[2].insertAdjacentHTML('beforeend',specHTML(name));
         const expand=document.createElement('div');expand.className='uiPaneActions';expand.innerHTML='<button type="button" data-expand="open">すべて展開</button><button type="button" data-expand="close">すべて閉じる</button>';
-        expand.onclick=e=>{const b=e.target.closest('[data-expand]');if(!b)return;panes[1].querySelectorAll('details').forEach(d=>d.open=b.dataset.expand==='open')};panes[1].prepend(expand);
+        expand.onclick=e=>{const b=e.target.closest('[data-expand]');if(!b)return;panes[0].querySelectorAll('details').forEach(d=>d.open=b.dataset.expand==='open')};panes[0].prepend(expand);
         panes[2].querySelector('.uiSpecMissing')||null;
         const detailsActions=document.createElement('div');detailsActions.className='uiPaneActions';detailsActions.innerHTML='<button type="button" data-compare="show">別薬と比較</button><select aria-label="比較する薬剤" style="width:auto;max-width:240px;min-height:44px"><option value="">比較する薬剤を選択</option>'+Object.keys(profiles()).filter(k=>k!==name).map(k=>'<option>'+esc(k)+'</option>').join('')+'</select><div class="uiCompare"></div>';
         detailsActions.querySelector('button').onclick=()=>{const other=detailsActions.querySelector('select').value,code=spectrum?.profiles?.[other],vals=code&&spectrum.rows[code],current=spectrum?.profiles?.[name],a=current&&spectrum.rows[current],box=detailsActions.querySelector('.uiCompare');if(!other){box.textContent='薬剤を選択してください';return}if(!spectrum){box.textContent='スペクトルマスター読み込み中';return}if(!a||!vals){box.textContent=!a?name+'：未登録':other+'：未登録';return}let html='<div class="uiSpecTableWrap"><table class="uiSpecTable"><thead><tr><th>菌種</th><th>'+esc(name)+' ('+esc(current)+')</th><th>'+esc(other)+' ('+esc(code)+')</th></tr></thead><tbody>';let grp='';spectrum.organisms.forEach((o,i)=>{if(grp!==o.group){grp=o.group;html+='<tr class="uiGroup"><th colspan="3">'+esc(grp)+'</th></tr>'}html+='<tr><td>'+esc(o.name)+'</td><td class="uiSpecCell" data-v="'+esc(a[i]||'未登録')+'">'+esc(a[i]||'未登録')+'</td><td class="uiSpecCell" data-v="'+esc(vals[i]||'未登録')+'">'+esc(vals[i]||'未登録')+'</td></tr>'});box.innerHTML=html+'</tbody></table></div>'};panes[2].append(detailsActions);
@@ -112,5 +112,30 @@
   document.addEventListener('ui-spectrum-ready',()=>{const name=$('#drugDetail h2')?.textContent;if(name){const key=Object.keys(displayNames()).find(k=>displayNames()[k]===name)||name;const pane=$('#drugDetail .uiDrugPane[data-pane="2"]');if(pane&&!pane.querySelector('.uiSpecTableWrap')){const prose=[...pane.querySelectorAll('.drugSection')].find(s=>s.querySelector('h3')?.textContent.trim()==='スペクトル・想定菌');if(prose)prose.insertAdjacentHTML('afterend',specHTML(key));else pane.insertAdjacentHTML('beforeend',specHTML(key))}}});
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.href&&a.href.startsWith(location.origin))return;});
   if($('#drugDetail')&&window.drugProfiles){const first=Object.keys(profiles())[0];if(first)window.renderDrugDetail(first)}
-  showTab('home');
+  
+// Native-style navigation, retaining the original renderers and data.
+const drugRoot=$('#drugs'), index=$('#drugIndex');
+const heading=drugRoot?.querySelector('h2'); if(heading)heading.textContent='抗菌薬';
+const menu=document.createElement('details');menu.className='uiMore';menu.innerHTML='<summary aria-label="その他の機能">•••</summary><div></div>';
+for(const [id,label] of [['memo','臨床メモ'],['backup','バックアップ'],['edit','公開本文を編集']]){
+ const b=document.createElement('button');b.textContent=label;b.onclick=()=>{menu.open=false;showTab(id);document.querySelector('.tabs button[data-tab="'+id+'"]')?.click();window.scrollTo(0,0)};menu.lastElementChild.append(b);
+}
+main.prepend(menu);
+const icons=['<path d="M3 10 12 3l9 7v10h-6v-6H9v6H3z"/>','<path d="M5 19a5 5 0 0 1 0-7L12 5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7 0Z M8 9l7 7"/>','<path d="M8 3v5a4 4 0 0 0 8 0V3 M12 12v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="10" r="2"/>','<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/>'];
+nav.querySelectorAll('.uiNavIcon').forEach((el,i)=>el.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[i]+'</svg>');
+let listY=0;
+function listMode(){document.body.classList.remove('uiDetailMode');window.scrollTo(0,listY)}
+function detailMode(){if(!document.body.classList.contains('uiDetailMode'))listY=window.scrollY;document.body.classList.add('uiDetailMode')}
+function decorateList(){
+ const list=$('#drugList');if(!list)return;
+ list.querySelectorAll('.drugCategory').forEach((b,i)=>{if(b.querySelector('.uiCategoryIcon'))return;const icon=document.createElement('span');icon.className='uiCategoryIcon';icon.style.setProperty('--group-color',['#007aff','#30a49a','#d68a26','#a45ca4','#6678a8','#7958bc'][i%6]);icon.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">'+icons[1]+'</svg>';b.prepend(icon)});
+ list.querySelectorAll('.drugPick').forEach(b=>{if(b.querySelector('.uiDrugName'))return;const k=b.dataset.drug, full=displayNames()[k]||k, match=full.match(/^(.+)（([^（）]+)）$/), brand=match&&match[2]!=='注射'?match[2]:k;const sub=match&&match[2]!=='注射'?match[1]:(profiles()[k]?.sub||'');b.replaceChildren();const name=document.createElement('span');name.className='uiDrugName';name.textContent=brand;const info=document.createElement('small');info.textContent=sub+(profiles()[k]?'':' · 準備中');b.append(name,info)});
+}
+if(index){new MutationObserver(decorateList).observe(index,{childList:true,subtree:true});decorateList()}
+const previousDetail=window.renderDrugDetail;
+if(typeof previousDetail==='function')window.renderDrugDetail=function(name){previousDetail(name);if(drugRoot?.classList.contains('hide'))return;detailMode();const root=$('#drugDetail');if(root&&!root.querySelector('.uiBack')){const back=document.createElement('button');back.className='uiBack';back.textContent='‹  薬剤一覧';back.onclick=listMode;root.prepend(back)}};
+nav.addEventListener('click',()=>{document.body.classList.remove('uiDetailMode');window.scrollTo(0,0)});
+document.addEventListener('click',e=>{if(e.target.closest('.tabs [data-tab]')&&!e.target.closest('[data-tab="drugs"]'))document.body.classList.remove('uiDetailMode')});
+showTab('drugs');
+listMode();
 })();

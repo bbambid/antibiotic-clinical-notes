@@ -2996,7 +2996,7 @@
       "avoid": "視神経障害、視機能評価困難例。",
       "caution": "腎排泄。腎障害で調整。[[blue:**視力・色覚**]]の変化を確認し異常時は速やかに受診。(https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
       "pediatric": "視機能評価と体重別用量を専門医と確認。",
-      "pregnancy": "結核治療の必要性を踏まえ専門医判断。",
+      "pregnancy": "結核治療の必要性を踏まえ専門医判断。\n\n【今日の治療薬WEBの表示】豪州ADEC：A、Briggs：適1（ユーザー提供画面で確認）。\n【基準の該当項（表の記載）】\nADEC：豪A\n「多数の妊婦および妊娠可能年齢の女性に使用されているが、形態異常や胎児に対する直接・間接の有害作用の頻度が増大するといういかなる証拠も観察されていない。」\n[[image:adec]]\n\nBriggs：妊Br適1（Compatible）\n「過去の妊婦への投与経験から、胎児への危険性はないか、あってもごくわずかと考えられ、妊娠中の投与に適する」\n[[image:br-compat]]\n",
       "lactation": "乳汁移行・児の状態を確認。",
       "sources": [
         [
@@ -3006,6 +3006,10 @@
         [
           "https://www.kekkaku.gr.jp/",
           "https://www.kekkaku.gr.jp/"
+        ],
+        [
+          "今日の治療薬WEB（ユーザー提供画面）",
+          "https://chiryoyaku-web.com/"
         ]
       ]
     },
@@ -3115,12 +3119,16 @@
       "avoid": "活動性結核の単剤治療、肺MAC症。",
       "caution": "肝代謝。肝障害・末梢神経障害、ビタミンB6補充の必要性を確認。",
       "pediatric": "小児10～20mg/kg/日、最大300mg（ガイドライン値）。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
-      "pregnancy": "肝機能・B6補充を専門医と評価。",
+      "pregnancy": "肝機能・B6補充を専門医と評価。\n\n【今日の治療薬WEBの表示】豪州ADEC：A、Briggs：適3（ユーザー提供画面で確認）。\n【基準の該当項（表の記載）】\nADEC：豪A\n「多数の妊婦および妊娠可能年齢の女性に使用されているが、形態異常や胎児に対する直接・間接の有害作用の頻度が増大するといういかなる証拠も観察されていない。」\n[[image:adec]]\n\nBriggs：妊Br適3（Compatible—Maternal benefit ≫ Embryo-fetal risk）\n「過去の妊婦への投与経験はないか、あっても限られるものの、胎児への危険性よりも妊婦への有用性が明らかに勝ると考えられ、妊娠中の投与に適する」\n[[image:br-compat]]\n",
       "lactation": "児への曝露とB6補充の必要性を確認。",
       "sources": [
         [
           "結核診療ガイドライン2024 表3・4",
           "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+        ],
+        [
+          "今日の治療薬WEB（ユーザー提供画面）",
+          "https://chiryoyaku-web.com/"
         ]
       ]
     },
@@ -3136,12 +3144,16 @@
       "avoid": "通常の維持期、肺MAC症、重篤な肝障害。",
       "caution": "肝代謝・腎排泄。肝障害、高尿酸血症、関節痛。腎障害では調整。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
       "pediatric": "小児の用量は専門医と確認。",
-      "pregnancy": "国内外の推奨差があり個別判断。",
+      "pregnancy": "国内外の推奨差があり個別判断。\n\n【今日の治療薬WEBの表示】豪州ADEC：B2、Briggs：適3（ユーザー提供画面で確認）。\n【基準の該当項（表の記載）】\nADEC：豪B2\n「妊婦および妊娠可能年齢の女性への使用経験はまだ限られているが、形態異常やヒト胎児への直接・間接的有害作用の発生頻度の増加は観察されていない。動物を用いた研究は不十分又は欠如しているが、利用可能なデータでは胎仔への障害の発生が増加したという証拠は示されていない。」\n[[image:adec]]\n\nBriggs：妊Br適3（Compatible—Maternal benefit ≫ Embryo-fetal risk）\n「過去の妊婦への投与経験はないか、あっても限られるものの、胎児への危険性よりも妊婦への有用性が明らかに勝ると考えられ、妊娠中の投与に適する」\n[[image:br-compat]]\n",
       "lactation": "乳汁移行と児の状態を確認。",
       "sources": [
         [
           "結核診療ガイドライン2024 表3・4",
           "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+        ],
+        [
+          "今日の治療薬WEB（ユーザー提供画面）",
+          "https://chiryoyaku-web.com/"
         ]
       ]
     },
@@ -3157,12 +3169,16 @@
       "avoid": "相互作用が解消できない場合、活動性結核の単剤治療。",
       "caution": "CYP3A基質・誘導薬。クラリスロマイシン併用時の曝露増加、ぶどう膜炎、血球減少に注意。",
       "pediatric": "小児の承認用量・使用経験は未照合。",
-      "pregnancy": "安全性データが限られるため専門医判断。",
+      "pregnancy": "安全性データが限られるため専門医判断。\n\n【今日の治療薬WEBの表示】豪州ADEC：C、Briggs：N2（ユーザー提供画面で確認）。\n【基準の該当項（表の記載）】\nADEC：豪C\n「薬理効果によって、形態異常を引き起こすことなく、胎児や新生児に有害作用を引き起こすか、又は、有害作用を引き起こすことが疑われる薬。これらの効果は可逆的なこともある。」\n[[image:adec]]\n\nBriggs：妊Br N2（No(limited) human data—Animal data suggest moderate risk）\n「過去の妊婦への投与経験はないか、あっても限られる。特定の1つの動物種の実験結果で胎児への明らかな危険性が示されている」\n[[image:br-nd]]\n",
       "lactation": "授乳中のデータは限定的。",
       "sources": [
         [
           "結核診療ガイドライン2024 表3・4",
           "https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59"
+        ],
+        [
+          "今日の治療薬WEB（ユーザー提供画面）",
+          "https://chiryoyaku-web.com/"
         ]
       ]
     },
@@ -3178,7 +3194,7 @@
       "avoid": "活動性結核や人工関節感染症の単剤治療。重大な相互作用が回避できない場合。",
       "caution": "肝排泄。酵素・輸送体誘導によるDOAC、ワルファリン、免疫抑制薬等との相互作用。体液の橙赤色化、肝障害。",
       "pediatric": "小児10～20mg/kg/日、最大600mg（結核GL）。[結核診療ガイドライン2024 表3・4](https://minds.jcqhc.or.jp/common/summary/pdf/c00858.pdf#page=59)",
-      "pregnancy": "治療必要性と周産期出血リスクを評価。",
+      "pregnancy": "治療必要性と周産期出血リスクを評価。\n\n【今日の治療薬WEBの表示】豪州ADEC：C、Briggs：適1（ユーザー提供画面で確認）。\n【基準の該当項（表の記載）】\nADEC：豪C\n「薬理効果によって、形態異常を引き起こすことなく、胎児や新生児に有害作用を引き起こすか、又は、有害作用を引き起こすことが疑われる薬。これらの効果は可逆的なこともある。」\n[[image:adec]]\n\nBriggs：妊Br適1（Compatible）\n「過去の妊婦への投与経験から、胎児への危険性はないか、あってもごくわずかと考えられ、妊娠中の投与に適する」\n[[image:br-compat]]\n",
       "lactation": "乳汁移行・着色、児の状態を確認。",
       "sources": [
         [
@@ -3192,6 +3208,10 @@
         [
           "IDSA人工関節感染症GL2013 Table 3・推奨23/25",
           "https://academic.oup.com/cid/article/56/1/e1/415705"
+        ],
+        [
+          "今日の治療薬WEB（ユーザー提供画面）",
+          "https://chiryoyaku-web.com/"
         ]
       ]
     },
@@ -3269,7 +3289,7 @@
       "avoid": "CDI以外の感染症、劇症例ではデータが限定的。\n\nCDI以外には使用しない。ショック、低血圧、中毒性巨大結腸症、麻痺性イレウスを伴う劇症例は、通常の経口単剤レジメンで対応せず、ガイドラインの高用量経腸バンコマイシンとメトロニダゾール併用等を含む緊急治療の対象。",
       "caution": "全身吸収が少なく腸管内で作用。消化器症状、過敏症に注意。",
       "pediatric": "国内承認用量と海外小児データは未照合。",
-      "pregnancy": "全身吸収は少ないが妊娠中のデータは限定的。",
+      "pregnancy": "全身吸収は少ないが妊娠中のデータは限定的。\n\n【今日の治療薬WEBの表示】豪州ADEC：B1、Briggs：N1（ユーザー提供画面で確認）。\n【基準の該当項（表の記載）】\nADEC：豪B1\n「妊婦および妊娠可能年齢の女性への使用経験はまだ限られているが、形態異常やヒト胎児への直接・間接的有害作用の発生頻度の増加は観察されていない。動物を用いた研究では、胎仔への障害の発生が増加したという証拠は示されていない。」\n[[image:adec]]\n\nBriggs：妊Br N1（No(limited) human data—Animal data suggest low risk）\n「過去の妊婦への投与経験はないか、あっても限られるものの、すべての動物実験結果で胎児への明らかな危険性は示されていない」\n[[image:br-nd]]\n",
       "lactation": "乳汁移行データは限定的。",
       "sources": [
         [
@@ -3283,6 +3303,10 @@
         [
           "CDI診療ガイドライン2022 S74（初発例・再発リスク）",
           "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_cdi_230125.pdf#page=74"
+        ],
+        [
+          "今日の治療薬WEB（ユーザー提供画面）",
+          "https://chiryoyaku-web.com/"
         ]
       ]
     },

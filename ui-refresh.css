@@ -168,3 +168,11 @@ body.uiDetailMode #uiDrugBrowse{display:none!important}
 #globalSearchCard label{font-size:12px;color:var(--ui-muted);margin:0 0 5px}
 #globalSearchCard input{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--ui-line);background:#fff;color:var(--ui-ink);padding:10px 13px}
 .uiSystemCount{margin-left:auto;color:var(--ui-muted);font-size:13px;white-space:nowrap}
+
+/* Evidence already stored in the shared image catalog, shown in drug information. */
+.uiDrugPane[data-pane="2"]>.clinical-image{margin:12px 0;padding:0;border:0;background:transparent}
+.uiDrugPane[data-pane="2"]>.clinical-image img{max-height:none}
+.uiCategoryDefinition{margin:10px 0;border:1px solid var(--ui-line);background:#fff}
+.uiCategoryDefinition>summary{min-height:48px;padding:12px;cursor:pointer;font-weight:700;color:var(--ui-accent);background:var(--ui-accent-soft)}
+.uiCategoryDefinition>.clinical-image{margin:8px 10px}
+.uiTodayEvidenceTitle{margin:8px 0;font-size:15px;color:var(--ui-ink)}

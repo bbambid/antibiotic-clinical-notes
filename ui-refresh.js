@@ -64,6 +64,30 @@
   }
   fetch('./data/sanford-spectrum.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{spectrum=d;document.dispatchEvent(new Event('ui-spectrum-ready'))}).catch(()=>{spectrum=null});
 
+  function organizeDrugInfo(name){
+    const root=$('#drugDetail'), pane=root?.querySelector('.uiDrugPane[data-pane="2"]');
+    if(!pane)return false;
+    const sections=[...pane.querySelectorAll('.drugSection')];
+    const pk=sections.find(s=>titleOfSection(s).startsWith('PK/PD'));
+    const today=[...root.querySelectorAll('.clinical-image[data-clinical-image-auto]')].find(f=>/今日の治療薬WEB/.test(f.textContent));
+    if(today){if(!today.querySelector('.uiTodayEvidenceTitle')){const h=document.createElement('h3');h.className='uiTodayEvidenceTitle';h.textContent='【今日の治療薬WEB：妊娠・授乳表示】';today.prepend(h)} if(pk)pk.after(today);else pane.prepend(today)}
+    const defs=[['pregnancy','妊娠カテゴリーの定義（タップして展開）',['adec','br-compat','br-risk','br-contra','br-nd']],['lactation','授乳カテゴリーの定義（タップして展開）',['hale-lactation']]];
+    for(const [key,label,ids] of defs){
+      if(pane.querySelector('[data-ui-definition="'+key+'"]'))continue;
+      const box=document.createElement('details');box.className='uiCategoryDefinition';box.dataset.uiDefinition=key;
+      const summary=document.createElement('summary');summary.textContent=label;box.append(summary);
+      let waiting=false;
+      for(const id of ids){
+        const html=window.clinicalImageMarkup?.(id)||'';
+        if(html.includes('未登録または読み込み中')){waiting=true;continue}
+        if(html)box.insertAdjacentHTML('beforeend',html);
+      }
+      if(box.children.length>1)pane.append(box);
+      else if(waiting&&!pane.dataset.uiDefinitionsPending){pane.dataset.uiDefinitionsPending='1';setTimeout(()=>{delete pane.dataset.uiDefinitionsPending;organizeDrugInfo(name)},250)}
+    }
+    return Boolean(pk);
+  }
+  function titleOfSection(e){return e.querySelector('h3,summary')?.textContent?.replace('（タップして展開）','').trim()||''}
   const originalDetail=window.renderDrugDetail;
   if(typeof originalDetail==='function'){
     window.renderDrugDetail=function(name){
@@ -99,11 +123,13 @@
         if(refs){refs.classList.add('uiReferenceDetails');refs.open=true;panes[3].append(refs)}
         if(edit)panes[3].append(edit);
         card.append(strip,...panes);
+        setTimeout(()=>organizeDrugInfo(name),0);
       } else {
         const strip=card.querySelector('.uiDrugTabs');
         const names=strip?[...strip.children]:[];
         const panes=[...card.querySelectorAll('.uiDrugPane')];
         if(strip&&panes.length){strip.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{strip.querySelectorAll('button').forEach((x,j)=>x.setAttribute('aria-selected',String(j===i)));panes.forEach((x,j)=>x.hidden=j!==i)});const ref=panes[1];if(ref){const old=ref.querySelector('.uiSpecTableWrap');if(!old){const prose=[...ref.querySelectorAll('.drugSection')].find(s=>s.querySelector('h3')?.textContent.trim()==='スペクトル・想定菌');if(prose)prose.insertAdjacentHTML('afterend',specHTML(name));else ref.insertAdjacentHTML('beforeend',specHTML(name))}}}
+        setTimeout(()=>organizeDrugInfo(name),0);
         recent=[name,...recent.filter(x=>x!==name)].slice(0,8);write(keys.recent,recent);renderHome();
       }
     }
@@ -148,13 +174,13 @@ const systemDefinitions=[
  {title:'マクロライド系',english:'Macrolides',color:'#e79a32',groups:['マクロライド系']},
  {title:'ニューキノロン系',english:'Fluoroquinolones',color:'#955ad0',groups:['キノロン系']},
  {title:'テトラサイクリン系',english:'Tetracyclines',color:'#d66b91',groups:['テトラサイクリン系']},
- {title:'リンコマイシン系',english:'Lincosamides',color:'#687a8a',groups:['リンコマイシン系']},
- {title:'カルバペネム系',english:'Carbapenems',color:'#687a8a',groups:['カルバペネム系']},
- {title:'ST合剤',english:'Trimethoprim combinations',color:'#687a8a',groups:['ST合剤']},
- {title:'ホスホマイシン系',english:'Fosfomycin',color:'#687a8a',groups:['ホスホマイシン系']},
- {title:'ペネム系',english:'Penems',color:'#687a8a',groups:['ペネム系']},
+ {title:'リンコマイシン系',english:'Lincosamides',color:'#bd5e7a',groups:['リンコマイシン系']},
+ {title:'カルバペネム系',english:'Carbapenems',color:'#536fb1',groups:['カルバペネム系']},
+ {title:'ST合剤',english:'Trimethoprim combinations',color:'#8b913e',groups:['ST合剤']},
+ {title:'ホスホマイシン系',english:'Fosfomycin',color:'#4e8a9e',groups:['ホスホマイシン系']},
+ {title:'ペネム系',english:'Penems',color:'#a36d47',groups:['ペネム系']},
  {title:'その他',english:'Other antibiotics',color:'#8294a2',groups:['その他']},
- {title:'抗結核薬・抗酸菌薬',english:'Antituberculosis & antimycobacterial drugs',color:'#687a8a',groups:['抗結核薬・抗酸菌薬']}
+ {title:'抗結核薬・抗酸菌薬',english:'Antituberculosis & antimycobacterial drugs',color:'#596d79',groups:['抗結核薬・抗酸菌薬']}
 ];
 const drugBrowse=document.createElement('section');drugBrowse.id='uiDrugBrowse';drugBrowse.setAttribute('aria-label','抗菌薬を選ぶ');
 drugBrowse.innerHTML='<header class="uiBrowseHeader"><h1>抗菌薬</h1><p>商品名・一般名・略称から探す</p></header><label class="uiSearchBox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="uiDrugSearch" type="search" autocomplete="off" placeholder="薬剤名・一般名・略称"><button type="button" aria-label="検索を消去">×</button></label><section class="uiRecentSection"><h2>最近見た薬剤</h2><div id="uiRecentDrugs" class="uiRecentRail"></div></section><section id="uiSystemHome"><h2 class="uiBrowseSectionTitle">薬剤系統から探す</h2><div id="uiSystemList" class="uiGroupedList"></div></section><section id="uiSystemResults" hidden></section>';

@@ -69,8 +69,15 @@
     if(!pane)return false;
     const sections=[...pane.querySelectorAll('.drugSection')];
     const pk=sections.find(s=>titleOfSection(s).startsWith('PK/PD'));
-    const today=[...root.querySelectorAll('.clinical-image[data-clinical-image-auto]')].find(f=>/今日の治療薬WEB/.test(f.textContent));
-    if(today){if(!today.querySelector('.uiTodayEvidenceTitle')){const h=document.createElement('h3');h.className='uiTodayEvidenceTitle';h.textContent='【今日の治療薬WEB：妊娠・授乳表示】';today.prepend(h)} if(pk)pk.after(today);else pane.prepend(today)}
+    const todayItems=(window.clinicalImageItemsForTarget?.('drug:'+name)||[]).filter(i=>i.caption.startsWith('今日の治療薬WEB：'));
+    for(const item of todayItems){
+      if(pane.querySelector('[data-clinical-image-inline="'+item.id+'"]'))continue;
+      const html=window.clinicalImageMarkup?.(item.id)||'';
+      if(html.includes('未登録または読み込み中')){if(!pane.dataset.uiTodayPending){pane.dataset.uiTodayPending='1';setTimeout(()=>{delete pane.dataset.uiTodayPending;organizeDrugInfo(name)},250)}continue}
+      const holder=document.createElement('div');holder.innerHTML=html;const figure=holder.firstElementChild;if(!figure)continue;
+      const h=document.createElement('h3');h.className='uiTodayEvidenceTitle';h.textContent='【今日の治療薬WEB：妊娠・授乳表示】';figure.prepend(h);
+      if(pk)pk.after(figure);else pane.prepend(figure);
+    }
     const defs=[['pregnancy','妊娠カテゴリーの定義（タップして展開）',['adec','br-compat','br-risk','br-contra','br-nd']],['lactation','授乳カテゴリーの定義（タップして展開）',['hale-lactation']]];
     for(const [key,label,ids] of defs){
       if(pane.querySelector('[data-ui-definition="'+key+'"]'))continue;
@@ -135,6 +142,11 @@
     }
   }
 
+  document.addEventListener('clinical-image-catalog-ready',()=>{
+    const heading=$('#drugDetail h2')?.textContent;
+    const name=Object.keys(displayNames()).find(k=>displayNames()[k]===heading)||heading;
+    if(name)organizeDrugInfo(name);
+  });
   document.addEventListener('ui-spectrum-ready',()=>{const name=$('#drugDetail h2')?.textContent;if(name){const key=Object.keys(displayNames()).find(k=>displayNames()[k]===name)||name;const pane=$('#drugDetail .uiDrugPane[data-pane="1"]');if(pane&&!pane.querySelector('.uiSpecTableWrap')){const prose=[...pane.querySelectorAll('.drugSection')].find(s=>s.querySelector('h3')?.textContent.trim()==='スペクトル・想定菌');if(prose)prose.insertAdjacentHTML('afterend',specHTML(key));else pane.insertAdjacentHTML('beforeend',specHTML(key))}}});
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.href&&a.href.startsWith(location.origin))return;});
   if($('#drugDetail')&&window.drugProfiles){const first=Object.keys(profiles())[0];if(first)window.renderDrugDetail(first)}

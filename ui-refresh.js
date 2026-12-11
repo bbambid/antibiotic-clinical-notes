@@ -10,14 +10,32 @@
   const displayNames=()=>typeof drugDisplayNames!=='undefined'?drugDisplayNames:{};
   const tabNames=['臨床','スペクトル','薬剤情報','文献'];
 
-  const style=document.createElement('link'); style.rel='stylesheet'; style.href='./ui-refresh.css'; document.head.append(style);
+  const style=$('#uiRefreshStylesheet')||document.createElement('link'); if(!style.isConnected){style.rel='stylesheet';style.href='./ui-refresh.css';document.head.append(style);}
+  const contentStatus=$('#contentStatus');
   const search=$('#globalSearch');
   if(search){const card=search.closest('.card'); if(card){card.id='globalSearchCard';}}
   const main=$('main');
   if(!main) return;
 
+  // Keep the global refresh action available while reducing the tall legacy header.
+  const searchCard=$('#globalSearchCard');
+  if(searchCard){
+    const toolbar=document.createElement('div');toolbar.className='uiGlobalSearchToolbar';
+    const label=searchCard.querySelector('label[for="globalSearch"]');
+    const refresh=$('#checkLatestVersion'),refreshStatus=$('#latestVersionStatus'),oldRefreshWrap=$('#checkLatestVersion')?.parentElement;
+    if(label)toolbar.append(label);
+    if(refresh){refresh.textContent='本文を更新';refresh.setAttribute('aria-label','最新の本文を読み込む');toolbar.append(refresh)}
+    if(refreshStatus){refreshStatus.classList.add('uiRefreshStatus');toolbar.append(refreshStatus)}
+    
+    searchCard.prepend(toolbar);
+    if(oldRefreshWrap&&oldRefreshWrap!==toolbar&&!searchCard.contains(oldRefreshWrap))oldRefreshWrap.remove();
+  }
+  const buildStamp=[...main.children].find(e=>e.matches('.small'));
+  if(buildStamp)buildStamp.classList.add('uiBuildStamp');
+  if(contentStatus||buildStamp){const statusLine=document.createElement('div');statusLine.className='uiGlobalStatusLine';if(contentStatus){contentStatus.classList.add('uiContentStatus');statusLine.append(contentStatus)}if(buildStamp)statusLine.append(buildStamp);searchCard?.querySelector('#globalSearch')?.after(statusLine)}
+
   const home=document.createElement('section'); home.id='uiHome'; home.innerHTML='<h2 class="uiSectionTitle">抗菌薬の使い分けノート</h2><div class="uiHomeLinks"><button type="button" data-open-tab="drugs">薬剤別の使い分け　›</button><button type="button" data-open-tab="disease">疾患別の使い分け　›</button></div><h3 class="uiHomeTitle">お気に入り</h3><div id="uiFavorites" class="uiList"></div><h3 class="uiHomeTitle">最近見た項目</h3><div id="uiRecent" class="uiList"></div>';
-  const searchCard=$('#globalSearchCard'); if(searchCard) main.insertBefore(searchCard,main.firstElementChild); main.insertBefore(home,searchCard?.nextSibling||main.firstElementChild);
+  if(searchCard) main.insertBefore(searchCard,main.firstElementChild); main.insertBefore(home,searchCard?.nextSibling||main.firstElementChild);
   const nav=document.createElement('nav'); nav.id='uiBottomNav'; nav.setAttribute('aria-label','メインナビゲーション');
   nav.innerHTML='<div class="uiNavInner"><button data-ui-tab="home" aria-current="page"><span class="uiNavIcon">⌂</span><span>ホーム</span></button><button data-ui-tab="drugs"><span class="uiNavIcon">＋</span><span>薬剤別</span></button><button data-ui-tab="disease"><span class="uiNavIcon">▤</span><span>疾患別</span></button><button data-ui-tab="saved"><span class="uiNavIcon">☆</span><span>保存</span></button></div>';
   document.body.append(nav);
@@ -32,6 +50,29 @@
   }
   nav.addEventListener('click',e=>{const b=e.target.closest('[data-ui-tab]');if(b)showTab(b.dataset.uiTab)});
   home.addEventListener('click',e=>{const b=e.target.closest('[data-open-tab]');if(b)showTab(b.dataset.openTab)});
+
+  // A scannable disease index uses the existing select values and article renderer.
+  const diseaseSelect=$('#diseaseSelect'),diseaseArticle=$('#diseaseArticle');
+  if(diseaseSelect&&diseaseArticle){
+    const categoryByValue={mycoplasma:'呼吸器',pneumonia:'呼吸器',otitis:'耳鼻科',sinusitis:'耳鼻科',cellulitis:'皮膚・軟部組織',folliculitis:'皮膚・軟部組織',acne:'皮膚・軟部組織',cystitis:'尿路',cholecystitis:'胆道',dental:'歯科',bite:'咬傷',implant:'人工物感染'};
+    const diseaseBrowse=document.createElement('section');diseaseBrowse.id='uiDiseaseBrowse';
+    diseaseBrowse.setAttribute('aria-label','疾患を選ぶ');
+    diseaseBrowse.innerHTML='<div class="uiDiseaseBrowseHead"><h2>疾患から探す</h2><span class="uiDiseaseCount"></span></div><p class="uiDiseaseHint">疾患を選ぶと、薬剤の立ち位置と根拠を表示します。</p><div class="uiDiseaseGroups"></div>';
+    const groupRoot=diseaseBrowse.querySelector('.uiDiseaseGroups');
+    const options=[...diseaseSelect.options];
+    diseaseBrowse.querySelector('.uiDiseaseCount').textContent='収録 '+options.length+' 疾患';
+    groupRoot.className='uiDiseaseGroupList';
+    groupRoot.innerHTML=options.map(o=>'<button type="button" class="uiDiseaseChoice" data-disease="'+esc(o.value)+'" aria-pressed="'+String(o.value===diseaseSelect.value)+'"><span class="uiDiseaseChoiceText"><small>'+esc(categoryByValue[o.value]||'その他の疾患')+'</small><strong>'+esc(o.textContent.trim())+'</strong></span><span class="uiChevron" aria-hidden="true">›</span></button>').join('');
+    const diseaseHeading=diseaseSelect.closest('.card')?.querySelector(':scope > h2');
+    if(diseaseHeading)diseaseHeading.textContent='疾患別の使い分け';
+    const diseaseLabel=diseaseSelect.previousElementSibling;
+    if(diseaseLabel?.tagName==='LABEL')diseaseLabel.hidden=true;
+    diseaseSelect.hidden=true;
+    diseaseSelect.before(diseaseBrowse);
+    const syncDiseaseChoices=()=>diseaseBrowse.querySelectorAll('[data-disease]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.disease===diseaseSelect.value)));
+    diseaseBrowse.addEventListener('click',e=>{const b=e.target.closest('[data-disease]');if(!b)return;diseaseSelect.value=b.dataset.disease;diseaseSelect.dispatchEvent(new Event('change',{bubbles:true}));syncDiseaseChoices()});
+    diseaseSelect.addEventListener('change',syncDiseaseChoices);
+  }
 
   function openItem(kind,key){
     home.hidden=true;
@@ -246,4 +287,5 @@ const baseShowTab=showTab;
 showTab=function(which){savedScreen.hidden=which!=='saved';if(which==='saved'){baseShowTab('home');home.hidden=true;renderSaved();nav.querySelectorAll('button[data-ui-tab]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.uiTab==='saved')));window.scrollTo({top:0,behavior:'smooth'});return}baseShowTab(which);};
 nav.addEventListener('click',e=>{if(e.target.closest('[data-ui-tab="drugs"]')){const search=$('#uiDrugSearch');if(search){search.value='';runBrowseSearch()}drugBrowse.classList.remove('uiGroupMode');$('#uiSystemResults').hidden=true;$('#uiSystemResults').replaceChildren();$('#uiSystemHome').hidden=false;renderRecent();window.scrollTo({top:0,behavior:'smooth'})}});
 showTab('drugs');
+  document.documentElement.classList.remove('ui-refresh-pending');
 })();

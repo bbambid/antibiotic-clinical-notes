@@ -69,7 +69,10 @@
     if(!pane)return false;
     const sections=[...pane.querySelectorAll('.drugSection')];
     const pk=sections.find(s=>titleOfSection(s).startsWith('PK/PD'));
-    const todayItems=(window.clinicalImageItemsForTarget?.('drug:'+name)||[]).filter(i=>i.caption.startsWith('今日の治療薬WEB：'));
+    const headingName=$('#drugDetail h2')?.textContent?.trim()||'';
+    const displayKey=Object.keys(displayNames()).find(k=>displayNames()[k]===headingName)||'';
+    const targets=[...new Set([name,headingName,displayKey].filter(Boolean))];
+    const todayItems=[...new Map(targets.flatMap(key=>window.clinicalImageItemsForTarget?.('drug:'+key)||[]).filter(i=>i.caption.startsWith('今日の治療薬WEB：')).map(i=>[i.id,i])).values()];
     for(const item of todayItems){
       if(pane.querySelector('[data-clinical-image-inline="'+item.id+'"]'))continue;
       const html=window.clinicalImageMarkup?.(item.id)||'';
@@ -79,6 +82,7 @@
       if(pk)pk.after(figure);else pane.prepend(figure);
     }
     const defs=[['pregnancy','妊娠カテゴリーの定義（タップして展開）',['adec','br-compat','br-risk','br-contra','br-nd']],['lactation','授乳カテゴリーの定義（タップして展開）',['hale-lactation']]];
+    if(!todayItems.length){const tries=Number(pane.dataset.uiTodayAttempts||0);if(tries<20&&!pane.dataset.uiTodayPending){pane.dataset.uiTodayPending='1';pane.dataset.uiTodayAttempts=String(tries+1);setTimeout(()=>{delete pane.dataset.uiTodayPending;organizeDrugInfo(name)},250)}}else delete pane.dataset.uiTodayAttempts;
     for(const [key,label,ids] of defs){
       if(pane.querySelector('[data-ui-definition="'+key+'"]'))continue;
       const box=document.createElement('details');box.className='uiCategoryDefinition';box.dataset.uiDefinition=key;

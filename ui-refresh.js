@@ -10,7 +10,7 @@
   const displayNames=()=>typeof drugDisplayNames!=='undefined'?drugDisplayNames:{};
   const tabNames=['臨床','スペクトル','薬剤情報','文献'];
 
-  const style=document.createElement('link'); style.rel='stylesheet'; style.href='./ui-refresh.css'; document.head.append(style);
+  const style=$('#uiRefreshStylesheet')||document.createElement('link'); if(!style.isConnected){style.rel='stylesheet';style.href='./ui-refresh.css';document.head.append(style);}
   const search=$('#globalSearch');
   if(search){const card=search.closest('.card'); if(card){card.id='globalSearchCard';}}
   const main=$('main');
@@ -25,12 +25,13 @@
     if(label)toolbar.append(label);
     if(refresh){refresh.textContent='本文を更新';refresh.setAttribute('aria-label','最新の本文を読み込む');toolbar.append(refresh)}
     if(refreshStatus){refreshStatus.classList.add('uiRefreshStatus');toolbar.append(refreshStatus)}
-    if(contentStatus){contentStatus.classList.add('uiContentStatus');toolbar.append(contentStatus)}
+    
     searchCard.prepend(toolbar);
     if(oldRefreshWrap&&oldRefreshWrap!==toolbar&&!searchCard.contains(oldRefreshWrap))oldRefreshWrap.remove();
   }
   const buildStamp=[...main.children].find(e=>e.matches('.small'));
   if(buildStamp)buildStamp.classList.add('uiBuildStamp');
+  if(contentStatus||buildStamp){const statusLine=document.createElement('div');statusLine.className='uiGlobalStatusLine';if(contentStatus){contentStatus.classList.add('uiContentStatus');statusLine.append(contentStatus)}if(buildStamp)statusLine.append(buildStamp);searchCard?.querySelector('#globalSearch')?.after(statusLine)}
 
   const home=document.createElement('section'); home.id='uiHome'; home.innerHTML='<h2 class="uiSectionTitle">抗菌薬の使い分けノート</h2><div class="uiHomeLinks"><button type="button" data-open-tab="drugs">薬剤別の使い分け　›</button><button type="button" data-open-tab="disease">疾患別の使い分け　›</button></div><h3 class="uiHomeTitle">お気に入り</h3><div id="uiFavorites" class="uiList"></div><h3 class="uiHomeTitle">最近見た項目</h3><div id="uiRecent" class="uiList"></div>';
   if(searchCard) main.insertBefore(searchCard,main.firstElementChild); main.insertBefore(home,searchCard?.nextSibling||main.firstElementChild);
@@ -285,4 +286,5 @@ const baseShowTab=showTab;
 showTab=function(which){savedScreen.hidden=which!=='saved';if(which==='saved'){baseShowTab('home');home.hidden=true;renderSaved();nav.querySelectorAll('button[data-ui-tab]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.uiTab==='saved')));window.scrollTo({top:0,behavior:'smooth'});return}baseShowTab(which);};
 nav.addEventListener('click',e=>{if(e.target.closest('[data-ui-tab="drugs"]')){const search=$('#uiDrugSearch');if(search){search.value='';runBrowseSearch()}drugBrowse.classList.remove('uiGroupMode');$('#uiSystemResults').hidden=true;$('#uiSystemResults').replaceChildren();$('#uiSystemHome').hidden=false;renderRecent();window.scrollTo({top:0,behavior:'smooth'})}});
 showTab('drugs');
+  document.documentElement.classList.remove('ui-refresh-pending');
 })();

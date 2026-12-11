@@ -3255,6 +3255,18 @@
       "size": "full",
       "page": "",
       "url": ""
+    },
+    {
+      "id": "mxild17u-haa7le",
+      "path": "assets/clinical-images/mxild17u-haa7le.jpg",
+      "target": "drug:メイアクト",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "皮膚科での処方例",
+      "source": "処方箋",
+      "page": "",
+      "url": ""
     }
   ]
 }

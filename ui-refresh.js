@@ -72,7 +72,8 @@
     const headingName=$('#drugDetail h2')?.textContent?.trim()||'';
     const displayKey=Object.keys(displayNames()).find(k=>displayNames()[k]===headingName)||'';
     const targets=[...new Set([name,headingName,displayKey].filter(Boolean))];
-    const todayItems=[...new Map(targets.flatMap(key=>window.clinicalImageItemsForTarget?.('drug:'+key)||[]).filter(i=>i.caption.startsWith('今日の治療薬WEB：')).map(i=>[i.id,i])).values()];
+    const allImageItems=window.clinicalImageItemsForTarget?.('')||[];
+    const todayItems=allImageItems.filter(i=>i.caption.startsWith('今日の治療薬WEB：')&&(targets.some(key=>i.target==='drug:'+key||i.caption.includes(key))));
     for(const item of todayItems){
       if(pane.querySelector('[data-clinical-image-inline="'+item.id+'"]'))continue;
       const html=window.clinicalImageMarkup?.(item.id)||'';

@@ -75,11 +75,15 @@
     const allImageItems=window.clinicalImageItemsForTarget?.('')||[];
     const todayItems=allImageItems.filter(i=>i.caption.startsWith('今日の治療薬WEB：')&&(targets.some(key=>i.target==='drug:'+key||i.caption.includes(key))));
     for(const item of todayItems){
-      if(pane.querySelector('[data-clinical-image-inline="'+item.id+'"]'))continue;
-      const html=window.clinicalImageMarkup?.(item.id)||'';
-      if(html.includes('未登録または読み込み中')){if(!pane.dataset.uiTodayPending){pane.dataset.uiTodayPending='1';setTimeout(()=>{delete pane.dataset.uiTodayPending;organizeDrugInfo(name)},250)}continue}
-      const holder=document.createElement('div');holder.innerHTML=html;const figure=holder.firstElementChild;if(!figure)continue;
-      const h=document.createElement('h3');h.className='uiTodayEvidenceTitle';h.textContent='【今日の治療薬WEB：妊娠・授乳表示】';figure.prepend(h);
+      let figure=pane.querySelector('.clinical-image[data-clinical-image="'+item.id+'"]');
+      if(!figure){
+        const html=window.clinicalImageMarkup?.(item.id)||'';
+        if(html.includes('未登録または読み込み中')){if(!pane.dataset.uiTodayPending){pane.dataset.uiTodayPending='1';setTimeout(()=>{delete pane.dataset.uiTodayPending;organizeDrugInfo(name)},250)}continue}
+        const holder=document.createElement('div');holder.innerHTML=html;figure=holder.firstElementChild;
+      }
+      if(!figure)continue;
+      figure.querySelectorAll('details').forEach(d=>d.open=true);
+      if(!figure.querySelector('.uiTodayEvidenceTitle')){const h=document.createElement('h3');h.className='uiTodayEvidenceTitle';h.textContent='【今日の治療薬WEB：妊娠・授乳表示】';figure.prepend(h)}
       if(pk)pk.after(figure);else pane.prepend(figure);
     }
     const defs=[['pregnancy','妊娠カテゴリーの定義（タップして展開）',['adec','br-compat','br-risk','br-contra','br-nd']],['lactation','授乳カテゴリーの定義（タップして展開）',['hale-lactation']]];

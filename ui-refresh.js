@@ -11,6 +11,7 @@
   const tabNames=['臨床','スペクトル','薬剤情報','文献'];
 
   const style=$('#uiRefreshStylesheet')||document.createElement('link'); if(!style.isConnected){style.rel='stylesheet';style.href='./ui-refresh.css';document.head.append(style);}
+  const contentStatus=$('#contentStatus');
   const search=$('#globalSearch');
   if(search){const card=search.closest('.card'); if(card){card.id='globalSearchCard';}}
   const main=$('main');
@@ -21,7 +22,7 @@
   if(searchCard){
     const toolbar=document.createElement('div');toolbar.className='uiGlobalSearchToolbar';
     const label=searchCard.querySelector('label[for="globalSearch"]');
-    const refresh=$('#checkLatestVersion'),refreshStatus=$('#latestVersionStatus'),contentStatus=$('#contentStatus'),oldRefreshWrap=$('#checkLatestVersion')?.parentElement;
+    const refresh=$('#checkLatestVersion'),refreshStatus=$('#latestVersionStatus'),oldRefreshWrap=$('#checkLatestVersion')?.parentElement;
     if(label)toolbar.append(label);
     if(refresh){refresh.textContent='本文を更新';refresh.setAttribute('aria-label','最新の本文を読み込む');toolbar.append(refresh)}
     if(refreshStatus){refreshStatus.classList.add('uiRefreshStatus');toolbar.append(refreshStatus)}

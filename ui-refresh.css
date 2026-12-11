@@ -184,7 +184,7 @@ main>h1,#bootStatus{display:none!important}
 .uiGlobalSearchToolbar{display:flex;align-items:center;gap:8px;min-height:30px;margin:0 0 5px}
 .uiGlobalSearchToolbar label{flex:1;min-width:0;margin:0!important;font-size:12px!important;font-weight:650}
 #checkLatestVersion{flex:none;min-height:32px!important;padding:5px 10px!important;border:1px solid var(--ui-line)!important;border-radius:9px!important;background:var(--ui-card)!important;color:var(--ui-accent)!important;font-size:12px!important;font-weight:650!important;line-height:1.2}
-.uiRefreshStatus{max-width:42%;margin:0!important;font-size:10px!important;line-height:1.25}
+.uiRefreshFeedback{min-height:14px;margin:2px 0 4px;padding-left:1px}.uiRefreshStatus{display:block;max-width:100%;margin:0!important;font-size:10px!important;line-height:1.25}
 .uiContentStatus{display:block!important}
 #globalSearchCard input{min-height:42px;padding:8px 12px}
 #globalSearchCard #globalSearchResults:not(:empty){padding:5px 0 0}
@@ -206,7 +206,7 @@ main>h1,#bootStatus{display:none!important}
 .uiBrowseHeader{margin:11px 0 8px}
 .uiSearchBox{margin:10px 0 17px}
 #drugs>.card{margin-top:0}
-@media(min-width:900px){main{padding-top:8px}.uiRefreshStatus{max-width:none}}
+@media(min-width:900px){main{padding-top:8px}}
 
 /* Compact drug-family grid and visible source status. */
 html.ui-refresh-pending body{visibility:hidden}

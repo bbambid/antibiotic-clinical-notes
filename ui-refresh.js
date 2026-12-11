@@ -148,7 +148,13 @@ const systemDefinitions=[
  {title:'マクロライド系',english:'Macrolides',color:'#e79a32',groups:['マクロライド系']},
  {title:'ニューキノロン系',english:'Fluoroquinolones',color:'#955ad0',groups:['キノロン系']},
  {title:'テトラサイクリン系',english:'Tetracyclines',color:'#d66b91',groups:['テトラサイクリン系']},
- {title:'その他の抗菌薬',english:'Other antibiotics',color:'#8294a2',groups:Object.keys(sourceGroups).filter(g=>!['ペニシリン系','セフェム系','マクロライド系','キノロン系','テトラサイクリン系'].includes(g))}
+ {title:'リンコマイシン系',english:'Lincosamides',color:'#687a8a',groups:['リンコマイシン系']},
+ {title:'カルバペネム系',english:'Carbapenems',color:'#687a8a',groups:['カルバペネム系']},
+ {title:'ST合剤',english:'Trimethoprim combinations',color:'#687a8a',groups:['ST合剤']},
+ {title:'ホスホマイシン系',english:'Fosfomycin',color:'#687a8a',groups:['ホスホマイシン系']},
+ {title:'ペネム系',english:'Penems',color:'#687a8a',groups:['ペネム系']},
+ {title:'その他',english:'Other antibiotics',color:'#8294a2',groups:['その他']},
+ {title:'抗結核薬・抗酸菌薬',english:'Antituberculosis & antimycobacterial drugs',color:'#687a8a',groups:['抗結核薬・抗酸菌薬']}
 ];
 const drugBrowse=document.createElement('section');drugBrowse.id='uiDrugBrowse';drugBrowse.setAttribute('aria-label','抗菌薬を選ぶ');
 drugBrowse.innerHTML='<header class="uiBrowseHeader"><h1>抗菌薬</h1><p>商品名・一般名・略称から探す</p></header><label class="uiSearchBox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="uiDrugSearch" type="search" autocomplete="off" placeholder="薬剤名・一般名・略称"><button type="button" aria-label="検索を消去">×</button></label><section class="uiRecentSection"><h2>最近見た薬剤</h2><div id="uiRecentDrugs" class="uiRecentRail"></div></section><section id="uiSystemHome"><h2 class="uiBrowseSectionTitle">薬剤系統から探す</h2><div id="uiSystemList" class="uiGroupedList"></div></section><section id="uiSystemResults" hidden></section>';

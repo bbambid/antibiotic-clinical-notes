@@ -25,9 +25,10 @@
     const refresh=$('#checkLatestVersion'),refreshStatus=$('#latestVersionStatus'),oldRefreshWrap=$('#checkLatestVersion')?.parentElement;
     if(label)toolbar.append(label);
     if(refresh){refresh.textContent='本文を更新';refresh.setAttribute('aria-label','最新の本文を読み込む');toolbar.append(refresh)}
-    if(refreshStatus){refreshStatus.classList.add('uiRefreshStatus');toolbar.append(refreshStatus)}
+    const feedback=document.createElement('div');feedback.className='uiRefreshFeedback';
+    if(refreshStatus){refreshStatus.classList.add('uiRefreshStatus');feedback.append(refreshStatus)}
     
-    searchCard.prepend(toolbar);
+    searchCard.prepend(toolbar);if(refreshStatus)toolbar.after(feedback);
     if(oldRefreshWrap&&oldRefreshWrap!==toolbar&&!searchCard.contains(oldRefreshWrap))oldRefreshWrap.remove();
   }
   const buildStamp=[...main.children].find(e=>e.matches('.small'));

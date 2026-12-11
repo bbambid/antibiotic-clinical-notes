@@ -176,3 +176,56 @@ body.uiDetailMode #uiDrugBrowse{display:none!important}
 .uiCategoryDefinition>summary{min-height:48px;padding:12px;cursor:pointer;font-weight:700;color:var(--ui-accent);background:var(--ui-accent-soft)}
 .uiCategoryDefinition>.clinical-image{margin:8px 10px}
 .uiTodayEvidenceTitle{margin:8px 0;font-size:15px;color:var(--ui-ink)}
+
+/* Compact persistent search and a scannable disease index. */
+main{padding-top:6px}
+main>h1,#bootStatus{display:none!important}
+#globalSearchCard{padding:5px 0 8px;margin-bottom:8px}
+.uiGlobalSearchToolbar{display:flex;align-items:center;gap:8px;min-height:30px;margin:0 0 5px}
+.uiGlobalSearchToolbar label{flex:1;min-width:0;margin:0!important;font-size:12px!important;font-weight:650}
+#checkLatestVersion{flex:none;min-height:32px!important;padding:5px 10px!important;border:1px solid var(--ui-line)!important;border-radius:9px!important;background:var(--ui-card)!important;color:var(--ui-accent)!important;font-size:12px!important;font-weight:650!important;line-height:1.2}
+.uiRefreshStatus{max-width:42%;margin:0!important;font-size:10px!important;line-height:1.25}
+.uiContentStatus{display:block!important}
+#globalSearchCard input{min-height:42px;padding:8px 12px}
+#globalSearchCard #globalSearchResults:not(:empty){padding:5px 0 0}
+#uiDiseaseBrowse{margin:10px 0 18px}
+.uiDiseaseBrowseHead{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 3px}
+.uiDiseaseBrowseHead h2{margin:0!important;font-size:24px!important;letter-spacing:-.025em}
+.uiDiseaseCount{font-size:12px;color:var(--ui-muted);white-space:nowrap}
+.uiDiseaseHint{margin:3px 2px 11px;font-size:13px;line-height:1.5;color:var(--ui-muted)}
+.uiDiseaseGroupList{display:flex;flex-direction:column;gap:0;overflow:hidden;border:1px solid var(--ui-line);border-radius:14px;background:var(--ui-card)}
+.uiDiseaseChoice{display:flex;width:100%;min-height:58px;align-items:center;gap:10px;padding:8px 13px;text-align:left;border:0;border-bottom:1px solid var(--ui-line);border-radius:0;background:var(--ui-card);color:var(--ui-ink)}
+.uiDiseaseChoice:last-child{border-bottom:0}
+.uiDiseaseChoice[aria-pressed="true"]{background:var(--ui-accent-soft);color:var(--ui-accent)}
+.uiDiseaseChoiceText{display:flex;flex:1;min-width:0;flex-direction:column;gap:2px}
+.uiDiseaseChoiceText small{font-size:11px;color:var(--ui-muted);line-height:1.2}
+.uiDiseaseChoiceText strong{font-size:15px;font-weight:620;line-height:1.35}
+#diseaseSelect[hidden],#disease>.card>label[for="diseaseSelect"]{display:none!important}
+#diseaseArticle{scroll-margin-top:72px}
+#disease>.card>h2{display:none}
+.uiBrowseHeader{margin:11px 0 8px}
+.uiSearchBox{margin:10px 0 17px}
+#drugs>.card{margin-top:0}
+@media(min-width:900px){main{padding-top:8px}.uiRefreshStatus{max-width:none}}
+
+/* Compact drug-family grid and visible source status. */
+html.ui-refresh-pending body{visibility:hidden}
+.uiGlobalStatusLine{display:flex;flex-wrap:wrap;align-items:center;gap:1px 8px;margin-top:3px;min-height:14px}
+.uiContentStatus{display:block!important;flex:1 1 auto;margin:0!important;font-size:10px!important;line-height:1.3;color:var(--ui-muted)}
+.uiBuildStamp{display:block!important;flex:0 0 auto;margin:0!important;font-size:10px!important;line-height:1.3;color:var(--ui-muted)}
+.uiBrowseHeader{margin:8px 0 8px}
+.uiBrowseHeader h1{font-size:clamp(24px,6vw,30px)}
+.uiRecentCard{min-height:72px;padding:8px 11px;gap:3px;border-radius:13px}
+.uiRecentIcon{width:19px;height:19px}
+.uiRecentCard strong{font-size:14px}
+.uiRecentCard small{font-size:11px}
+#uiSystemList.uiGroupedList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;overflow:visible;border:0;background:transparent}
+#uiSystemList .uiSystemRow{display:grid;grid-template-columns:34px minmax(0,1fr) 12px;grid-template-rows:auto auto;align-content:center;align-items:center;column-gap:8px;row-gap:3px;min-width:0;min-height:86px;padding:9px;border:1px solid var(--ui-line);border-radius:13px;background:var(--ui-card)}
+#uiSystemList .uiSystemIcon{grid-column:1;grid-row:1/3;width:34px;height:34px;flex-basis:34px;border-radius:10px}
+#uiSystemList .uiSystemIcon svg{width:20px;height:20px}
+#uiSystemList .uiSystemLabel{grid-column:2;grid-row:1;gap:2px}
+#uiSystemList .uiSystemLabel strong{font-size:13px;line-height:1.25;overflow-wrap:anywhere}
+#uiSystemList .uiSystemLabel small{font-size:10px;line-height:1.2;overflow-wrap:anywhere}
+#uiSystemList .uiSystemCount{grid-column:2;grid-row:2;margin:0;font-size:10px;line-height:1.2}
+#uiSystemList .uiChevron{grid-column:3;grid-row:1/3;padding:0;font-size:20px}
+@media(max-width:360px){#uiSystemList.uiGroupedList{gap:6px}#uiSystemList .uiSystemRow{grid-template-columns:30px minmax(0,1fr) 10px;column-gap:6px;min-height:80px;padding:7px}#uiSystemList .uiSystemIcon{width:30px;height:30px;flex-basis:30px}}

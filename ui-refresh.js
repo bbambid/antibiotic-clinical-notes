@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 6743)
-Total output lines: 196
-
 /* Presentation-only layer: keeps the canonical article HTML and image markers intact. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
@@ -97,7 +94,57 @@ Total output lines: 196
         const expand=document.createElement('div');expand.className='uiPaneActions';expand.innerHTML='<button type="button" data-expand="open">すべて展開</button><button type="button" data-expand="close">すべて閉じる</button>';
         expand.onclick=e=>{const b=e.target.closest('[data-expand]');if(!b)return;panes[0].querySelectorAll('details').forEach(d=>d.open=b.dataset.expand==='open')};panes[0].prepend(expand);
         panes[1].querySelector('.uiSpecMissing')||null;
-        const detailsActions=document.createElement('div');detailsActions.className='uiPaneActions';detailsActions.innerHTML='<button type="button" data-compare="show">別薬と比較</button><select aria-label="比較する薬剤" style="width:auto;max-width:240px;min-height:44px"><option value="">比較する薬剤を選択</option>'+Object.keys(prof…1743 tokens truncated…:'Cephalosporins',color:'#24a994',groups:['セフェム系']},
+        const detailsActions=document.createElement('div');detailsActions.className='uiPaneActions';detailsActions.innerHTML='<button type="button" data-compare="show">別薬と比較</button><select aria-label="比較する薬剤" style="width:auto;max-width:240px;min-height:44px"><option value="">比較する薬剤を選択</option>'+Object.keys(profiles()).filter(k=>k!==name).map(k=>'<option>'+esc(k)+'</option>').join('')+'</select><div class="uiCompare"></div>';
+        detailsActions.querySelector('button').onclick=()=>{const other=detailsActions.querySelector('select').value,code=spectrum?.profiles?.[other],vals=code&&spectrum.rows[code],current=spectrum?.profiles?.[name],a=current&&spectrum.rows[current],box=detailsActions.querySelector('.uiCompare');if(!other){box.textContent='薬剤を選択してください';return}if(!spectrum){box.textContent='スペクトルマスター読み込み中';return}if(!a||!vals){box.textContent=!a?name+'：未登録':other+'：未登録';return}let html='<div class="uiSpecTableWrap"><table class="uiSpecTable"><thead><tr><th>菌種</th><th>'+esc(name)+' ('+esc(current)+')</th><th>'+esc(other)+' ('+esc(code)+')</th></tr></thead><tbody>';let grp='';spectrum.organisms.forEach((o,i)=>{if(grp!==o.group){grp=o.group;html+='<tr class="uiGroup"><th colspan="3">'+esc(grp)+'</th></tr>'}html+='<tr><td>'+esc(o.name)+'</td><td class="uiSpecCell" data-v="'+esc(a[i]||'未登録')+'">'+esc(a[i]||'未登録')+'</td><td class="uiSpecCell" data-v="'+esc(vals[i]||'未登録')+'">'+esc(vals[i]||'未登録')+'</td></tr>'});box.innerHTML=html+'</tbody></table></div>'};panes[1].append(detailsActions);
+        if(refs){refs.classList.add('uiReferenceDetails');refs.open=true;panes[3].append(refs)}
+        if(edit)panes[3].append(edit);
+        card.append(strip,...panes);
+      } else {
+        const strip=card.querySelector('.uiDrugTabs');
+        const names=strip?[...strip.children]:[];
+        const panes=[...card.querySelectorAll('.uiDrugPane')];
+        if(strip&&panes.length){strip.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{strip.querySelectorAll('button').forEach((x,j)=>x.setAttribute('aria-selected',String(j===i)));panes.forEach((x,j)=>x.hidden=j!==i)});const ref=panes[1];if(ref){const old=ref.querySelector('.uiSpecTableWrap');if(!old){const prose=[...ref.querySelectorAll('.drugSection')].find(s=>s.querySelector('h3')?.textContent.trim()==='スペクトル・想定菌');if(prose)prose.insertAdjacentHTML('afterend',specHTML(name));else ref.insertAdjacentHTML('beforeend',specHTML(name))}}}
+        recent=[name,...recent.filter(x=>x!==name)].slice(0,8);write(keys.recent,recent);renderHome();
+      }
+    }
+  }
+
+  document.addEventListener('ui-spectrum-ready',()=>{const name=$('#drugDetail h2')?.textContent;if(name){const key=Object.keys(displayNames()).find(k=>displayNames()[k]===name)||name;const pane=$('#drugDetail .uiDrugPane[data-pane="1"]');if(pane&&!pane.querySelector('.uiSpecTableWrap')){const prose=[...pane.querySelectorAll('.drugSection')].find(s=>s.querySelector('h3')?.textContent.trim()==='スペクトル・想定菌');if(prose)prose.insertAdjacentHTML('afterend',specHTML(key));else pane.insertAdjacentHTML('beforeend',specHTML(key))}}});
+  document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.href&&a.href.startsWith(location.origin))return;});
+  if($('#drugDetail')&&window.drugProfiles){const first=Object.keys(profiles())[0];if(first)window.renderDrugDetail(first)}
+
+// Native-style navigation, retaining the original renderers and data.
+const drugRoot=$('#drugs'), index=$('#drugIndex');
+const heading=drugRoot?.querySelector('h2'); if(heading)heading.textContent='抗菌薬';
+const menu=document.createElement('details');menu.className='uiMore';menu.innerHTML='<summary aria-label="その他の機能">•••</summary><div></div>';
+for(const [id,label] of [['memo','臨床メモ'],['backup','バックアップ'],['edit','公開本文を編集']]){
+ const b=document.createElement('button');b.textContent=label;b.onclick=()=>{menu.open=false;showTab(id);document.querySelector('.tabs button[data-tab="'+id+'"]')?.click();window.scrollTo(0,0)};menu.lastElementChild.append(b);
+}
+main.prepend(menu);
+const icons=['<path d="M3 10 12 3l9 7v10h-6v-6H9v6H3z"/>','<path d="M5 19a5 5 0 0 1 0-7L12 5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7 0Z M8 9l7 7"/>','<path d="M8 3v5a4 4 0 0 0 8 0V3 M12 12v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="10" r="2"/>','<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/>'];
+nav.querySelectorAll('.uiNavIcon').forEach((el,i)=>el.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[i]+'</svg>');
+let listY=0;
+function listMode(){document.body.classList.remove('uiDetailMode');window.scrollTo(0,listY)}
+function detailMode(){if(!document.body.classList.contains('uiDetailMode'))listY=window.scrollY;document.body.classList.add('uiDetailMode')}
+function decorateList(){
+ const list=$('#drugList');if(!list)return;
+ list.querySelectorAll('.drugCategory').forEach((b,i)=>{if(b.querySelector('.uiCategoryIcon'))return;const icon=document.createElement('span');icon.className='uiCategoryIcon';icon.style.setProperty('--group-color',['#007aff','#30a49a','#d68a26','#a45ca4','#6678a8','#7958bc'][i%6]);icon.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">'+icons[1]+'</svg>';b.prepend(icon)});
+ list.querySelectorAll('.drugPick').forEach(b=>{if(b.querySelector('.uiDrugName'))return;const k=b.dataset.drug, full=displayNames()[k]||k, match=full.match(/^(.+)（([^（）]+)）$/), brand=match&&match[2]!=='注射'?match[2]:k;const sub=match&&match[2]!=='注射'?match[1]:(profiles()[k]?.sub||'');b.replaceChildren();const name=document.createElement('span');name.className='uiDrugName';name.textContent=brand;const info=document.createElement('small');info.textContent=sub+(profiles()[k]?'':' · 準備中');b.append(name,info)});
+}
+if(index){new MutationObserver(decorateList).observe(index,{childList:true,subtree:true});decorateList()}
+const previousDetail=window.renderDrugDetail;
+if(typeof previousDetail==='function')window.renderDrugDetail=function(name){previousDetail(name);if(drugRoot?.classList.contains('hide'))return;detailMode();const root=$('#drugDetail'),heading=root?.querySelector('.card h2');if(heading)heading.textContent=genericAndBrand(name).brand;if(root&&!root.querySelector('.uiBack')){const back=document.createElement('button');back.className='uiBack';back.textContent='‹  薬剤一覧';back.onclick=listMode;root.prepend(back)}};
+nav.addEventListener('click',()=>{document.body.classList.remove('uiDetailMode');window.scrollTo(0,0)});
+document.addEventListener('click',e=>{if(e.target.closest('.tabs [data-tab]')&&!e.target.closest('[data-tab="drugs"]'))document.body.classList.remove('uiDetailMode')});
+showTab('drugs');
+listMode();
+
+// Reference-driven native-style antibiotic browser. It reads the existing
+// groups, display names, and monographs without copying or editing them.
+const sourceGroups=typeof groups!=='undefined'?groups:{};
+const systemDefinitions=[
+ {title:'ペニシリン系',english:'Penicillins',color:'#3184e8',groups:['ペニシリン系']},
+ {title:'セフェム系',english:'Cephalosporins',color:'#24a994',groups:['セフェム系']},
  {title:'マクロライド系',english:'Macrolides',color:'#e79a32',groups:['マクロライド系']},
  {title:'ニューキノロン系',english:'Fluoroquinolones',color:'#955ad0',groups:['キノロン系']},
  {title:'テトラサイクリン系',english:'Tetracyclines',color:'#d66b91',groups:['テトラサイクリン系']},

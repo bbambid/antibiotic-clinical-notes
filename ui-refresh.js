@@ -71,7 +71,7 @@
     diseaseSelect.hidden=true;
     diseaseSelect.before(diseaseBrowse);
     const syncDiseaseChoices=()=>diseaseBrowse.querySelectorAll('[data-disease]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.disease===diseaseSelect.value)));
-    diseaseBrowse.addEventListener('click',e=>{const b=e.target.closest('[data-disease]');if(!b)return;diseaseSelect.value=b.dataset.disease;diseaseSelect.dispatchEvent(new Event('change',{bubbles:true}));syncDiseaseChoices();requestAnimationFrame(()=>{diseaseArticle.scrollIntoView({behavior:'smooth',block:'start'})})});
+    diseaseBrowse.addEventListener('click',e=>{const b=e.target.closest('[data-disease]');if(!b)return;diseaseSelect.value=b.dataset.disease;diseaseSelect.dispatchEvent(new Event('change',{bubbles:true}));syncDiseaseChoices();requestAnimationFrame(()=>{const articleTop=diseaseArticle.getBoundingClientRect().top;const searchBar=document.querySelector('#globalSearchCard');const stickyBottom=searchBar&&getComputedStyle(searchBar).position==='sticky'?searchBar.getBoundingClientRect().bottom:0;const top=Math.max(0,window.scrollY+articleTop-stickyBottom-12);window.scrollTo({top,behavior:'smooth'})})});
     diseaseSelect.addEventListener('change',syncDiseaseChoices);
   }
 

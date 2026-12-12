@@ -71,7 +71,7 @@
     diseaseSelect.hidden=true;
     diseaseSelect.before(diseaseBrowse);
     const syncDiseaseChoices=()=>diseaseBrowse.querySelectorAll('[data-disease]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.disease===diseaseSelect.value)));
-    diseaseBrowse.addEventListener('click',e=>{const b=e.target.closest('[data-disease]');if(!b)return;diseaseSelect.value=b.dataset.disease;diseaseSelect.dispatchEvent(new Event('change',{bubbles:true}));syncDiseaseChoices();requestAnimationFrame(()=>{const target=diseaseArticle.firstElementChild||diseaseArticle;target.scrollIntoView({behavior:'smooth',block:'start'})})});
+    diseaseBrowse.addEventListener('click',e=>{const b=e.target.closest('[data-disease]');if(!b)return;diseaseSelect.value=b.dataset.disease;diseaseSelect.dispatchEvent(new Event('change',{bubbles:true}));syncDiseaseChoices();requestAnimationFrame(()=>{diseaseArticle.scrollIntoView({behavior:'smooth',block:'start'})})});
     diseaseSelect.addEventListener('change',syncDiseaseChoices);
   }
 

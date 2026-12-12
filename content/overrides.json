@@ -360,13 +360,18 @@
       "verbatimDraft": true
     },
     "cellulitis": {
-      "title": "非膿性蜂窩織炎（軽症）",
+      "title": "蜂窩織炎",
       "scope": "典型的な非膿性病変。膿瘍、咬傷、壊死性感染症、重症例、免疫不全は別に評価。\n[[red:**蜂窩織炎**]]とは､ 表皮､ 真皮を超えて**皮下組織**まで感染が及んだ状態。\n一方､**真皮に留まる**ものは[[red:**丹毒**]]。",
       "pathogens": "ほとんどの場合、\n皮膚常在菌の[[red:**β溶血性レンサ球菌(溶連菌)**]]と[[red:**MSSA**]]。状況により[[red:**MRSA**]]も考慮。",
       "points": [
         [
+          "① 非膿性蜂窩織炎",
+          "主な標的：β溶血性レンサ球菌・MSSA。",
+          "guideline"
+        ],
+        [
           "ケフレックス：セファレキシン（CEX）",
-          "[[red:**レンサ球菌・MSSA**]]を狙う。\n典型的な蜂窩織炎の選択肢。\n膿瘍でMRSA考慮するなら**単剤では無理**。",
+          "[[red:**レンサ球菌・MSSA**]]を狙う。\n典型的な蜂窩織炎の選択肢。\n膿瘍でMRSA考慮するなら**単剤では無理**。\n[形成外科GL2021 PDF110](https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=110)",
           "guideline"
         ],
         [
@@ -375,18 +380,38 @@
           "guideline"
         ],
         [
+          "クリンダマイシン(ダラシン)",
+          "[[red:βラクタムアレルギー]]の時にまず提案したい。[[red:**感受性MRSA**]]に加えて[[red:**レンサ球菌**]]も対象となり得る、両者を考慮する場面で単剤候補。\n耐性率を確認したいのと、**[[blue:C. difficile感染症]]**のリスクに注意。\n腎機能低下の用量調整は不要。\n**[[red:セファレキシンが使えない時の代替候補。]]**",
+          "interpretation"
+        ],
+        [
+          "② 膿性蜂窩織炎・皮膚膿瘍",
+          "排膿可能な膿瘍では切開排膿が基本。抗菌薬の必要性は重症度等で判断。",
+          "guideline"
+        ],
+        [
+          "ケフレックス：セファレキシン（CEX）",
+          "[[red:**レンサ球菌・MSSA**]]を狙う。\n典型的な蜂窩織炎の選択肢。\n膿瘍でMRSA考慮するなら**単剤では無理**。",
+          "guideline"
+        ],
+        [
           "バクタ（ST合剤）",
-          "**膿瘍がありMRSAを考慮する**なら選択肢になるが、\n**非膿性**蜂窩織炎の[[blue:**β溶血性レンサ球菌のカバー**]]には不確実性がある。\n腎機能に応じた用量調整、トリメトプリムによる[[blue:**高K血症、腎機能・血球・薬疹**]]、ACE阻害薬／ARBなどとの併用に注意。\n副作用が怖くて使わない医師もいる。",
+          "**膿瘍がありMRSAを考慮する**なら選択肢になるが、\n**非膿性**蜂窩織炎の[[blue:**β溶血性レンサ球菌のカバー**]]には不確実性がある。\n腎機能に応じた用量調整、トリメトプリムによる[[blue:**高K血症、腎機能・血球・薬疹**]]、ACE阻害薬／ARBなどとの併用に注意。\n副作用が怖くて使わない医師もいる。\n[形成外科GL2021 PDF109](https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=109)\n[MRSA GL2024 PDF38](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38)",
           "guideline"
         ],
         [
           "ビブラマイシン（ドキシサイクリン）",
-          "**膿瘍がありMRSAを考慮する**時の候補。[[blue:**β溶血性レンサ球菌は十分でない**]]ため非膿性蜂窩織炎の治療には**向かない**。\n通常、腎機能低下に伴う用量調整は不要。\n[[red:**抗炎症作用**]]もありニキビや酒さによく使う。",
+          "**膿瘍がありMRSAを考慮する**時の候補。[[blue:**β溶血性レンサ球菌は十分でない**]]ため非膿性蜂窩織炎の治療には**向かない**。\n通常、腎機能低下に伴う用量調整は不要。\n[[red:**抗炎症作用**]]もありニキビや酒さによく使う。\n[形成外科GL2021 PDF109・111](https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=109)\n[治療アルゴリズム](https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=111)",
+          "guideline"
+        ],
+        [
+          "ミノマイシン（ミノサイクリン）",
+          "**膿瘍がありMRSAを考慮する場合**の候補。感受性を確認する。[[blue:**β溶血性レンサ球菌への活性は不安定**]]で、典型的な非膿性蜂窩織炎の単剤治療には向かない。めまい、色素沈着、歯牙着色に注意。\n[形成外科GL2021 PDF109](https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=109)\n[MRSA GL2024 PDF38](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38)",
           "guideline"
         ],
         [
           "クリンダマイシン(ダラシン)",
-          "[[red:βラクタムアレルギー]]の時にまず提案したい。[[red:**感受性MRSA**]]に加えて[[red:**レンサ球菌**]]も対象となり得る、両者を考慮する場面で単剤候補。\n耐性率を確認したいのと、**[[blue:C. difficile感染症]]**のリスクに注意。\n腎機能低下の用量調整は不要。\n**[[red:セファレキシンが使えない時の代替候補。]]**",
+          "[[red:βラクタムアレルギー]]の時にまず提案したい。[[red:**感受性MRSA**]]に加えて[[red:**レンサ球菌**]]も対象となり得る、両者を考慮する場面で単剤候補。\n耐性率を確認したいのと、**[[blue:C. difficile感染症]]**のリスクに注意。\n腎機能低下の用量調整は不要。\n**[[red:セファレキシンが使えない時の代替候補。]]**\n[MRSA GL2024 PDF38](https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38)",
           "interpretation"
         ],
         [
@@ -415,6 +440,14 @@
         [
           "出典：日本創傷外科学会「第Ⅱ編 感染創診療ガイドライン」第2章 蜂窩織炎 CQ6・CQ8（推奨 2C） 原文を開く",
           "https://www.jsswc.or.jp/volume.html"
+        ],
+        [
+          "形成外科診療ガイドライン2021 PDF109–111",
+          "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=109"
+        ],
+        [
+          "MRSA感染症の診療ガイドライン2024 PDF38",
+          "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38"
         ]
       ],
       "mrsaOral": "典型的な**非膿性**蜂窩織炎は、\n**[[red:β溶血性レンサ球菌]]**が主な標的。\nMRSAカバーをルーチン追加せず[[red:**セファレキシン等で十分**]]。\nまた[MSDマニュアル](https://www.msdmanuals.com/ja-jp/professional/14-皮膚疾患/皮膚細菌感染症/蜂窩織炎)より、\n非膿性の初期治療では**A群レンサ球菌と黄色ブドウ球菌（S. aureus）の両方**に有効な経験的治療を選択する。\nつまり**セファレキシン(ペニシリンアレルギーではクリンダマイシン)**\n[[image:mwzuxj8g-zo9jbg]]\n\n[[red:**膿瘍**]]は**MSSA考慮**、MRSA感染歴などがある場合は**MRSA**も考慮する必要あり。この場合は[[blue:**セファレキシン無効**]]。\n皮下膿瘍と蜂窩織炎が鑑別出来ない時は、\n**ダラシン**か、**バクタ＋ケフレックス**を使う事もある。",

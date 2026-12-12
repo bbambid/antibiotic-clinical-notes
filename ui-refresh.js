@@ -128,21 +128,6 @@
       if(!figure.querySelector('.uiTodayEvidenceTitle')){const h=document.createElement('h3');h.className='uiTodayEvidenceTitle';h.textContent='【今日の治療薬WEB：妊娠・授乳表示】';figure.prepend(h)}
       if(pk)pk.after(figure);else pane.prepend(figure);
     }
-    const defs=[['pregnancy','妊娠カテゴリーの定義（タップして展開）',['adec','br-compat','br-risk','br-contra','br-nd']],['lactation','授乳カテゴリーの定義（タップして展開）',['hale-lactation']]];
-    if(!todayItems.length){const tries=Number(pane.dataset.uiTodayAttempts||0);if(tries<20&&!pane.dataset.uiTodayPending){pane.dataset.uiTodayPending='1';pane.dataset.uiTodayAttempts=String(tries+1);setTimeout(()=>{delete pane.dataset.uiTodayPending;organizeDrugInfo(name)},250)}}else delete pane.dataset.uiTodayAttempts;
-    for(const [key,label,ids] of defs){
-      if(pane.querySelector('[data-ui-definition="'+key+'"]'))continue;
-      const box=document.createElement('details');box.className='uiCategoryDefinition';box.dataset.uiDefinition=key;
-      const summary=document.createElement('summary');summary.textContent=label;box.append(summary);
-      let waiting=false;
-      for(const id of ids){
-        const html=window.clinicalImageMarkup?.(id)||'';
-        if(html.includes('未登録または読み込み中')){waiting=true;continue}
-        if(html)box.insertAdjacentHTML('beforeend',html);
-      }
-      if(box.children.length>1)pane.append(box);
-      else if(waiting&&!pane.dataset.uiDefinitionsPending){pane.dataset.uiDefinitionsPending='1';setTimeout(()=>{delete pane.dataset.uiDefinitionsPending;organizeDrugInfo(name)},250)}
-    }
     return Boolean(pk);
   }
   function titleOfSection(e){return e.querySelector('h3,summary')?.textContent?.replace('（タップして展開）','').trim()||''}

@@ -2757,7 +2757,7 @@
       "path": "assets/clinical-images/adec.jpg",
       "target": "drug:共通",
       "anchor": "",
-      "mode": "inline",
+      "mode": "fold",
       "size": "full",
       "page": "",
       "url": ""
@@ -2770,7 +2770,7 @@
       "path": "assets/clinical-images/br-compat.jpg",
       "target": "drug:共通",
       "anchor": "",
-      "mode": "inline",
+      "mode": "fold",
       "size": "full",
       "page": "",
       "url": ""
@@ -2783,7 +2783,7 @@
       "path": "assets/clinical-images/br-risk.jpg",
       "target": "drug:共通",
       "anchor": "",
-      "mode": "inline",
+      "mode": "fold",
       "size": "full",
       "page": "",
       "url": ""
@@ -2796,7 +2796,7 @@
       "path": "assets/clinical-images/br-contra.jpg",
       "target": "drug:共通",
       "anchor": "",
-      "mode": "inline",
+      "mode": "fold",
       "size": "full",
       "page": "",
       "url": ""
@@ -2809,7 +2809,7 @@
       "path": "assets/clinical-images/br-nd.jpg",
       "target": "drug:共通",
       "anchor": "",
-      "mode": "inline",
+      "mode": "fold",
       "size": "full",
       "page": "",
       "url": ""
@@ -2825,7 +2825,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8846",
@@ -2838,7 +2838,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8847",
@@ -2851,7 +2851,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8848",
@@ -2864,7 +2864,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8849",
@@ -2877,7 +2877,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8850",
@@ -2890,7 +2890,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8851",
@@ -2903,7 +2903,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8852",
@@ -2916,7 +2916,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8853",
@@ -2929,7 +2929,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8854",
@@ -2942,7 +2942,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8855",
@@ -2955,7 +2955,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8856",
@@ -2968,7 +2968,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8857",
@@ -2981,7 +2981,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8858",
@@ -2994,7 +2994,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8859",
@@ -3007,7 +3007,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8860",
@@ -3020,7 +3020,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8861",
@@ -3033,7 +3033,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8862",
@@ -3046,7 +3046,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8863",
@@ -3059,7 +3059,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8864",
@@ -3072,7 +3072,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8865",
@@ -3085,7 +3085,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8866",
@@ -3098,7 +3098,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8867",
@@ -3111,7 +3111,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8868",
@@ -3124,7 +3124,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8869",
@@ -3137,7 +3137,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8870",
@@ -3150,7 +3150,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8871",
@@ -3163,7 +3163,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8872",
@@ -3176,7 +3176,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8873",
@@ -3189,7 +3189,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8874",
@@ -3202,7 +3202,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8875",
@@ -3215,7 +3215,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8876",
@@ -3228,7 +3228,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "today-8877",
@@ -3241,7 +3241,7 @@
       "mode": "inline",
       "size": "full",
       "page": "",
-      "url": "https://chiryoyaku-web.com/"
+      "url": ""
     },
     {
       "id": "hale-lactation",
@@ -3251,7 +3251,7 @@
       "path": "assets/clinical-images/hale-lactation.jpg",
       "target": "drug:共通",
       "anchor": "",
-      "mode": "inline",
+      "mode": "fold",
       "size": "full",
       "page": "",
       "url": ""

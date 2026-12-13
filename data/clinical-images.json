@@ -3315,6 +3315,18 @@
       "source": "サンフォード2025",
       "page": "",
       "url": "https://lsp-sanford.jp/sguide/body/T010600.php?utm_source=chatgpt.com"
+    },
+    {
+      "id": "mxl7mzp4-agbulk",
+      "path": "assets/clinical-images/mxl7mzp4-agbulk.jpg",
+      "target": "disease:cellulitis",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "サンフォード非膿性でのST合剤",
+      "source": "サンフォード2025",
+      "page": "",
+      "url": "https://lsp-sanford.jp/sguide/hide.htm"
     }
   ]
 }

@@ -3297,7 +3297,7 @@
       "path": "assets/clinical-images/mxl6xeaq-6cocmf.jpg",
       "target": "drug:アモキシシリン（サワシリン）",
       "anchor": "",
-      "mode": "inline",
+      "mode": "fold",
       "size": "full",
       "caption": "サンフォードでのアモキシシリン",
       "source": "サンフォード2025",

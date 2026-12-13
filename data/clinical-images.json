@@ -3411,6 +3411,18 @@
       "source": "MRSA診療ガイドライン2024",
       "page": "288",
       "url": "https://www.chemotherapy.or.jp/uploads/files/guideline/mrsa_guideline_2024.pdf#page=38"
+    },
+    {
+      "id": "mxlq6ejq-ihfov1",
+      "path": "assets/clinical-images/mxlq6ejq-ihfov1.jpg",
+      "target": "disease:cellulitis",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "非膿性でもクリンダマイシン選択肢",
+      "source": "形成外科診療ガイドライン2024",
+      "page": "94",
+      "url": "https://jsprs.or.jp/member/committee/wp-content/uploads/2023/04/guideline3.pdf#page=110"
     }
   ]
 }

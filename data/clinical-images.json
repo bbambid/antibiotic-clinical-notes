@@ -3483,6 +3483,18 @@
       "source": "小児のマイコプラズマ肺炎の診断と治療に関する考え方",
       "page": "4",
       "url": "https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf"
+    },
+    {
+      "id": "mxpqcbyt-oajg4s",
+      "path": "assets/clinical-images/mxpqcbyt-oajg4s.jpg",
+      "target": "drug:クラリス",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "小児滲出性中耳炎での使い方(条件付き)",
+      "source": "小児滲出性中耳炎診療ガイドライン2022年版",
+      "page": "41",
+      "url": "https://www.otology.gr.jp/common/pdf/guideline_otitis2022.pdf#page=63"
     }
   ]
 }

@@ -3531,6 +3531,18 @@
       "source": "日本皮膚科学会HP",
       "page": "",
       "url": "https://qa.dermatol.or.jp/qa13/q08.html"
+    },
+    {
+      "id": "mxwlsm5d-u7o8nj",
+      "path": "assets/clinical-images/mxwlsm5d-u7o8nj.jpg",
+      "target": "disease:folliculitis",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "日本皮膚科学会HPの水疱性膿痂疹",
+      "source": "日本皮膚科学会HP",
+      "page": "",
+      "url": "https://qa.dermatol.or.jp/qa13/q05.html"
     }
   ]
 }

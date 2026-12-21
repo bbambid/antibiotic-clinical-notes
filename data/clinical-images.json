@@ -3519,6 +3519,18 @@
       "source": "抗微生物薬適正使用の手引き第4版",
       "page": "90",
       "url": "https://www.mhlw.go.jp/content/10900000/001630903.pdf#page=90"
+    },
+    {
+      "id": "mxwlqy0x-r17250",
+      "path": "assets/clinical-images/mxwlqy0x-r17250.jpg",
+      "target": "disease:folliculitis",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "日本皮膚科学会HPの痂皮性膿痂疹",
+      "source": "日本皮膚科学会HP",
+      "page": "",
+      "url": "https://qa.dermatol.or.jp/qa13/q08.html"
     }
   ]
 }

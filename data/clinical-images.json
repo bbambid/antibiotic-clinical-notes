@@ -3507,6 +3507,18 @@
       "source": "第一三共ひふ研",
       "page": "",
       "url": "https://www.daiichisankyo-hc.co.jp/site_hifuken/symptom/mounouen/"
+    },
+    {
+      "id": "mxwl10h5-iwixkd",
+      "path": "assets/clinical-images/mxwl10h5-iwixkd.jpg",
+      "target": "disease:folliculitis",
+      "anchor": "",
+      "mode": "fold",
+      "size": "full",
+      "caption": "適正使用の手引きでの伝染性膿痂疹",
+      "source": "抗微生物薬適正使用の手引き第4版",
+      "page": "90",
+      "url": "https://www.mhlw.go.jp/content/10900000/001630903.pdf#page=90"
     }
   ]
 }
